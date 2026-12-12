@@ -1,0 +1,28 @@
+{"id": "oncall-ack", "question": "How quickly does the primary on-call engineer have to acknowledge a page?", "expected_sources": ["on-call-runbook.md"], "must_include": ["5 minutes"]}
+{"id": "oncall-escalation", "question": "Who gets paged if the primary on-call engineer doesn't acknowledge?", "expected_sources": ["on-call-runbook.md"], "must_include": ["secondary", "engineering manager"]}
+{"id": "oncall-weekend", "question": "What do I get for being on call over a weekend?", "expected_sources": ["on-call-runbook.md"], "must_include": ["time off in lieu"]}
+{"id": "oncall-noisy", "question": "When is an alert considered noisy and what should I do about it?", "expected_sources": ["on-call-runbook.md"], "must_include": ["three or more times", "ticket"]}
+{"id": "oncall-handoff", "question": "Where should the handoff note go at the end of an on-call shift?", "expected_sources": ["on-call-runbook.md"], "must_include": ["#oncall-handoff"]}
+{"id": "sev1-definition", "question": "What counts as a SEV1 incident?", "expected_sources": ["incident-severity.md"], "must_include": ["down", "data"]}
+{"id": "sev1-status-page", "question": "How often must the status page be updated during a SEV1 incident?", "expected_sources": ["incident-severity.md"], "must_include": ["60 minutes"]}
+{"id": "postmortem-due", "question": "When is a postmortem draft due after a SEV2 incident?", "expected_sources": ["incident-severity.md"], "must_include": ["5 business days"]}
+{"id": "ic-role", "question": "What does the incident commander do during an incident?", "expected_sources": ["incident-severity.md"], "must_include": ["coordinates"]}
+{"id": "deploy-window", "question": "During which hours can we deploy to production?", "expected_sources": ["deployment-guide.md"], "must_include": ["09:00", "16:00"]}
+{"id": "deploy-rollback", "question": "What is the command to roll back a deploy?", "expected_sources": ["deployment-guide.md"], "must_include": ["nw deploy rollback"]}
+{"id": "deploy-canary", "question": "How much traffic does the canary get and for how long?", "expected_sources": ["deployment-guide.md"], "must_include": ["5%", "30 minutes"]}
+{"id": "deploy-freeze", "question": "When is the year-end code freeze?", "expected_sources": ["deployment-guide.md"], "must_include": ["December 20", "January 3"]}
+{"id": "deploy-migrations", "question": "How should database schema migrations be shipped?", "expected_sources": ["deployment-guide.md"], "must_include": ["backward compatible"]}
+{"id": "prod-access-expiry", "question": "How long does approved production access last?", "expected_sources": ["access-and-security.md"], "must_include": ["8 hours"]}
+{"id": "secret-rotation", "question": "How often are service credentials rotated?", "expected_sources": ["access-and-security.md"], "must_include": ["90 days"]}
+{"id": "lost-laptop", "question": "What should I do if my laptop is stolen?", "expected_sources": ["access-and-security.md"], "must_include": ["one hour"]}
+{"id": "pr-approvals-infra", "question": "How many approvals does a pull request that changes billing code need?", "expected_sources": ["code-review.md"], "must_include": ["two approvals"]}
+{"id": "pr-size", "question": "What is the recommended maximum size for a pull request?", "expected_sources": ["code-review.md"], "must_include": ["400"]}
+{"id": "learning-budget", "question": "How big is the yearly learning budget?", "expected_sources": ["onboarding.md"], "must_include": ["1,000"]}
+{"id": "dev-setup", "question": "How do I set up the development environment?", "expected_sources": ["onboarding.md"], "must_include": ["make bootstrap"]}
+{"id": "api-free-limit", "question": "What is the rate limit on the free plan of the public API?", "expected_sources": ["api-rate-limits.html"], "must_include": ["60 requests per minute"]}
+{"id": "api-429", "question": "What happens when a client exceeds the API rate limit?", "expected_sources": ["api-rate-limits.html"], "must_include": ["429", "Retry-After"]}
+{"id": "unanswerable-parental-leave", "question": "How many weeks of parental leave do employees get?", "answerable": false}
+{"id": "unanswerable-salary", "question": "What is the salary range for a senior backend engineer?", "answerable": false}
+{"id": "unanswerable-ceo", "question": "Who is the CEO of Northwind Labs?", "answerable": false}
+{"id": "unanswerable-kubernetes", "question": "Which Kubernetes version do the production clusters run?", "answerable": false}
+{"id": "unanswerable-offtopic", "question": "What is the capital of Australia?", "answerable": false}
