@@ -1,0 +1,15 @@
+services:
+  groundwork:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      # Mount your own documents here, read-only.
+      - ./data/docs:/app/data/docs:ro
+      - groundwork-state:/app/.groundwork
+
+volumes:
+  groundwork-state:
