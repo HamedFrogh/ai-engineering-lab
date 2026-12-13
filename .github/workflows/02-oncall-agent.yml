@@ -1,0 +1,64 @@
+name: 02 Oncall Agent
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "02-oncall-agent/**"
+      - ".github/workflows/02-oncall-agent.yml"
+  pull_request:
+    paths:
+      - "02-oncall-agent/**"
+      - ".github/workflows/02-oncall-agent.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 02-oncall-agent
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 02-oncall-agent/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests
+        run: pytest
+
+  eval-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 02-oncall-agent/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Incident evals and red team (fails below thresholds)
+        run: oncall --offline eval --out reports
+      - name: Upload eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: oncall-eval-report
+          path: 02-oncall-agent/reports/
