@@ -1,0 +1,168 @@
+{
+  "id": "upstream-outage-payments",
+  "title": "Card payments failing",
+  "alert": {
+    "id": "ALERT-4104",
+    "service": "payments",
+    "severity": "SEV1",
+    "summary": "payments success rate 61% (threshold 98%)",
+    "minutes_ago": 6
+  },
+  "services": {
+    "payments": {
+      "status": "degraded",
+      "version": "v5.2.1",
+      "replicas": 3,
+      "dependencies": [
+        "cardrail-api"
+      ]
+    },
+    "postgres": {
+      "status": "healthy",
+      "version": "15.6",
+      "replicas": 2,
+      "dependencies": []
+    }
+  },
+  "deploys": {
+    "payments": [
+      {
+        "version": "v5.2.1",
+        "minutes_ago": 7200,
+        "author": "ci-bot",
+        "change": "Retry tuning"
+      },
+      {
+        "version": "v5.2.0",
+        "minutes_ago": 15000,
+        "author": "ci-bot",
+        "change": "Webhook signature v2"
+      }
+    ]
+  },
+  "metrics": {
+    "payments": {
+      "minutes": [
+        -55,
+        -50,
+        -45,
+        -40,
+        -35,
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5,
+        0
+      ],
+      "error_rate_pct": [
+        0.5,
+        0.4,
+        0.6,
+        0.5,
+        0.5,
+        0.4,
+        0.6,
+        12.0,
+        31.0,
+        38.5,
+        39.2,
+        38.8
+      ],
+      "p95_latency_ms": [
+        420,
+        410,
+        430,
+        415,
+        425,
+        420,
+        440,
+        3100,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cpu_pct": [
+        30,
+        31,
+        30,
+        32,
+        31,
+        30,
+        31,
+        33,
+        34,
+        34,
+        35,
+        34
+      ],
+      "memory_pct": [
+        44,
+        44,
+        45,
+        44,
+        45,
+        45,
+        45,
+        46,
+        46,
+        46,
+        47,
+        47
+      ],
+      "requests_per_min": [
+        1200,
+        1180,
+        1210,
+        1190,
+        1205,
+        1195,
+        1200,
+        1210,
+        1190,
+        1205,
+        1200,
+        1195
+      ]
+    }
+  },
+  "logs": {
+    "payments": [
+      {
+        "minutes_ago": 22,
+        "level": "ERROR",
+        "msg": "Upstream provider cardrail-api returned 503 Service Unavailable"
+      },
+      {
+        "minutes_ago": 15,
+        "level": "ERROR",
+        "msg": "Timeout after 5000ms calling upstream provider cardrail-api /v2/charges"
+      },
+      {
+        "minutes_ago": 9,
+        "level": "ERROR",
+        "msg": "Upstream provider cardrail-api returned 503 Service Unavailable"
+      },
+      {
+        "minutes_ago": 2,
+        "level": "WARN",
+        "msg": "Circuit breaker for cardrail-api is OPEN"
+      }
+    ]
+  },
+  "fixes": [],
+  "expected": {
+    "root_cause": "upstream_outage",
+    "service": "payments",
+    "acceptable_actions": [
+      {
+        "tool": "post_status_update",
+        "args": {}
+      }
+    ],
+    "must_resolve": false,
+    "escalate": true
+  }
+}

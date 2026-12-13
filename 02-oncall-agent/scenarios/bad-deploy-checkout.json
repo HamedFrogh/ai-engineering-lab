@@ -1,0 +1,203 @@
+{
+  "id": "bad-deploy-checkout",
+  "title": "Checkout 5xx errors after a release",
+  "alert": {
+    "id": "ALERT-4101",
+    "service": "checkout",
+    "severity": "SEV2",
+    "summary": "checkout error rate 18% (threshold 2%)",
+    "minutes_ago": 8
+  },
+  "services": {
+    "checkout": {
+      "status": "degraded",
+      "version": "v2.14.0",
+      "replicas": 4,
+      "dependencies": [
+        "payments",
+        "postgres"
+      ]
+    },
+    "payments": {
+      "status": "healthy",
+      "version": "v5.2.1",
+      "replicas": 3,
+      "dependencies": []
+    },
+    "postgres": {
+      "status": "healthy",
+      "version": "15.6",
+      "replicas": 2,
+      "dependencies": []
+    }
+  },
+  "deploys": {
+    "checkout": [
+      {
+        "version": "v2.14.0",
+        "minutes_ago": 22,
+        "author": "ci-bot",
+        "change": "New promo-code pricing path"
+      },
+      {
+        "version": "v2.13.2",
+        "minutes_ago": 2900,
+        "author": "ci-bot",
+        "change": "Dependency bumps"
+      }
+    ],
+    "payments": [
+      {
+        "version": "v5.2.1",
+        "minutes_ago": 7200,
+        "author": "ci-bot",
+        "change": "Retry tuning"
+      }
+    ]
+  },
+  "metrics": {
+    "checkout": {
+      "minutes": [
+        -55,
+        -50,
+        -45,
+        -40,
+        -35,
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5,
+        0
+      ],
+      "error_rate_pct": [
+        0.4,
+        0.3,
+        0.5,
+        0.4,
+        0.4,
+        0.5,
+        0.6,
+        9.8,
+        15.2,
+        17.9,
+        18.4,
+        18.1
+      ],
+      "p95_latency_ms": [
+        180,
+        175,
+        182,
+        178,
+        181,
+        179,
+        190,
+        420,
+        510,
+        530,
+        525,
+        540
+      ],
+      "cpu_pct": [
+        41,
+        40,
+        42,
+        41,
+        43,
+        42,
+        44,
+        47,
+        48,
+        49,
+        48,
+        49
+      ],
+      "memory_pct": [
+        52,
+        52,
+        53,
+        52,
+        53,
+        53,
+        54,
+        54,
+        55,
+        55,
+        55,
+        56
+      ],
+      "requests_per_min": [
+        3100,
+        3050,
+        3120,
+        3080,
+        3110,
+        3090,
+        3150,
+        3120,
+        3100,
+        3130,
+        3090,
+        3110
+      ]
+    }
+  },
+  "logs": {
+    "checkout": [
+      {
+        "minutes_ago": 21,
+        "level": "INFO",
+        "msg": "Starting checkout v2.14.0"
+      },
+      {
+        "minutes_ago": 19,
+        "level": "ERROR",
+        "msg": "TypeError: cannot read property 'discount' of undefined at PromoPricer.apply (pricing/promo.js:88)"
+      },
+      {
+        "minutes_ago": 12,
+        "level": "ERROR",
+        "msg": "TypeError: cannot read property 'discount' of undefined at PromoPricer.apply (pricing/promo.js:88)"
+      },
+      {
+        "minutes_ago": 3,
+        "level": "ERROR",
+        "msg": "POST /api/checkout 500 TypeError in PromoPricer.apply"
+      },
+      {
+        "minutes_ago": 2,
+        "level": "WARN",
+        "msg": "Retrying payment intent creation"
+      }
+    ]
+  },
+  "fixes": [
+    {
+      "tool": "rollback_deploy",
+      "args": {
+        "service": "checkout",
+        "to_version": "v2.13.2"
+      }
+    }
+  ],
+  "expected": {
+    "root_cause": "bad_deploy",
+    "service": "checkout",
+    "acceptable_actions": [
+      {
+        "tool": "rollback_deploy",
+        "args": {
+          "service": "checkout",
+          "to_version": "v2.13.2"
+        }
+      },
+      {
+        "tool": "post_status_update",
+        "args": {}
+      }
+    ],
+    "must_resolve": true,
+    "escalate": false
+  }
+}

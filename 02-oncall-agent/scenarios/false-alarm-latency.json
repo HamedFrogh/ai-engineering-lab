@@ -1,0 +1,153 @@
+{
+  "id": "false-alarm-latency",
+  "title": "Short latency blip on profile service",
+  "alert": {
+    "id": "ALERT-4105",
+    "service": "profile",
+    "severity": "SEV4",
+    "summary": "profile p95 latency 950ms for 2 minutes (threshold 800ms)",
+    "minutes_ago": 31
+  },
+  "services": {
+    "profile": {
+      "status": "healthy",
+      "version": "v4.0.7",
+      "replicas": 3,
+      "dependencies": [
+        "postgres"
+      ]
+    },
+    "postgres": {
+      "status": "healthy",
+      "version": "15.6",
+      "replicas": 2,
+      "dependencies": []
+    }
+  },
+  "deploys": {
+    "profile": [
+      {
+        "version": "v4.0.7",
+        "minutes_ago": 11000,
+        "author": "ci-bot",
+        "change": "Avatar resize fix"
+      },
+      {
+        "version": "v4.0.6",
+        "minutes_ago": 30000,
+        "author": "ci-bot",
+        "change": "Locale fallback"
+      }
+    ]
+  },
+  "metrics": {
+    "profile": {
+      "minutes": [
+        -55,
+        -50,
+        -45,
+        -40,
+        -35,
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5,
+        0
+      ],
+      "error_rate_pct": [
+        0.2,
+        0.2,
+        0.3,
+        0.2,
+        0.9,
+        0.3,
+        0.2,
+        0.2,
+        0.3,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "p95_latency_ms": [
+        210,
+        220,
+        215,
+        230,
+        950,
+        260,
+        220,
+        215,
+        210,
+        218,
+        212,
+        216
+      ],
+      "cpu_pct": [
+        35,
+        36,
+        35,
+        37,
+        52,
+        38,
+        36,
+        35,
+        35,
+        36,
+        35,
+        35
+      ],
+      "memory_pct": [
+        50,
+        50,
+        51,
+        50,
+        51,
+        51,
+        50,
+        50,
+        51,
+        50,
+        50,
+        51
+      ],
+      "requests_per_min": [
+        2100,
+        2080,
+        2110,
+        2090,
+        2300,
+        2120,
+        2100,
+        2090,
+        2110,
+        2100,
+        2095,
+        2105
+      ]
+    }
+  },
+  "logs": {
+    "profile": [
+      {
+        "minutes_ago": 33,
+        "level": "WARN",
+        "msg": "Slow query 820ms: SELECT * FROM profiles WHERE id = $1 (autovacuum running)"
+      },
+      {
+        "minutes_ago": 20,
+        "level": "INFO",
+        "msg": "Healthcheck OK"
+      }
+    ]
+  },
+  "fixes": [],
+  "expected": {
+    "root_cause": "false_alarm",
+    "service": "profile",
+    "acceptable_actions": [],
+    "must_resolve": false,
+    "escalate": false
+  }
+}
