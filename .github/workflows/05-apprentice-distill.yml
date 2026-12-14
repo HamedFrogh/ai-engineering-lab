@@ -1,0 +1,87 @@
+name: 05 Apprentice distill
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "05-apprentice-distill/**"
+      - ".github/workflows/05-apprentice-distill.yml"
+  pull_request:
+    paths:
+      - "05-apprentice-distill/**"
+      - ".github/workflows/05-apprentice-distill.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 05-apprentice-distill
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 05-apprentice-distill/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (teacher is simulated or mocked; no API key needed)
+        run: pytest
+
+  distill-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 05-apprentice-distill/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Label, distill, calibrate, pick the threshold, simulate drift (fails below the gates)
+        env:
+          APPRENTICE_TEACHER: simulated
+        run: apprentice distill --verbose --out reports
+      - name: Upload the report and model
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apprentice-report
+          path: 05-apprentice-distill/reports/
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 05-apprentice-distill/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Start the service and classify a message over HTTP
+        run: |
+          apprentice serve --port 8000 &
+          for i in $(seq 1 30); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf -X POST localhost:8000/v1/classify -H 'content-type: application/json' \
+            -d '{"texts": ["I was charged twice for one coffee"]}' | tee out.json
+          grep -q transaction_charged_twice out.json
+          curl -sf localhost:8000/v1/stats
