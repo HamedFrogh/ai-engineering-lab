@@ -65,6 +65,7 @@ jobs:
   service-smoke:
     needs: test
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -81,10 +82,10 @@ jobs:
           curl -sf localhost:8000/v1/models | tee models.json
           grep -q '"id":"reverse"' models.json
           ask() { curl -sf -X POST localhost:8000/v1/completions -H 'content-type: application/json' -d "$1"; }
-          ask '{"model": "upper", "prompt": "upper: castle\n"}' > a.json &
-          ask '{"model": "reverse", "prompt": "reverse: castle\n"}' > b.json &
-          ask '{"model": "drop", "prompt": "drop: castle\n"}' > c.json &
-          wait
+          ask '{"model": "upper", "prompt": "upper: castle\n"}' > a.json & p1=$!
+          ask '{"model": "reverse", "prompt": "reverse: castle\n"}' > b.json & p2=$!
+          ask '{"model": "drop", "prompt": "drop: castle\n"}' > c.json & p3=$!
+          wait $p1 $p2 $p3  # a bare `wait` would also wait for the server
           cat a.json b.json c.json
           grep -q '"text":"CASTLE"' a.json
           grep -q '"text":"eltsac"' b.json
