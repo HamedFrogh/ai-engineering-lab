@@ -1,0 +1,119 @@
+name: 14 Zapis booking assistant
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "14-zapis-booking-assistant/**"
+      - ".github/workflows/14-zapis-booking-assistant.yml"
+  pull_request:
+    paths:
+      - "14-zapis-booking-assistant/**"
+      - ".github/workflows/14-zapis-booking-assistant.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 14-zapis-booking-assistant
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 14-zapis-booking-assistant/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Validate the sample business file
+        run: zapis validate
+      - name: Tests (booking engine, parser in 3 languages, dialog, webhooks, admin)
+        run: pytest
+
+  booking-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 14-zapis-booking-assistant/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Gates on the committed report
+        run: zapis check
+      - name: Rerun the benchmark on this runner and fail below the gates
+        run: zapis experiment --check | tee experiment.md
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zapis-experiment
+          path: 14-zapis-booking-assistant/experiment.md
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ZAPIS_ADMIN_KEY: ci-key
+      ZAPIS_DB: /tmp/zapis-smoke.db
+      ZAPIS_NOW: "2026-12-14T09:00"
+      ZAPIS_TICK_SECONDS: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 14-zapis-booking-assistant/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Start the service, book by chat in Russian, then check the admin API
+        run: |
+          zapis serve --port 8000 &
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf localhost:8000/ | grep -q "Aru Beauty Studio"
+          say() { curl -sf -X POST localhost:8000/api/chat -H 'content-type: application/json' -d "{\"session\": \"smoke01\", \"text\": \"$1\"}" | tee -a chat.json; echo >> chat.json; }
+          say "Здравствуйте! Можно на маникюр завтра в 11:00?"
+          say "Алия, +7 701 123 45 67"
+          say "да"
+          grep -q "Готово" chat.json
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8000/api/admin/day)" = "401"
+          curl -sf "localhost:8000/api/admin/day?day=2026-12-15" -H "Authorization: Bearer ci-key" | tee day.json
+          grep -q '"client":"Алия"' day.json
+          curl -sf localhost:8000/metrics | tee metrics.txt
+          grep -q 'zapis_bookings_total 1' metrics.txt
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the image and check it answers
+        run: |
+          docker build -t zapis .
+          docker run -d -p 8000:8000 -e ZAPIS_NOW=2026-12-14T09:00 --name zapis zapis
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf -X POST localhost:8000/api/chat -H 'content-type: application/json' \
+            -d '{"session": "docker01", "text": "How much is a manicure?"}' | tee price.json
+          grep -q "7 000" price.json
