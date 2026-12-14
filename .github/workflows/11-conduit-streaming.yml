@@ -1,0 +1,100 @@
+name: 11 Conduit streaming
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "11-conduit-streaming/**"
+      - ".github/workflows/11-conduit-streaming.yml"
+  pull_request:
+    paths:
+      - "11-conduit-streaming/**"
+      - ".github/workflows/11-conduit-streaming.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 11-conduit-streaming
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 11-conduit-streaming/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (schema rules, watermarks, lateness, dedupe, crashes under each guarantee, API)
+        run: pytest
+
+  crash-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 11-conduit-streaming/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Gates on the committed report
+        run: conduit check
+      - name: Kill real processes six times under each guarantee and fail below the gates
+        run: conduit bench --check | tee bench.md
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: conduit-bench
+          path: 11-conduit-streaming/bench.md
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 11-conduit-streaming/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Produce events, read a window, send a late event, scrape metrics
+        run: |
+          conduit serve --port 8000 --data /tmp/conduit &
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          ev() { echo "{\"event_id\":\"$1\",\"user\":\"u1\",\"kind\":\"$3\",\"amount_cents\":$4,\"ts\":$2,\"region\":\"eu-west\",\"schema\":1}"; }
+          curl -sf -X POST localhost:8000/v1/events -H 'content-type: application/json' \
+            -d "{\"events\":[$(ev a 1000 view 0),$(ev b 20000 purchase 1500),$(ev b 20000 purchase 1500)]}" | tee r1.json
+          grep -q '"duplicates":1' r1.json
+          curl -sf -X POST localhost:8000/v1/events -H 'content-type: application/json' \
+            -d "{\"events\":[$(ev c 700000 view 0)]}"
+          curl -sf 'localhost:8000/v1/windows?op=tumbling_1m&key=eu-west' | tee w.json
+          python -c "import json; w=json.load(open('w.json'))['windows'][0]; assert (w['events'], w['revenue_cents']) == (2, 1500), w"
+          curl -sf -X POST localhost:8000/v1/events -H 'content-type: application/json' \
+            -d "{\"events\":[$(ev d 30000 view 0)]}" | tee r2.json
+          grep -q '"tumbling_1m":1' r2.json
+          test "$(curl -s -o /dev/null -w '%{http_code}' -X POST localhost:8000/v1/schemas -H 'content-type: application/json' -d '{"fields":{"event_id":{"type":"str","required":true}}}')" = 409
+          curl -sf localhost:8000/metrics | tee metrics.txt
+          grep -q 'conduit_late_events_total{op="tumbling_1m"} 1' metrics.txt

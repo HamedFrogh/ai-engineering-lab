@@ -1,0 +1,117 @@
+{
+  "events": 100000,
+  "records": 102416,
+  "partitions": 4,
+  "injected": {
+    "events": 100000,
+    "offline": 3907,
+    "duplicates": 2016,
+    "malformed": 400,
+    "schema_v2": 55501,
+    "records": 102416
+  },
+  "config": {
+    "batch_size": 500,
+    "checkpoint_every_batches": 5,
+    "out_of_orderness_ms": 5000,
+    "allowed_lateness_ms": 120000,
+    "dedupe_retention_ms": 900000,
+    "windows": {
+      "tumbling_1m": {
+        "size_ms": 60000,
+        "slide_ms": 60000
+      },
+      "hopping_5m": {
+        "size_ms": 300000,
+        "slide_ms": 60000
+      }
+    }
+  },
+  "uncrashed": {
+    "windows": 744,
+    "mismatched_windows": 0,
+    "tumbling_events_counted": 100000,
+    "tumbling_events_truth": 100000,
+    "event_error": 0,
+    "distinct_users_checked": 62,
+    "distinct_users_wrong": 0,
+    "valid": 100000,
+    "duplicates_dropped": 2016,
+    "dead_letters": 400,
+    "late": {
+      "tumbling_1m": 2376,
+      "hopping_5m": 7981
+    },
+    "windows_emitted": 744,
+    "late_updates_emitted": 653,
+    "max_ids_remembered": 32675
+  },
+  "crash_runs": {
+    "at_most_once": {
+      "kills": 6,
+      "windows": 744,
+      "mismatched_windows": 247,
+      "tumbling_events_counted": 97144,
+      "tumbling_events_truth": 100000,
+      "event_error": -2856,
+      "distinct_users_checked": 62,
+      "distinct_users_wrong": 1,
+      "windows_identical_to_uncrashed_run": false,
+      "windows_differing_from_uncrashed_run": 258
+    },
+    "at_least_once": {
+      "kills": 6,
+      "windows": 744,
+      "mismatched_windows": 134,
+      "tumbling_events_counted": 104444,
+      "tumbling_events_truth": 100000,
+      "event_error": 4444,
+      "distinct_users_checked": 62,
+      "distinct_users_wrong": 0,
+      "windows_identical_to_uncrashed_run": false,
+      "windows_differing_from_uncrashed_run": 134
+    },
+    "exactly_once": {
+      "kills": 6,
+      "windows": 744,
+      "mismatched_windows": 0,
+      "tumbling_events_counted": 100000,
+      "tumbling_events_truth": 100000,
+      "event_error": 0,
+      "distinct_users_checked": 62,
+      "distinct_users_wrong": 0,
+      "windows_identical_to_uncrashed_run": true,
+      "windows_differing_from_uncrashed_run": 0
+    }
+  },
+  "processing_time": {
+    "events_in_wrong_minute": 0.04665,
+    "count_error": 0.01992
+  },
+  "throughput": [
+    {
+      "checkpoint_every_batches": 1,
+      "records_per_checkpoint": 500,
+      "events_per_s": 13178,
+      "max_replay_records_after_crash": 500
+    },
+    {
+      "checkpoint_every_batches": 5,
+      "records_per_checkpoint": 2500,
+      "events_per_s": 31845,
+      "max_replay_records_after_crash": 2500
+    },
+    {
+      "checkpoint_every_batches": 25,
+      "records_per_checkpoint": 12500,
+      "events_per_s": 46123,
+      "max_replay_records_after_crash": 12500
+    }
+  ],
+  "schema_changes": {
+    "add optional field with default": "accepted",
+    "drop required field 'region'": "rejected: removing field 'region' breaks readers that require it",
+    "change 'amount_cents' to string": "rejected: field 'amount_cents' changes type from int to str",
+    "add required field without default": "rejected: new field 'session' needs a default so old records stay readable"
+  }
+}
