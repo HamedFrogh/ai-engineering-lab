@@ -1,0 +1,186 @@
+{
+  "users": 6000,
+  "items": 2000,
+  "watches": 239382,
+  "ranker_training_rows": 346084,
+  "ranker_weights": {
+    "als_score": 0.547,
+    "als_rank": -0.158,
+    "covisit_score": -0.103,
+    "covisit_rank": -0.064,
+    "log_popularity": 0.242,
+    "log_user_watches": -0.138,
+    "genre_share_all_time": -0.038,
+    "log_trending": -0.093,
+    "covisit_with_last_5": 0.399,
+    "covisit_with_last_1": 0.029,
+    "genre_share_last_5": 0.063,
+    "same_genre_as_last": 0.083
+  },
+  "candidate_recall": 0.6085,
+  "ranker_ms_per_user": 0.704,
+  "offline": {
+    "Popularity": {
+      "recall@10": 0.0473,
+      "ndcg@10": 0.0284,
+      "ndcg@10_light_users": 0.0388,
+      "coverage": 0.0205,
+      "novelty_bits": 7.81
+    },
+    "Co-watch (item-to-item)": {
+      "recall@10": 0.1772,
+      "ndcg@10": 0.1145,
+      "ndcg@10_light_users": 0.1529,
+      "coverage": 0.302,
+      "novelty_bits": 9.095
+    },
+    "ALS": {
+      "recall@10": 0.1871,
+      "ndcg@10": 0.1205,
+      "ndcg@10_light_users": 0.1576,
+      "coverage": 0.3235,
+      "novelty_bits": 9.074
+    },
+    "ALS + ranker": {
+      "recall@10": 0.2069,
+      "ndcg@10": 0.1365,
+      "ndcg@10_light_users": 0.1667,
+      "coverage": 0.308,
+      "novelty_bits": 8.987
+    }
+  },
+  "ann": {
+    "items": 100000,
+    "dim": 64,
+    "build_seconds": 1.87,
+    "bytes_per_item_codes": 8.0,
+    "bytes_per_item_float32": 256,
+    "exact_ms_per_query": 0.674,
+    "nprobe": 8,
+    "sweep": [
+      {
+        "nprobe": 2,
+        "recall@10": 0.976,
+        "recall@10_pq_only": 0.6954,
+        "scanned": 0.0057,
+        "ms_per_query": 0.206
+      },
+      {
+        "nprobe": 4,
+        "recall@10": 0.9952,
+        "recall@10_pq_only": 0.6562,
+        "scanned": 0.0089,
+        "ms_per_query": 0.355
+      },
+      {
+        "nprobe": 8,
+        "recall@10": 0.9978,
+        "recall@10_pq_only": 0.5686,
+        "scanned": 0.0187,
+        "ms_per_query": 0.705
+      },
+      {
+        "nprobe": 16,
+        "recall@10": 0.9906,
+        "recall@10_pq_only": 0.4248,
+        "scanned": 0.0494,
+        "ms_per_query": 1.263
+      }
+    ],
+    "recall@10": 0.9978,
+    "recall@10_pq_only": 0.5686,
+    "scanned": 0.0187,
+    "ms_per_query": 0.705
+  },
+  "ab": {
+    "users_per_arm": 3000,
+    "sessions": 4,
+    "plain": {
+      "control_mean": 1.97433,
+      "treatment_mean": 2.19533,
+      "lift": 0.11194,
+      "ci_low": 0.05288,
+      "ci_high": 0.17099,
+      "p_value": 0.0002,
+      "users_per_arm_for_80pct_power": 1707
+    },
+    "cuped": {
+      "control_mean": 1.9891,
+      "treatment_mean": 2.18057,
+      "lift": 0.09626,
+      "ci_low": 0.05185,
+      "ci_high": 0.14066,
+      "p_value": 2e-05,
+      "users_per_arm_for_80pct_power": 980
+    },
+    "cuped_theta": 0.6612,
+    "cuped_variance_reduction": 0.4257,
+    "pre_post_correlation": 0.6525
+  },
+  "aa_false_positive_rate": {
+    "splits": 1000,
+    "plain": 0.059,
+    "cuped": 0.066
+  },
+  "config": {
+    "users": 6000,
+    "items": 2000,
+    "ranker_users": 3000,
+    "factors": 16,
+    "alpha": 5.0,
+    "reg": 1.0,
+    "als_iters": 10,
+    "ann_items": 100000,
+    "ann_queries": 500,
+    "nprobe": 8,
+    "aa_splits": 1000,
+    "seed": 7
+  },
+  "gates": {
+    "ranker_ndcg_lift_vs_als_min": {
+      "value": 0.1328,
+      "limit": 0.05,
+      "passed": true
+    },
+    "als_ndcg_vs_popularity_min": {
+      "value": 4.243,
+      "limit": 2.0,
+      "passed": true
+    },
+    "ann_recall_at_10_min": {
+      "value": 0.9978,
+      "limit": 0.95,
+      "passed": true
+    },
+    "ann_scanned_fraction_max": {
+      "value": 0.0187,
+      "limit": 0.05,
+      "passed": true
+    },
+    "ann_bytes_per_item_max": {
+      "value": 8.0,
+      "limit": 16,
+      "passed": true
+    },
+    "ab_p_value_max": {
+      "value": 2e-05,
+      "limit": 0.05,
+      "passed": true
+    },
+    "cuped_variance_reduction_min": {
+      "value": 0.4257,
+      "limit": 0.2,
+      "passed": true
+    },
+    "aa_false_positive_rate_max": {
+      "value": 0.066,
+      "limit": 0.08,
+      "passed": true
+    },
+    "offline_online_agree_min": {
+      "value": 1,
+      "limit": 1,
+      "passed": true
+    }
+  }
+}
