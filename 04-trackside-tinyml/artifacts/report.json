@@ -1,0 +1,143 @@
+{
+  "params": 852,
+  "dead_filters": {
+    "conv1": 0,
+    "conv2": 2
+  },
+  "macs": 26064,
+  "flash_bytes": 1081,
+  "ram_bytes": 960,
+  "latency_ms_estimate": 1.67,
+  "float_accuracy": 0.9685,
+  "int8_accuracy": 0.9645,
+  "int8_agreement_with_float": 0.9905,
+  "c_logit_parity": 1.0,
+  "c_prediction_parity": 1.0,
+  "test_windows": 2000,
+  "confusion_int8": [
+    [
+      494,
+      0,
+      6,
+      0
+    ],
+    [
+      2,
+      497,
+      0,
+      1
+    ],
+    [
+      33,
+      0,
+      467,
+      0
+    ],
+    [
+      22,
+      5,
+      2,
+      471
+    ]
+  ],
+  "recall_int8": {
+    "quiet": 0.988,
+    "train": 0.994,
+    "vehicle": 0.934,
+    "work": 0.942
+  },
+  "events": {
+    "streams": 30,
+    "hours": 1.0,
+    "true_trains": 102,
+    "detected": 102,
+    "recall": 1.0,
+    "false_alarms": 0,
+    "false_alarms_per_hour": 0.0,
+    "median_latency_s": 1.19
+  },
+  "val_accuracy_by_epoch": [
+    0.5483,
+    0.8608,
+    0.9192,
+    0.9392,
+    0.9408,
+    0.9533,
+    0.96,
+    0.9642,
+    0.9608,
+    0.9658,
+    0.9683,
+    0.9608,
+    0.9667,
+    0.9683,
+    0.9692,
+    0.9717,
+    0.97,
+    0.9717,
+    0.9717,
+    0.9708,
+    0.9708,
+    0.9717,
+    0.9717,
+    0.9708,
+    0.9708,
+    0.9708,
+    0.9708,
+    0.9708,
+    0.9708,
+    0.9708
+  ],
+  "config": {
+    "train_per_class": 1500,
+    "val_per_class": 300,
+    "calib_per_class": 100,
+    "test_per_class": 500,
+    "streams": 30,
+    "stream_seconds": 120,
+    "train": {
+      "epochs": 30,
+      "batch_size": 64,
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "seed": 7
+    }
+  },
+  "gates": {
+    "float_accuracy_min": {
+      "value": 0.9685,
+      "limit": 0.94,
+      "passed": true
+    },
+    "int8_accuracy_drop_max": {
+      "value": 0.004,
+      "limit": 0.015,
+      "passed": true
+    },
+    "c_parity_min": {
+      "value": 1.0,
+      "limit": 1.0,
+      "passed": true
+    },
+    "flash_bytes_max": {
+      "value": 1081,
+      "limit": 2048,
+      "passed": true
+    },
+    "ram_bytes_max": {
+      "value": 960,
+      "limit": 1024,
+      "passed": true
+    },
+    "train_event_recall_min": {
+      "value": 1.0,
+      "limit": 0.95,
+      "passed": true
+    },
+    "false_alarms_per_hour_max": {
+      "value": 0.0,
+      "limit": 6.0,
+      "passed": true
+    }
+  }
+}
