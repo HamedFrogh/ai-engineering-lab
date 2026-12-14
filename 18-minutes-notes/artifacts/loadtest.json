@@ -18,11 +18,12 @@
     "leftover_temp_files": [],
     "pieces_transcribed": 93,
     "pieces_transcribed_twice": 0,
-    "send_seconds": 10.19,
-    "drain_seconds": 17.66,
-    "wait_p50_s": 8.22,
-    "wait_p95_s": 15.21,
-    "seconds_per_audio_minute_median": 6.23,
+    "send_seconds": 9.88,
+    "drain_seconds": 16.2,
+    "wait_p50_s": 8.39,
+    "wait_p95_s": 14.96,
+    "seconds_per_audio_minute_median": 6.22,
+    "status_reads_retried_after_a_dropped_connection": 0,
     "probes": [
       {
         "probe": "a piece sent twice is ignored",
@@ -61,6 +62,30 @@
         "ok": true
       },
       {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          2
+        ],
+        "got": [
+          200,
+          2
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          2
+        ],
+        "got": [
+          200,
+          2
+        ],
+        "ok": true
+      },
+      {
         "probe": "chunk sent out of order is refused with the expected number",
         "expected": [
           409,
@@ -73,18 +98,6 @@
         "ok": true
       },
       {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          2
-        ],
-        "got": [
-          200,
-          2
-        ],
-        "ok": true
-      },
-      {
         "probe": "chunk sent out of order is refused with the expected number",
         "expected": [
           409,
@@ -92,42 +105,6 @@
         ],
         "got": [
           409,
-          2
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          2
-        ],
-        "got": [
-          200,
-          2
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          2
-        ],
-        "got": [
-          200,
-          2
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          2
-        ],
-        "got": [
-          200,
           2
         ],
         "ok": true
@@ -181,6 +158,30 @@
         "ok": true
       },
       {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          2
+        ],
+        "got": [
+          200,
+          2
+        ],
+        "ok": true
+      },
+      {
+        "probe": "chunk sent out of order is refused with the expected number",
+        "expected": [
+          409,
+          2
+        ],
+        "got": [
+          409,
+          2
+        ],
+        "ok": true
+      },
+      {
         "probe": "chunk sent out of order is refused with the expected number",
         "expected": [
           409,
@@ -208,11 +209,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          2
+          4
         ],
         "got": [
           200,
-          2
+          4
         ],
         "ok": true
       },
@@ -244,11 +245,35 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          4
+          2
         ],
         "got": [
           200,
-          4
+          2
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          5
+        ],
+        "got": [
+          200,
+          5
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          6
+        ],
+        "got": [
+          200,
+          6
         ],
         "ok": true
       },
@@ -265,14 +290,14 @@
         "ok": true
       },
       {
-        "probe": "chunk sent out of order is refused with the expected number",
+        "probe": "a piece sent twice is ignored",
         "expected": [
-          409,
-          2
+          200,
+          5
         ],
         "got": [
-          409,
-          2
+          200,
+          5
         ],
         "ok": true
       },
@@ -280,11 +305,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          4
+          7
         ],
         "got": [
           200,
-          4
+          7
         ],
         "ok": true
       },
@@ -316,11 +341,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          4
+          1
         ],
         "got": [
           200,
-          4
+          1
         ],
         "ok": true
       },
@@ -328,11 +353,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          5
+          9
         ],
         "got": [
           200,
-          5
+          9
         ],
         "ok": true
       },
@@ -340,71 +365,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          6
+          7
         ],
         "got": [
           200,
-          6
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          4
-        ],
-        "got": [
-          200,
-          4
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          4
-        ],
-        "got": [
-          200,
-          4
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          6
-        ],
-        "got": [
-          200,
-          6
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          2
-        ],
-        "got": [
-          200,
-          2
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          6
-        ],
-        "got": [
-          200,
-          6
+          7
         ],
         "ok": true
       },
@@ -424,11 +389,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          9
+          10
         ],
         "got": [
           200,
-          9
+          10
         ],
         "ok": true
       },
@@ -436,11 +401,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          9
+          5
         ],
         "got": [
           200,
-          9
+          5
         ],
         "ok": true
       },
@@ -465,6 +430,30 @@
         "got": [
           200,
           6
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          10
+        ],
+        "got": [
+          200,
+          10
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          9
+        ],
+        "got": [
+          200,
+          9
         ],
         "ok": true
       },
@@ -484,6 +473,42 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          3
+        ],
+        "got": [
+          200,
+          3
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          11
+        ],
+        "got": [
+          200,
+          11
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          10
+        ],
+        "got": [
+          200,
+          10
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           8
         ],
         "got": [
@@ -496,35 +521,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          9
+          12
         ],
         "got": [
           200,
-          9
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          8
-        ],
-        "got": [
-          200,
-          8
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          9
-        ],
-        "got": [
-          200,
-          9
+          12
         ],
         "ok": true
       },
@@ -556,209 +557,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          12
+          10
         ],
         "got": [
           200,
-          12
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          13
-        ],
-        "got": [
-          200,
-          13
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          15
-        ],
-        "got": [
-          200,
-          15
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          12
-        ],
-        "got": [
-          200,
-          12
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          7
-        ],
-        "got": [
-          200,
-          7
-        ],
-        "ok": true
-      },
-      {
-        "probe": "pressing Stop twice is harmless",
-        "expected": 200,
-        "got": 200,
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          12
-        ],
-        "got": [
-          200,
-          12
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          12
-        ],
-        "got": [
-          200,
-          12
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          14
-        ],
-        "got": [
-          200,
-          14
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          13
-        ],
-        "got": [
-          200,
-          13
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          15
-        ],
-        "got": [
-          200,
-          15
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          14
-        ],
-        "got": [
-          200,
-          14
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          18
-        ],
-        "got": [
-          200,
-          18
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          12
-        ],
-        "got": [
-          200,
-          12
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          17
-        ],
-        "got": [
-          200,
-          17
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          14
-        ],
-        "got": [
-          200,
-          14
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          19
-        ],
-        "got": [
-          200,
-          19
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          15
-        ],
-        "got": [
-          200,
-          15
+          10
         ],
         "ok": true
       },
@@ -775,44 +578,14 @@
         "ok": true
       },
       {
-        "probe": "pressing Stop twice is harmless",
-        "expected": 200,
-        "got": 200,
-        "ok": true
-      },
-      {
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          16
+          11
         ],
         "got": [
           200,
-          16
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          16
-        ],
-        "got": [
-          200,
-          16
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          18
-        ],
-        "got": [
-          200,
-          18
+          11
         ],
         "ok": true
       },
@@ -832,6 +605,72 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          13
+        ],
+        "got": [
+          200,
+          13
+        ],
+        "ok": true
+      },
+      {
+        "probe": "pressing Stop twice is harmless",
+        "expected": 200,
+        "got": 200,
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          11
+        ],
+        "got": [
+          200,
+          11
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          15
+        ],
+        "got": [
+          200,
+          15
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          12
+        ],
+        "got": [
+          200,
+          12
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          14
+        ],
+        "got": [
+          200,
+          14
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           16
         ],
         "got": [
@@ -844,11 +683,47 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          21
+          17
         ],
         "got": [
           200,
-          21
+          17
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          15
+        ],
+        "got": [
+          200,
+          15
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          14
+        ],
+        "got": [
+          200,
+          14
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          15
+        ],
+        "got": [
+          200,
+          15
         ],
         "ok": true
       },
@@ -861,6 +736,96 @@
         "got": [
           200,
           17
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          17
+        ],
+        "got": [
+          200,
+          17
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          10
+        ],
+        "got": [
+          200,
+          10
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          18
+        ],
+        "got": [
+          200,
+          18
+        ],
+        "ok": true
+      },
+      {
+        "probe": "pressing Stop twice is harmless",
+        "expected": 200,
+        "got": 200,
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          16
+        ],
+        "got": [
+          200,
+          16
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          17
+        ],
+        "got": [
+          200,
+          17
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          18
+        ],
+        "got": [
+          200,
+          18
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          20
+        ],
+        "got": [
+          200,
+          20
         ],
         "ok": true
       },
@@ -880,11 +845,107 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          17
+          18
         ],
         "got": [
           200,
-          17
+          18
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          11
+        ],
+        "got": [
+          200,
+          11
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          20
+        ],
+        "got": [
+          200,
+          20
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          21
+        ],
+        "got": [
+          200,
+          21
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          20
+        ],
+        "got": [
+          200,
+          20
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          19
+        ],
+        "got": [
+          200,
+          19
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          20
+        ],
+        "got": [
+          200,
+          20
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          23
+        ],
+        "got": [
+          200,
+          23
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          20
+        ],
+        "got": [
+          200,
+          20
         ],
         "ok": true
       },
@@ -916,11 +977,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          20
+          21
         ],
         "got": [
           200,
-          20
+          21
         ],
         "ok": true
       },
@@ -940,11 +1001,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          20
+          22
         ],
         "got": [
           200,
-          20
+          22
         ],
         "ok": true
       },
@@ -952,83 +1013,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          21
+          22
         ],
         "got": [
           200,
-          21
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          24
-        ],
-        "got": [
-          200,
-          24
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          18
-        ],
-        "got": [
-          200,
-          18
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          25
-        ],
-        "got": [
-          200,
-          25
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          24
-        ],
-        "got": [
-          200,
-          24
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          24
-        ],
-        "got": [
-          200,
-          24
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          24
-        ],
-        "got": [
-          200,
-          24
+          22
         ],
         "ok": true
       },
@@ -1048,119 +1037,59 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          25
+        ],
+        "got": [
+          200,
+          25
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          22
+        ],
+        "got": [
+          200,
+          22
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          24
+        ],
+        "got": [
+          200,
+          24
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          25
+        ],
+        "got": [
+          200,
+          25
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           23
         ],
         "got": [
           200,
           23
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          19
-        ],
-        "got": [
-          200,
-          19
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          25
-        ],
-        "got": [
-          200,
-          25
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          24
-        ],
-        "got": [
-          200,
-          24
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          24
-        ],
-        "got": [
-          200,
-          24
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          28
-        ],
-        "got": [
-          200,
-          28
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          25
-        ],
-        "got": [
-          200,
-          25
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          25
-        ],
-        "got": [
-          200,
-          25
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          28
-        ],
-        "got": [
-          200,
-          28
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          32
-        ],
-        "got": [
-          200,
-          32
         ],
         "ok": true
       },
@@ -1180,6 +1109,18 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          23
+        ],
+        "got": [
+          200,
+          23
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           28
         ],
         "got": [
@@ -1192,11 +1133,95 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          33
+          24
         ],
         "got": [
           200,
-          33
+          24
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          25
+        ],
+        "got": [
+          200,
+          25
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          25
+        ],
+        "got": [
+          200,
+          25
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          30
+        ],
+        "got": [
+          200,
+          30
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          30
+        ],
+        "got": [
+          200,
+          30
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          28
+        ],
+        "got": [
+          200,
+          28
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          23
+        ],
+        "got": [
+          200,
+          23
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          30
+        ],
+        "got": [
+          200,
+          30
         ],
         "ok": true
       },
@@ -1228,6 +1253,30 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          24
+        ],
+        "got": [
+          200,
+          24
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          31
+        ],
+        "got": [
+          200,
+          31
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           35
         ],
         "got": [
@@ -1240,11 +1289,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          33
+          25
         ],
         "got": [
           200,
-          33
+          25
         ],
         "ok": true
       },
@@ -1252,11 +1301,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          33
+          31
         ],
         "got": [
           200,
-          33
+          31
         ],
         "ok": true
       },
@@ -1288,11 +1337,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          38
+          36
         ],
         "got": [
           200,
-          38
+          36
         ],
         "ok": true
       },
@@ -1300,23 +1349,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          30
+          31
         ],
         "got": [
           200,
-          30
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          37
-        ],
-        "got": [
-          200,
-          37
+          31
         ],
         "ok": true
       },
@@ -1348,11 +1385,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          30
+          34
         ],
         "got": [
           200,
-          30
+          34
         ],
         "ok": true
       },
@@ -1360,11 +1397,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          37
+          38
         ],
         "got": [
           200,
-          37
+          38
         ],
         "ok": true
       },
@@ -1372,47 +1409,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          36
+          29
         ],
         "got": [
           200,
-          36
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          33
-        ],
-        "got": [
-          200,
-          33
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          41
-        ],
-        "got": [
-          200,
-          41
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          43
-        ],
-        "got": [
-          200,
-          43
+          29
         ],
         "ok": true
       },
@@ -1432,11 +1433,47 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          37
+          34
         ],
         "got": [
           200,
-          37
+          34
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          41
+        ],
+        "got": [
+          200,
+          41
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          38
+        ],
+        "got": [
+          200,
+          38
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          40
+        ],
+        "got": [
+          200,
+          40
         ],
         "ok": true
       },
@@ -1468,47 +1505,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          35
+          38
         ],
         "got": [
           200,
-          35
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          39
-        ],
-        "got": [
-          200,
-          39
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          41
-        ],
-        "got": [
-          200,
-          41
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          43
-        ],
-        "got": [
-          200,
-          43
+          38
         ],
         "ok": true
       },
@@ -1528,72 +1529,6 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          44
-        ],
-        "got": [
-          200,
-          44
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          44
-        ],
-        "got": [
-          200,
-          44
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          43
-        ],
-        "got": [
-          200,
-          43
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          38
-        ],
-        "got": [
-          200,
-          38
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          43
-        ],
-        "got": [
-          200,
-          43
-        ],
-        "ok": true
-      },
-      {
-        "probe": "pressing Stop twice is harmless",
-        "expected": 200,
-        "got": 200,
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
           46
         ],
         "got": [
@@ -1606,47 +1541,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          50
+          42
         ],
         "got": [
           200,
-          50
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          48
-        ],
-        "got": [
-          200,
-          48
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          48
-        ],
-        "got": [
-          200,
-          48
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          50
-        ],
-        "got": [
-          200,
-          50
+          42
         ],
         "ok": true
       },
@@ -1666,47 +1565,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          48
+          42
         ],
         "got": [
           200,
-          48
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          49
-        ],
-        "got": [
-          200,
-          49
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          51
-        ],
-        "got": [
-          200,
-          51
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          51
-        ],
-        "got": [
-          200,
-          51
+          42
         ],
         "ok": true
       },
@@ -1726,6 +1589,288 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          41
+        ],
+        "got": [
+          200,
+          41
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          44
+        ],
+        "got": [
+          200,
+          44
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          46
+        ],
+        "got": [
+          200,
+          46
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          41
+        ],
+        "got": [
+          200,
+          41
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          43
+        ],
+        "got": [
+          200,
+          43
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          48
+        ],
+        "got": [
+          200,
+          48
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          47
+        ],
+        "got": [
+          200,
+          47
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          47
+        ],
+        "got": [
+          200,
+          47
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          46
+        ],
+        "got": [
+          200,
+          46
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          43
+        ],
+        "got": [
+          200,
+          43
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          45
+        ],
+        "got": [
+          200,
+          45
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          45
+        ],
+        "got": [
+          200,
+          45
+        ],
+        "ok": true
+      },
+      {
+        "probe": "pressing Stop twice is harmless",
+        "expected": 200,
+        "got": 200,
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          50
+        ],
+        "got": [
+          200,
+          50
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          49
+        ],
+        "got": [
+          200,
+          49
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          52
+        ],
+        "got": [
+          200,
+          52
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          51
+        ],
+        "got": [
+          200,
+          51
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          47
+        ],
+        "got": [
+          200,
+          47
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          51
+        ],
+        "got": [
+          200,
+          51
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          53
+        ],
+        "got": [
+          200,
+          53
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          50
+        ],
+        "got": [
+          200,
+          50
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          53
+        ],
+        "got": [
+          200,
+          53
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          48
+        ],
+        "got": [
+          200,
+          48
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          52
+        ],
+        "got": [
+          200,
+          52
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           49
         ],
         "got": [
@@ -1759,66 +1904,6 @@
         "ok": true
       },
       {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          52
-        ],
-        "got": [
-          200,
-          52
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          53
-        ],
-        "got": [
-          200,
-          53
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          51
-        ],
-        "got": [
-          200,
-          51
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          53
-        ],
-        "got": [
-          200,
-          53
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          56
-        ],
-        "got": [
-          200,
-          56
-        ],
-        "ok": true
-      },
-      {
         "probe": "pressing Stop twice is harmless",
         "expected": 200,
         "got": 200,
@@ -1840,6 +1925,30 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          58
+        ],
+        "got": [
+          200,
+          58
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          50
+        ],
+        "got": [
+          200,
+          50
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           56
         ],
         "got": [
@@ -1864,11 +1973,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          63
+          56
         ],
         "got": [
           200,
-          63
+          56
         ],
         "ok": true
       },
@@ -1888,47 +1997,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          61
+          62
         ],
         "got": [
           200,
-          61
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          55
-        ],
-        "got": [
-          200,
-          55
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          63
-        ],
-        "got": [
-          200,
-          63
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          56
-        ],
-        "got": [
-          200,
-          56
+          62
         ],
         "ok": true
       },
@@ -1948,59 +2021,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          67
+          60
         ],
         "got": [
           200,
-          67
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          64
-        ],
-        "got": [
-          200,
-          64
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          65
-        ],
-        "got": [
-          200,
-          65
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          65
-        ],
-        "got": [
-          200,
-          65
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          58
-        ],
-        "got": [
-          200,
-          58
+          60
         ],
         "ok": true
       },
@@ -2020,47 +2045,47 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          66
-        ],
-        "got": [
-          200,
-          66
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          64
-        ],
-        "got": [
-          200,
-          64
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          67
-        ],
-        "got": [
-          200,
-          67
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
           63
         ],
         "got": [
           200,
           63
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          70
+        ],
+        "got": [
+          200,
+          70
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          60
+        ],
+        "got": [
+          200,
+          60
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          68
+        ],
+        "got": [
+          200,
+          68
         ],
         "ok": true
       },
@@ -2080,11 +2105,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          65
+          64
         ],
         "got": [
           200,
-          65
+          64
         ],
         "ok": true
       },
@@ -2092,11 +2117,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          71
+          62
         ],
         "got": [
           200,
-          71
+          62
         ],
         "ok": true
       },
@@ -2104,11 +2129,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          75
+          70
         ],
         "got": [
           200,
-          75
+          70
         ],
         "ok": true
       },
@@ -2116,11 +2141,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          66
+          73
         ],
         "got": [
           200,
-          66
+          73
         ],
         "ok": true
       },
@@ -2140,11 +2165,71 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          77
+          78
         ],
         "got": [
           200,
-          77
+          78
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          80
+        ],
+        "got": [
+          200,
+          80
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          79
+        ],
+        "got": [
+          200,
+          79
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          73
+        ],
+        "got": [
+          200,
+          73
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          79
+        ],
+        "got": [
+          200,
+          79
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          71
+        ],
+        "got": [
+          200,
+          71
         ],
         "ok": true
       },
@@ -2164,11 +2249,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          78
+          81
         ],
         "got": [
           200,
-          78
+          81
         ],
         "ok": true
       },
@@ -2176,11 +2261,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          74
+          80
         ],
         "got": [
           200,
-          74
+          80
         ],
         "ok": true
       },
@@ -2188,83 +2273,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          76
+          83
         ],
         "got": [
           200,
-          76
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          78
-        ],
-        "got": [
-          200,
-          78
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          77
-        ],
-        "got": [
-          200,
-          77
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          71
-        ],
-        "got": [
-          200,
-          71
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          71
-        ],
-        "got": [
-          200,
-          71
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          78
-        ],
-        "got": [
-          200,
-          78
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          78
-        ],
-        "got": [
-          200,
-          78
+          83
         ],
         "ok": true
       },
@@ -2284,6 +2297,30 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          83
+        ],
+        "got": [
+          200,
+          83
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          78
+        ],
+        "got": [
+          200,
+          78
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           74
         ],
         "got": [
@@ -2296,23 +2333,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          81
+          85
         ],
         "got": [
           200,
-          81
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          77
-        ],
-        "got": [
-          200,
-          77
+          85
         ],
         "ok": true
       },
@@ -2332,11 +2357,35 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          84
+        ],
+        "got": [
+          200,
+          84
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           82
         ],
         "got": [
           200,
           82
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          87
+        ],
+        "got": [
+          200,
+          87
         ],
         "ok": true
       },
@@ -2368,11 +2417,35 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          85
+          89
         ],
         "got": [
           200,
-          85
+          89
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          91
+        ],
+        "got": [
+          200,
+          91
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          79
+        ],
+        "got": [
+          200,
+          79
         ],
         "ok": true
       },
@@ -2392,155 +2465,11 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          89
-        ],
-        "got": [
-          200,
-          89
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          89
-        ],
-        "got": [
-          200,
-          89
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          90
-        ],
-        "got": [
-          200,
-          90
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          94
-        ],
-        "got": [
-          200,
-          94
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
           91
         ],
         "got": [
           200,
           91
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          91
-        ],
-        "got": [
-          200,
-          91
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          86
-        ],
-        "got": [
-          200,
-          86
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          88
-        ],
-        "got": [
-          200,
-          88
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          90
-        ],
-        "got": [
-          200,
-          90
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          96
-        ],
-        "got": [
-          200,
-          96
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          97
-        ],
-        "got": [
-          200,
-          97
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          97
-        ],
-        "got": [
-          200,
-          97
-        ],
-        "ok": true
-      },
-      {
-        "probe": "a piece sent twice is ignored",
-        "expected": [
-          200,
-          99
-        ],
-        "got": [
-          200,
-          99
         ],
         "ok": true
       },
@@ -2560,11 +2489,59 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
-          100
+          83
         ],
         "got": [
           200,
-          100
+          83
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          97
+        ],
+        "got": [
+          200,
+          97
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          89
+        ],
+        "got": [
+          200,
+          89
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          85
+        ],
+        "got": [
+          200,
+          85
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          86
+        ],
+        "got": [
+          200,
+          86
         ],
         "ok": true
       },
@@ -2596,11 +2573,71 @@
         "probe": "a piece sent twice is ignored",
         "expected": [
           200,
+          98
+        ],
+        "got": [
+          200,
+          98
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          101
+        ],
+        "got": [
+          200,
+          101
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          101
+        ],
+        "got": [
+          200,
+          101
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          98
+        ],
+        "got": [
+          200,
+          98
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
           102
         ],
         "got": [
           200,
           102
+        ],
+        "ok": true
+      },
+      {
+        "probe": "a piece sent twice is ignored",
+        "expected": [
+          200,
+          107
+        ],
+        "got": [
+          200,
+          107
         ],
         "ok": true
       },

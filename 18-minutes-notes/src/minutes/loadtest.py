@@ -75,7 +75,8 @@ def _free_port() -> int:
 class Server:
     def __init__(self, app):
         self.port = _free_port()
-        self.server = uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", port=self.port, log_level="warning"))
+        config = uvicorn.Config(app, host="127.0.0.1", port=self.port, log_level="warning", timeout_keep_alive=30)
+        self.server = uvicorn.Server(config)
         self.thread = threading.Thread(target=self.server.run, daemon=True)
 
     def __enter__(self):
@@ -102,6 +103,7 @@ class Job:
     queued_at: float = 0.0
     done_at: float | None = None
     status: str | None = None
+    read_retries: int = 0
 
 
 @dataclass
@@ -199,7 +201,13 @@ async def _upload(p: Person, job: Job, path: Path) -> None:
 
 async def _wait(p: Person, job: Job, deadline: float) -> None:
     while time.monotonic() < deadline:
-        r = await p.client.get(f"/api/notes/{job.note_id}")
+        try:
+            r = await p.client.get(f"/api/notes/{job.note_id}")
+        except httpx.TransportError:
+            # the server closed an idle keep-alive connection just as it was reused; a browser retries a read too
+            job.read_retries += 1
+            await asyncio.sleep(0.25)
+            continue
         st = r.json().get("status")
         if st in ("done", "error"):
             job.status, job.done_at = st, time.monotonic()
@@ -401,6 +409,7 @@ async def phase_http(settings: Settings, store: Store, files: dict, users: int, 
         "wait_p50_s": round(_pct(waits, 0.5), 2),
         "wait_p95_s": round(_pct(waits, 0.95), 2),
         "seconds_per_audio_minute_median": round(statistics.median(per_minute), 2) if per_minute else None,
+        "status_reads_retried_after_a_dropped_connection": sum(j.read_retries for j in jobs),
         "probes": probes.results,
     }
 

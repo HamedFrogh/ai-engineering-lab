@@ -12,11 +12,11 @@
 | People charged the wrong minutes | 0 |
 | Audio kept or deleted against the person's choice | 0 |
 | Audio parts transcribed twice | 0 of 93 |
-| Wait from upload to finished note, p50 / p95 | 8.22 s / 15.21 s (gate 60 s) |
+| Wait from upload to finished note, p50 / p95 | 8.39 s / 14.96 s (gate 60 s) |
 
 Things that must be refused or handled:
 
-- ✅ a piece sent twice is ignored (204 times)
+- ✅ a piece sent twice is ignored (207 times)
 - ✅ chunk sent out of order is refused with the expected number (8 times)
 - ✅ pressing Stop twice is harmless (6 times)
 - ✅ someone else's note
