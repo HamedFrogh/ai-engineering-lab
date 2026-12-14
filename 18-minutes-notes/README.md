@@ -202,8 +202,8 @@ product feature, not a checkbox to hide.
 - Real Whisper was not run on this machine; it runs only in CI, on synthetic espeak-ng speech, not on real people
   in a real room.
 - Gemini (transcription and summary) was only tested against a mocked API written from its public format.
-- No real people used it, the Render deploy steps were not run, and the Docker image is built and started in CI,
-  not on a real host.
+- No real people used it. The Docker image is built and started in CI; the live demo linked at the top was set up
+  separately, and its recording page was not tried in a real browser as part of this work.
 - Summary quality was measured on generated meetings and six hand-written transcripts; real meetings will score
   lower than the generated ones.
 
