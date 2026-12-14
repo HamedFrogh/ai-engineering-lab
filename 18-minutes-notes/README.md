@@ -86,8 +86,10 @@ The same load test passes on Postgres in CI (jobs are claimed with `SKIP LOCKED`
 
 **Real speech recognition.** A CI job speaks three scripts (a standup, a lecture, a client call) with the espeak-ng
 voice, puts them through the whole pipeline with faster-whisper, and fails if the word error rate is above 30% or
-fewer than 75% of the spoken action items are found. The voice is synthetic and clean, so this is a floor, not a
-measure of a noisy room.
+fewer than 75% of the spoken action items are found. With Whisper `base.en` the word error rate is 6.1% (2.8% to
+9.3% per script) and 3 of the 4 spoken tasks are found with the right owner; the fourth was misheard by the speech
+model ("collect the homework on Thursday" came out as "collect the phone where concerts date"). The voice is
+synthetic and clean, so this says the pipeline works with a real model, not how it does in a noisy room.
 
 ## Run it
 
