@@ -1,0 +1,123 @@
+{
+  "synthetic": {
+    "en": {
+      "meetings": 400,
+      "gold_action_items": 1197,
+      "action_recall": 0.905,
+      "action_precision": 1.0,
+      "owner_accuracy": 0.993,
+      "due_accuracy": 0.992,
+      "decision_recall": 0.821,
+      "decision_precision": 1.0,
+      "grounded": 1.0,
+      "traps": 872,
+      "example_misses": [
+        "synthetic-en-1800006: update the onboarding guide",
+        "synthetic-en-1800013: write the test plan for the release",
+        "synthetic-en-1800014: update the onboarding guide",
+        "synthetic-en-1800019: call the supplier about the delivery delay",
+        "synthetic-en-1800021: migrate the reports to the new dashboard",
+        "synthetic-en-1800024: migrate the reports to the new dashboard",
+        "synthetic-en-1800026: review the pull request for the payment page",
+        "synthetic-en-1800027: migrate the reports to the new dashboard"
+      ],
+      "example_extras": []
+    },
+    "ru": {
+      "meetings": 400,
+      "gold_action_items": 1189,
+      "action_recall": 0.891,
+      "action_precision": 0.977,
+      "owner_accuracy": 1.0,
+      "due_accuracy": 0.851,
+      "decision_recall": 0.804,
+      "decision_precision": 1.0,
+      "grounded": 1.0,
+      "traps": 897,
+      "example_misses": [
+        "synthetic-ru-1800011: подготовить слайды для совета директоров",
+        "synthetic-ru-1800013: подготовить слайды для совета директоров",
+        "synthetic-ru-1800024: исправить ошибку входа на андроиде",
+        "synthetic-ru-1800025: позвонить поставщику насчёт задержки",
+        "synthetic-ru-1800025: обновить инструкцию для новых сотрудников",
+        "synthetic-ru-1800028: обновить инструкцию для новых сотрудников",
+        "synthetic-ru-1800029: исправить ошибку входа на андроиде",
+        "synthetic-ru-1800030: подготовить слайды для совета директоров"
+      ],
+      "example_extras": [
+        "synthetic-ru-1800027: Запустить страницу записи первого марта",
+        "synthetic-ru-1800046: Запустить страницу записи первого марта",
+        "synthetic-ru-1800075: Запустить страницу записи первого марта",
+        "synthetic-ru-1800086: Запустить страницу записи первого марта",
+        "synthetic-ru-1800090: Запустить страницу записи первого марта",
+        "synthetic-ru-1800106: Запустить страницу записи первого марта",
+        "synthetic-ru-1800111: Запустить страницу записи первого марта Хорошо, дальше",
+        "synthetic-ru-1800117: Запустить страницу записи первого марта"
+      ]
+    },
+    "en_no_noise": {
+      "meetings": 100,
+      "gold_action_items": 296,
+      "action_recall": 0.986,
+      "action_precision": 1.0,
+      "owner_accuracy": 1.0,
+      "due_accuracy": 1.0,
+      "decision_recall": 0.961,
+      "decision_precision": 1.0,
+      "grounded": 1.0,
+      "traps": 220,
+      "example_misses": [
+        "synthetic-en-1850002: migrate the reports to the new dashboard",
+        "synthetic-en-1850004: migrate the reports to the new dashboard",
+        "synthetic-en-1850017: migrate the reports to the new dashboard",
+        "synthetic-en-1850048: migrate the reports to the new dashboard"
+      ],
+      "example_extras": []
+    }
+  },
+  "heldout": {
+    "en": {
+      "meetings": 4,
+      "gold_action_items": 12,
+      "action_recall": 0.5,
+      "action_precision": 0.667,
+      "owner_accuracy": 1.0,
+      "due_accuracy": 0.833,
+      "decision_recall": 0.333,
+      "decision_precision": 1.0,
+      "grounded": 1.0,
+      "traps": 0,
+      "example_misses": [
+        "lecture-en: email me your group names",
+        "sales-call-en: send me a short proposal I can show to my partner",
+        "standup-en: ping her today about the icons",
+        "study-group-en: Asel takes linear regression and Timur takes decision trees",
+        "study-group-en: do clustering",
+        "study-group-en: make a two-page summary of our topic"
+      ],
+      "example_extras": [
+        "sales-call-en: Check if we have an integration",
+        "standup-en: Write to them right after this",
+        "study-group-en: Book it"
+      ]
+    },
+    "ru": {
+      "meetings": 2,
+      "gold_action_items": 4,
+      "action_recall": 0.75,
+      "action_precision": 0.75,
+      "owner_accuracy": 1.0,
+      "due_accuracy": 0.667,
+      "decision_recall": 0.5,
+      "decision_precision": 1.0,
+      "grounded": 1.0,
+      "traps": 0,
+      "example_misses": [
+        "lecture-ru: реализуйте обратное распространение для сети с одним скрытым слоем на numpy"
+      ],
+      "example_extras": [
+        "planning-ru: Возьму на себя, обновлю"
+      ]
+    }
+  }
+}

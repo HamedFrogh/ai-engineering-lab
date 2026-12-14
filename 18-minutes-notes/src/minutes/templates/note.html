@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}{{ note.title }} · {{ site }}{% endblock %}
+{% block body_class %}app{% endblock %}
+{% block body %}
+<header class="top">
+  <a class="brand" href="/">← {{ site }}</a>
+  <nav><a href="/privacy">Privacy</a></nav>
+</header>
+<main class="wide" id="note" data-id="{{ note.id }}">
+  <div class="row between">
+    <h1 id="title" class="editable" title="Rename">{{ note.title }}</h1>
+    <div class="row" id="actions">
+      <button type="button" id="rename">Rename</button>
+      <button type="button" id="delete" class="danger">Delete</button>
+    </div>
+  </div>
+  <p class="muted" id="meta"></p>
+
+  <section id="progress" class="card" hidden>
+    <p id="stage">Waiting to start…</p>
+    <progress id="bar" max="1" value="0"></progress>
+    <p class="muted">You can leave this page. The note keeps going and will be here when it's done.</p>
+  </section>
+
+  <section id="failed" class="card error-card" hidden>
+    <p id="error"></p>
+    <button type="button" id="retry">Try again</button>
+  </section>
+
+  <div id="done" hidden>
+    <audio id="player" controls preload="none" hidden></audio>
+    <section class="card summary">
+      <h2>Summary</h2>
+      <p id="overview"></p>
+      <p class="warn" id="truncated" hidden></p>
+      <p class="muted" id="fallback" hidden></p>
+      <div id="s-actions"><h3>Action items</h3><ul></ul></div>
+      <div id="s-decisions"><h3>Decisions</h3><ul></ul></div>
+      <div id="s-points"><h3>Key points</h3><ul></ul></div>
+      <div id="s-questions"><h3>Open questions</h3><ul></ul></div>
+      <div class="row">
+        <span class="muted">Download:</span>
+        {% for fmt in ['pdf', 'md', 'txt', 'srt', 'vtt'] %}<a class="button" href="/api/notes/{{ note.id }}/export/{{ fmt }}">{{ fmt.upper() }}</a>{% endfor %}
+        <button type="button" id="resummarize">Write the summary again</button>
+      </div>
+    </section>
+    <section>
+      <div class="row between">
+        <h2>Transcript</h2>
+        <input type="search" id="find" placeholder="Find in transcript" aria-label="Find in transcript">
+      </div>
+      <p class="muted" id="find-count"></p>
+      <ol id="transcript" class="transcript"></ol>
+    </section>
+  </div>
+</main>
+<script src="/static/app.js"></script>
+{% endblock %}

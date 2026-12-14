@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Admin · {{ site }}{% endblock %}
+{% block body %}
+<main class="wide">
+  <a class="brand" href="/">{{ site }}</a>
+  <h1>Admin</h1>
+  <p class="muted">{{ stats.users }} users · {{ stats.notes }} notes · {{ stats.minutes_24h }} audio minutes in the last 24 hours ·
+    {{ stats.get('notes_queued', 0) }} waiting, {{ stats.get('notes_working', 0) }} in progress, {{ stats.get('notes_error', 0) }} failed ·
+    {{ disk_free_gb }} GB disk free · speech to text: {{ transcriber }}</p>
+  <h2>Free AI usage (whole site)</h2>
+  <table class="grid">
+    <tr><th>Provider</th><th>Last minute</th><th>Last 24 hours</th></tr>
+    {% for name, u in providers.items() %}
+    <tr><td>{{ name }}</td><td>{{ u.minute }} / {{ u.per_minute }}</td><td>{{ u.day }} / {{ u.per_day }}</td></tr>
+    {% endfor %}
+  </table>
+  <p class="muted">Each person by default: {{ limits.notes_per_day }} notes and {{ limits.audio_minutes_per_day }} audio minutes a day, up to {{ limits.max_minutes_per_note }} minutes a note.</p>
+  <h2>Users</h2>
+  <form method="get" action="/admin" class="row"><input name="q" value="{{ q }}" placeholder="Search by email"><button type="submit">Search</button></form>
+  <table class="grid">
+    <tr><th>Email</th><th>Notes</th><th>Minutes today</th><th>Status</th><th></th></tr>
+    {% for u in users %}
+    <tr>
+      <td>{{ u.email }}{% if u.is_admin %} (admin){% endif %}</td>
+      <td>{{ u.notes }}</td>
+      <td>{{ u.minutes_today }}</td>
+      <td>{{ "switched off" if u.disabled else "active" }}</td>
+      <td>
+        <form method="post" action="/admin/users/{{ u.id }}" class="row">
+          <input type="hidden" name="csrf" value="{{ csrf }}">
+          {% if u.disabled %}<button name="action" value="enable">Switch on</button>
+          {% elif not u.is_admin %}<button name="action" value="disable">Switch off</button>{% endif %}
+          <input name="daily_minutes" size="5" placeholder="min/day" inputmode="numeric">
+          <button name="action" value="limit">Set limit</button>
+        </form>
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+</main>
+{% endblock %}

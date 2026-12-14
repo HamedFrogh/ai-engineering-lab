@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Create an account · {{ site }}{% endblock %}
+{% block content %}
+<h1>Create an account</h1>
+{% if not open %}
+<p class="error">Sign-up is closed on this site.</p>
+{% else %}
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+<form method="post" action="/signup" class="card">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label>Email <input type="email" name="email" required autocomplete="email" value="{{ form.get('email') or '' }}"></label>
+  <label>Password (at least 10 characters) <input type="password" name="password" required minlength="10" autocomplete="new-password"></label>
+  {% if invite %}<label>Invite code <input name="invite" required autocomplete="off"></label>{% endif %}
+  <label class="check"><input type="checkbox" name="accept" value="1"> I have read the <a href="/privacy">privacy and recording note</a>, and I will only record people who know and agree.</label>
+  <button type="submit" class="primary">Create account</button>
+</form>
+{% endif %}
+<p class="muted">Have an account? <a href="/login">Sign in</a></p>
+{% endblock %}

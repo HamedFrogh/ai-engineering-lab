@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Privacy and recording · {{ site }}{% endblock %}
+{% block content %}
+<h1>Privacy and recording</h1>
+<div class="prose">
+<p>This is a template. Whoever runs this site should fill in their name and a contact address, and check it with someone who knows the law where they and their users are.</p>
+<h2>Recording other people</h2>
+<p>Only record people who know they are being recorded and agree to it. In many places recording a conversation without
+everyone's consent is against the law, and lecturers, schools and employers often have their own rules. Before every
+recording this site asks you to confirm that everyone knows, and saves the time you confirmed it.</p>
+<h2>What is stored</h2>
+<ul>
+  <li>Your email and a hash of your password (never the password itself).</li>
+  <li>Your transcripts and summaries, until you delete them or your account.</li>
+  <li>The audio only while it is being transcribed. It is deleted as soon as the transcript is done, unless you ticked
+  "keep the audio" for that note.</li>
+  <li>Counts of how much you used today, so the free service stays available for everyone.</li>
+</ul>
+<h2>Where your audio goes</h2>
+{% if transcriber_kind.startswith('gemini') %}
+<p>This site sends your audio and transcript to Google's Gemini API to transcribe and summarise them. On Google's free
+tier, what you send may be used to improve Google's products. Don't record anything you wouldn't share with Google.</p>
+{% elif transcriber_kind.startswith('whisper') %}
+<p>Your audio is transcribed on this site's own server with an open speech model (Whisper), and is not sent anywhere else.
+Summaries are written on this server too, unless the site's owner set up Google's Gemini API for summaries, in which case
+the transcript text (not the audio) is sent to Google.</p>
+{% else %}
+<p>This site is running in demo mode: recordings are not really transcribed.</p>
+{% endif %}
+<h2>Deleting</h2>
+<p>You can delete any note, or your whole account and everything in it, from the site. Deletion is immediate.</p>
+<h2>Accuracy</h2>
+<p>Transcripts and summaries are made by software and can be wrong, especially names, numbers and noisy audio. Every
+summary point links to the moment in the transcript it came from, so you can check it.</p>
+</div>
+<p><a href="/">Back</a></p>
+{% endblock %}

@@ -1,0 +1,97 @@
+{
+ "language": "en",
+ "lines": [
+  [
+   0.0,
+   5.32,
+   "So we have the exam in two weeks and there's way too much material."
+  ],
+  [
+   5.92,
+   7.92,
+   "Let's split the topics."
+  ],
+  [
+   8.52,
+   11.94,
+   "Asel takes linear regression and Timur takes decision trees."
+  ],
+  [
+   12.54,
+   15.58,
+   "I'll do clustering, I kind of like it."
+  ],
+  [
+   16.18,
+   18.18,
+   "Who does neural networks?"
+  ],
+  [
+   18.78,
+   24.1,
+   "Nobody wants neural networks, right? We still need to figure out who does that."
+  ],
+  [
+   24.7,
+   29.64,
+   "Each of us makes a two-page summary of our topic by Sunday night."
+  ],
+  [
+   30.24,
+   34.42,
+   "And we meet again on Monday in the library at six."
+  ],
+  [
+   35.02,
+   38.44,
+   "Timur, can you book a room in the library?"
+  ],
+  [
+   39.04,
+   41.04,
+   "Yeah, I'll book it tonight."
+  ],
+  [
+   41.64,
+   45.82,
+   "Should we also do old exam papers together? Maybe next time."
+  ],
+  [
+   46.42,
+   48.42,
+   "Okay, see you Monday."
+  ]
+ ],
+ "actions": [
+  {
+   "line": 2,
+   "task": "Asel takes linear regression and Timur takes decision trees",
+   "owner": "Asel",
+   "due": null
+  },
+  {
+   "line": 3,
+   "task": "do clustering",
+   "owner": null,
+   "due": null
+  },
+  {
+   "line": 6,
+   "task": "make a two-page summary of our topic",
+   "owner": null,
+   "due": "sunday"
+  },
+  {
+   "line": 8,
+   "task": "book a room in the library",
+   "owner": "Timur",
+   "due": null
+  }
+ ],
+ "decisions": [
+  {
+   "line": 7,
+   "text": "meet again on Monday in the library at six"
+  }
+ ]
+}

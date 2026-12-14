@@ -1,0 +1,14 @@
+{
+  "lines": [
+    "Today we are going to talk about supply and demand.",
+    "When the price of a product goes up, people usually buy less of it.",
+    "This relationship is called the law of demand.",
+    "On the other hand, sellers want to sell more when the price is higher.",
+    "The point where the two curves meet is called the market equilibrium.",
+    "For next week, please read chapter four of the textbook.",
+    "Maria will collect the homework on Thursday."
+  ],
+  "actions": [
+    {"owner": "Maria", "words": ["homework"]}
+  ]
+}

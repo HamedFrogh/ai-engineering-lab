@@ -1,0 +1,14 @@
+{
+  "lines": [
+    "Thank you for joining the call today.",
+    "Our team needs a simple website with online booking and payments.",
+    "The budget for the first version is about two thousand dollars.",
+    "We agreed to start the project on the first of February.",
+    "Tom will prepare the contract and send it tomorrow.",
+    "Could you share three examples of your previous work?",
+    "Great, talk to you next week."
+  ],
+  "actions": [
+    {"owner": "Tom", "words": ["contract"]}
+  ]
+}

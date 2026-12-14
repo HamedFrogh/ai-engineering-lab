@@ -1,0 +1,107 @@
+{
+ "language": "en",
+ "lines": [
+  [
+   0.0,
+   5.32,
+   "Good morning everyone, let's keep this short because Nurlan has a call at ten."
+  ],
+  [
+   5.92,
+   10.48,
+   "Yesterday I finished the export to Excel and it's in review now."
+  ],
+  [
+   11.08,
+   16.02,
+   "The only blocker is that the staging database keeps running out of disk."
+  ],
+  [
+   16.62,
+   21.94,
+   "Nurlan, could you ask the hosting company to give us more space on staging?"
+  ],
+  [
+   22.54,
+   25.58,
+   "Sure, I'll write to them right after this."
+  ],
+  [
+   26.18,
+   28.84,
+   "Great. Kamila, how's the checkout redesign going?"
+  ],
+  [
+   29.44,
+   33.62,
+   "Almost done, I just need the final icons from the designer."
+  ],
+  [
+   34.22,
+   37.26,
+   "I can ping her today about the icons."
+  ],
+  [
+   37.86,
+   41.66,
+   "Thanks. Oh, and the client wants a demo on Thursday."
+  ],
+  [
+   42.26,
+   45.68,
+   "Kamila will run the demo on Thursday at three."
+  ],
+  [
+   46.28,
+   49.32,
+   "Do we have test accounts for the demo?"
+  ],
+  [
+   49.92,
+   54.1,
+   "Not yet. Daniyar, please create three test accounts before Wednesday evening."
+  ],
+  [
+   54.7,
+   61.92,
+   "We talked about it last week and we're keeping the old login page until the new one passes testing."
+  ],
+  [
+   62.52,
+   64.52,
+   "Okay, that's it, thanks."
+  ]
+ ],
+ "actions": [
+  {
+   "line": 3,
+   "task": "ask the hosting company to give us more space on staging",
+   "owner": "Nurlan",
+   "due": null
+  },
+  {
+   "line": 7,
+   "task": "ping her today about the icons",
+   "owner": null,
+   "due": "today"
+  },
+  {
+   "line": 9,
+   "task": "run the demo on Thursday at three",
+   "owner": "Kamila",
+   "due": "thursday"
+  },
+  {
+   "line": 11,
+   "task": "create three test accounts",
+   "owner": "Daniyar",
+   "due": "wednesday"
+  }
+ ],
+ "decisions": [
+  {
+   "line": 12,
+   "text": "keeping the old login page until the new one passes testing"
+  }
+ ]
+}
