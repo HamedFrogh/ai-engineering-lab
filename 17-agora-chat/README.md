@@ -1,5 +1,7 @@
 # Agora: a ChatGPT-style chat site that runs on free AI models
 
+**Live demo:** https://agora-chat-c578.onrender.com : create an account and chat. With no key it answers with the offline demo model (`AGORA_DEMO_MODEL=1`), which only echoes; add `GEMINI_API_KEY` (or `OPENROUTER_API_KEY`) in Render for real answers. Accounts and chats are wiped when the server restarts unless `DATABASE_URL` points at a Postgres database. It runs on Render's free plan, which sleeps when nobody uses it, so the first visit after a quiet spell can take up to a minute.
+
 Agora is a chat website in the style of ChatGPT or Claude: a sidebar of saved conversations, answers that stream in
 word by word, Markdown and code blocks with a Copy button, files and pictures in the question, and a model picker.
 The difference is that every model behind it is free: Google Gemini's free tier, the free models on OpenRouter,

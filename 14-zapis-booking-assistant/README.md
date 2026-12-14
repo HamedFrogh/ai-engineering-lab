@@ -1,5 +1,7 @@
 # Zapis: a booking assistant for salons and clinics, in Russian, Kazakh and English
 
+**Live demo:** https://zapis-booking-assistant.onrender.com : the web chat for a sample salon, Aru Beauty Studio. It runs with no AI key. The admin page is at `/admin?key=...` with the `ZAPIS_ADMIN_KEY` set in Render. Telegram and WhatsApp turn on when `TELEGRAM_BOT_TOKEN` or `WHATSAPP_TOKEN` and `WHATSAPP_PHONE_ID` are added; `ZAPIS_LLM=gemini` plus `GEMINI_API_KEY` adds the optional Gemini reader. Bookings are wiped when the server restarts. It runs on Render's free plan, which sleeps when nobody uses it, so the first visit after a quiet spell can take up to a minute.
+
 Small service businesses in Kazakhstan take most bookings by WhatsApp, Telegram and Instagram
 messages. Someone has to answer every "можно на маникюр завтра в 5?" by hand, check a paper or
 Excel schedule, confirm, and remember to remind the client. Messages that arrive at 11 pm or
