@@ -27,7 +27,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("check", help="check the committed report against the gates")
     sub.add_parser("maintenance", help="delete expired photos, old chats, sessions and codes")
     sub.add_parser("validate", help="check the universities file")
-    demo = sub.add_parser("demo", help="create verified demo students at demo.edu (QUAD_DEV=1 only)")
+    demo = sub.add_parser("demo", help="create verified demo students at demo.edu (QUAD_DEV=1 or QUAD_DEMO=1)")
     demo.add_argument("--count", type=int, default=12)
     args = parser.parse_args(argv)
 
@@ -90,8 +90,8 @@ def _demo(quad, count: int) -> int:
     from .core import next_cutoff
     from .db import users
 
-    if not quad.settings.dev_mode:
-        print("demo users are only for QUAD_DEV=1", file=sys.stderr)
+    if not (quad.settings.dev_mode or quad.settings.demo_mode):
+        print("demo users are only for QUAD_DEV=1 or QUAD_DEMO=1", file=sys.stderr)
         return 1
     rng = random.Random(1)
     uni = quad.settings.university("demo")

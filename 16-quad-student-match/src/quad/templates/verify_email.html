@@ -4,6 +4,7 @@
 <section class="card narrow">
   <h1>Check your email</h1>
   <p>If <strong>{{ email }}</strong> is new here, we sent it a 6-digit code. It works for 30 minutes.</p>
+  {% if demo_code %}<p class="info">Demo: your code is <strong>{{ demo_code }}</strong></p>{% endif %}
   {% if error %}<p class="error">{{ error }}</p>{% endif %}
   {% if info %}<p class="info">{{ info }}</p>{% endif %}
   <form method="post" action="/verify-email">

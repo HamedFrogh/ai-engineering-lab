@@ -177,3 +177,50 @@ def test_login_with_unconfirmed_email_goes_to_the_code_page(app, quad):
     c = client(app)
     r = post(c, "/login", "/login", {"email": "aru@demo.edu", "password": "correct horse battery"})
     assert "Check your email" in r.text
+
+
+def test_public_demo_shows_the_code_and_passes_any_card_without_keeping_it(tmp_path):
+    from quad.config import for_tests
+    from quad.core import Quad
+
+    s = for_tests(
+        database_url=f"sqlite:///{tmp_path / 'demo.db'}", dev_mode=False, demo_mode=True, mail_backend="console"
+    )
+    q = Quad(s)
+    c = client(create_app(s, q))
+    assert "Public demo" in c.get("/").text
+    # Real university addresses are refused in the public demo; only demo.edu works.
+    r = post(
+        c,
+        "/signup",
+        "/signup",
+        {"email": "a@nu.edu.kz", "password": "correct horse battery", "birth_date": "2004-03-01", "accept": "1"},
+    )
+    assert r.status_code == 400
+    r = post(
+        c,
+        "/signup",
+        "/signup",
+        {"email": "aru@demo.edu", "password": "correct horse battery", "birth_date": "2004-03-01", "accept": "1"},
+    )
+    code = q.mailer.last_code("aru@demo.edu")
+    assert r.status_code == 200 and f"your code is <strong>{code}</strong>" in r.text
+    r = c.post("/verify-email", data={"csrf": csrf(r.text), "email": "aru@demo.edu", "code": code})
+    assert "upload any picture" in r.text
+    r = c.post("/verify-id", data={"csrf": csrf(r.text)}, files={"card": ("card.jpg", JPEG, "image/jpeg")})
+    assert r.status_code == 200 and "verified until" in r.text
+    from sqlalchemy import select
+
+    from quad.db import id_checks
+
+    with q.engine.connect() as conn:
+        assert conn.execute(select(id_checks.c.photo)).scalar() is None
+    # Signing up again with a taken address must not show any code on screen.
+    c2 = client(create_app(s, q))
+    r = post(
+        c2,
+        "/signup",
+        "/signup",
+        {"email": "aru@demo.edu", "password": "correct horse battery", "birth_date": "2004-03-01", "accept": "1"},
+    )
+    assert "your code is" not in r.text

@@ -427,6 +427,18 @@ class Quad:
             if uni is None or not uni.require_id_card:
                 raise QuadError("Your university doesn't need a card check.")
             ratelimit.hit(conn, f"idcard:{user_id}", self.limits.id_uploads_per_day, timedelta(days=1), "upload")
+            if self.settings.demo_mode and uni.demo_only:
+                # Public demo: nobody reviews cards, so the photo is never stored and the check passes at once.
+                now = clock.now()
+                conn.execute(
+                    insert(id_checks).values(
+                        user_id=user_id, photo=None, mime=None, submitted_at=now, status="approved", reviewed_at=now
+                    )
+                )
+                conn.execute(
+                    update(users).where(users.c.id == user_id).values(verified_until=next_cutoff(uni, now.date()))
+                )
+                return
             # A new upload replaces one still waiting; the old photo is deleted.
             conn.execute(
                 update(id_checks)

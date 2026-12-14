@@ -43,6 +43,7 @@ class Settings:
     secret_key: str = "dev-secret-change-me"
     admin_emails: frozenset[str] = frozenset()
     dev_mode: bool = True
+    demo_mode: bool = False  # public demo: only demo universities, codes shown on screen, card photos not kept
     secure_cookies: bool = False
     mail_backend: str = "console"  # console | smtp | memory
     smtp_host: str = ""
@@ -64,7 +65,9 @@ class Settings:
     def university_for_email(self, email: str) -> University | None:
         domain = email.rsplit("@", 1)[-1].lower()
         for uni in self.universities:
-            if uni.demo_only and not self.dev_mode:
+            if self.demo_mode and not uni.demo_only:
+                continue
+            if uni.demo_only and not (self.dev_mode or self.demo_mode):
                 continue
             if domain in uni.email_domains:
                 return uni
@@ -114,6 +117,7 @@ def _flag(name: str, default: bool) -> bool:
 
 def from_env() -> Settings:
     dev = _flag("QUAD_DEV", False)
+    demo = _flag("QUAD_DEMO", False)
     secret = os.environ.get("QUAD_SECRET_KEY", "")
     if not secret:
         if not dev:
@@ -124,15 +128,16 @@ def from_env() -> Settings:
         url = "postgresql+psycopg://" + url[len("postgres://") :]
     elif url.startswith("postgresql://"):
         url = "postgresql+psycopg://" + url[len("postgresql://") :]
-    backend = os.environ.get("QUAD_MAIL", "console" if dev else "smtp")
-    if backend == "console" and not dev:
-        raise RuntimeError("QUAD_MAIL=console only works with QUAD_DEV=1; set up SMTP for real users")
+    backend = os.environ.get("QUAD_MAIL", "console" if dev or demo else "smtp")
+    if backend == "console" and not (dev or demo):
+        raise RuntimeError("QUAD_MAIL=console only works with QUAD_DEV=1 or QUAD_DEMO=1; set up SMTP for real users")
     admins = frozenset(e.strip().lower() for e in os.environ.get("QUAD_ADMIN_EMAILS", "").split(",") if e.strip())
     return Settings(
         database_url=url,
         secret_key=secret,
         admin_emails=admins,
         dev_mode=dev,
+        demo_mode=demo,
         secure_cookies=_flag("QUAD_SECURE_COOKIES", not dev),
         mail_backend=backend,
         smtp_host=os.environ.get("SMTP_HOST", ""),

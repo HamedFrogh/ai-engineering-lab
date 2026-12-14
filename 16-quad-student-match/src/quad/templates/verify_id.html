@@ -9,6 +9,7 @@
   {% elif not st.needs_id_card %}
     <p>Your university only needs your email. You're all set once your email is confirmed.</p>
   {% else %}
+    {% if demo %}<p class="info">Demo: upload any picture, not a real card. It isn't kept, and you're verified at once.</p>{% endif %}
     <p>One last step: upload a clear photo of your student card. A person on our team checks it, usually within a day.</p>
     <ul>
       <li>Your name, university and the card's expiry date must be readable.</li>

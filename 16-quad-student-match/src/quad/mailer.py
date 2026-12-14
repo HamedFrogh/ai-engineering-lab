@@ -25,6 +25,7 @@ class Mailer:
         if backend == "console":
             log.warning("DEV MAIL to %s | %s | %s", to, subject, body.replace("\n", " / "))
             self.outbox.append((to, subject, body))
+            del self.outbox[:-500]  # a long-running demo must not grow this forever
             return
         msg = EmailMessage()
         msg["From"] = self.settings.mail_from
@@ -36,6 +37,14 @@ class Mailer:
             if self.settings.smtp_user:
                 smtp.login(self.settings.smtp_user, self.settings.smtp_password)
             smtp.send_message(msg)
+
+    def code_in_newest(self, to: str) -> str | None:
+        """The code in the newest message to an address, or None if that message has no code.
+        The public demo shows this on screen, so an old code is never shown again."""
+        for addr, _subject, body in reversed(self.outbox):
+            if addr == to:
+                return next((w for w in body.split() if len(w) == 6 and w.isdigit()), None)
+        return None
 
     def last_code(self, to: str) -> str | None:
         """For tests and the dev console: the newest 6-digit code sent to an address."""

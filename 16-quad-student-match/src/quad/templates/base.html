@@ -23,6 +23,8 @@
     {% endif %}
   </nav>
 </header>
+{% if demo %}<p class="info demo-banner">Public demo: sign up with any made-up name@demo.edu address. Your code shows on screen,
+nothing is emailed, and everything is wiped when the server restarts. Password reset is off.</p>{% endif %}
 <main>
 {% block body %}{% endblock %}
 </main>

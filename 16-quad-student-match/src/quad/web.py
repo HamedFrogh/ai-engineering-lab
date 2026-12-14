@@ -111,6 +111,8 @@ def create_app(settings: Settings | None = None, quad: Quad | None = None) -> Fa
         sess = current(request)
         ctx.setdefault("user_id", sess[0] if sess else None)
         ctx.setdefault("is_admin", bool(sess) and quad_is_admin(sess[0]))
+        ctx.setdefault("demo", settings.demo_mode)
+        ctx.setdefault("demo_code", None)
         ctx["csrf"] = csrf_for(request)
         resp = templates.TemplateResponse(request, name, ctx, status_code=status_code)
         new = getattr(request.state, "new_anon_csrf", None)
@@ -171,7 +173,10 @@ def create_app(settings: Settings | None = None, quad: Quad | None = None) -> Fa
 
     @app.get("/", response_class=HTMLResponse)
     def index(request: Request):
-        unis = [u for u in settings.universities if settings.dev_mode or not u.demo_only]
+        if settings.demo_mode:
+            unis = [u for u in settings.universities if u.demo_only]
+        else:
+            unis = [u for u in settings.universities if settings.dev_mode or not u.demo_only]
         return render(request, "index.html", universities=unis)
 
     @app.get("/privacy", response_class=HTMLResponse)
@@ -185,6 +190,9 @@ def create_app(settings: Settings | None = None, quad: Quad | None = None) -> Fa
     @app.get("/safety", response_class=HTMLResponse)
     def safety(request: Request):
         return render(request, "safety.html")
+
+    def demo_code(email: str) -> str | None:
+        return quad.mailer.code_in_newest(email.strip().lower()) if settings.demo_mode else None
 
     # ------------------------------------------------------------------ accounts
     @app.get("/signup", response_class=HTMLResponse)
@@ -204,7 +212,8 @@ def create_app(settings: Settings | None = None, quad: Quad | None = None) -> Fa
             quad.signup(str(form.get("email") or ""), str(form.get("password") or ""), birth, _client_ip(request))
         except QuadError as exc:
             return render(request, "signup.html", 400, error=str(exc), form=form)
-        return render(request, "verify_email.html", email=str(form.get("email") or "").strip().lower(), error=None)
+        email = str(form.get("email") or "").strip().lower()
+        return render(request, "verify_email.html", email=email, error=None, demo_code=demo_code(email))
 
     @app.get("/verify-email", response_class=HTMLResponse)
     def verify_email_page(request: Request, email: str = ""):
@@ -222,6 +231,7 @@ def create_app(settings: Settings | None = None, quad: Quad | None = None) -> Fa
                 email=email,
                 error=None,
                 info="If that address needs a code, a new one is on its way.",
+                demo_code=demo_code(email),
             )
         try:
             uid = quad.verify_email(email, str(form.get("code") or ""))
