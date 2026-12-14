@@ -1,0 +1,97 @@
+name: 10 Tempo forecasting
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "10-tempo-forecasting/**"
+      - ".github/workflows/10-tempo-forecasting.yml"
+  pull_request:
+    paths:
+      - "10-tempo-forecasting/**"
+      - ".github/workflows/10-tempo-forecasting.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 10-tempo-forecasting
+
+env:
+  OMP_NUM_THREADS: "1"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 10-tempo-forecasting/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (no look-ahead, conformal coverage, ordered quantiles, forecast and order API)
+        run: pytest
+
+  quality-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 10-tempo-forecasting/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Gates on the committed report
+        run: tempo check
+      - name: Rerun the whole backtest on this runner and fail below the gates
+        run: tempo backtest --check | tee backtest.md
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tempo-backtest
+          path: 10-tempo-forecasting/backtest.md
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 10-tempo-forecasting/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Train on all history
+        run: tempo train
+      - name: Start the API, ask for a forecast and an order
+        run: |
+          tempo serve --port 8000 &
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf 'localhost:8000/v1/forecast/2/9?horizon=14&level=95' | tee forecast.json
+          python -c "import json; d=json.load(open('forecast.json'))['days']; assert len(d)==14 and all(x['low']<=x['median']<=x['high'] for x in d)"
+          curl -sf -X POST localhost:8000/v1/order -H 'content-type: application/json' \
+            -d '{"store": 2, "product": 9, "days": 7, "on_hand": 20}' | tee order.json
+          grep -q '"order":' order.json
+          curl -sf localhost:8000/metrics | tee metrics.txt
+          grep -q 'tempo_orders_total 1' metrics.txt

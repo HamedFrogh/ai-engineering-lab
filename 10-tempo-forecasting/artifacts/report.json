@@ -1,0 +1,105 @@
+{
+  "data": {
+    "series": 300,
+    "days": 910,
+    "zero_share": 0.19023809523809523,
+    "series_with_level_shift": 81,
+    "train_rows": 604800,
+    "test_rows": 193200,
+    "train_origins": 72,
+    "calibration_origins": 8,
+    "test_origins": 23
+  },
+  "timing": {
+    "fit_seconds": 65.1945785730004,
+    "predict_ms_per_1000_rows": 54.57540287266781
+  },
+  "point_mase": {
+    "seasonal_naive": 0.9243300268397114,
+    "seasonal_mean_4w": 0.7691921532488281,
+    "global_gbm_median": 0.646103664652378
+  },
+  "point_mase_by_week": {
+    "seasonal_naive": [
+      0.911687198641081,
+      0.9164730951267545,
+      0.9287554284641033,
+      0.9404043851269067
+    ],
+    "global_gbm_median": [
+      0.6339412403365493,
+      0.6412066811149325,
+      0.6491542986608243,
+      0.6601124384972056
+    ]
+  },
+  "wql": {
+    "global_gbm": 0.926354094730074,
+    "seasonal_naive": 2.314169028171362
+  },
+  "intervals": {
+    "80": {
+      "target": 0.8,
+      "naive_residual": {
+        "coverage": 0.7729554865424431,
+        "width": 2.4269272538700224
+      },
+      "quantile_model": {
+        "coverage": 0.7948498964803312,
+        "width": 2.117825673729185,
+        "coverage_shifted": 0.7933726032046154
+      },
+      "cqr": {
+        "coverage": 0.8053830227743272,
+        "width": 2.1426958481598817,
+        "coverage_shifted": 0.8041112161539766,
+        "coverage_by_week": [
+          0.8047412008281574,
+          0.8034782608695652,
+          0.8071014492753623,
+          0.8062111801242235
+        ]
+      }
+    },
+    "95": {
+      "target": 0.95,
+      "naive_residual": {
+        "coverage": 0.9211801242236025,
+        "width": 3.5939463410179684
+      },
+      "quantile_model": {
+        "coverage": 0.8970859213250517,
+        "width": 2.7211049404033845,
+        "coverage_shifted": 0.8970014301990158
+      },
+      "cqr": {
+        "coverage": 0.9503312629399586,
+        "width": 3.203872731086332,
+        "coverage_shifted": 0.9502581630426878,
+        "coverage_by_week": [
+          0.9502277432712215,
+          0.9510144927536232,
+          0.9498343685300207,
+          0.9502484472049689
+        ]
+      }
+    }
+  },
+  "adaptive": {
+    "target": 0.8,
+    "static_cqr": {
+      "all": 0.8048033126293996,
+      "shifted": 0.8046197296752068
+    },
+    "aci": {
+      "all": 0.80175983436853,
+      "shifted": 0.8011902360298567
+    }
+  },
+  "inventory": {
+    "critical_ratio_mean": 0.5032792276242523,
+    "order_seasonal_naive": 0.34340904776840137,
+    "order_median_forecast": 0.5503756799152832,
+    "order_critical_quantile": 0.5907239553553973
+  }
+}
