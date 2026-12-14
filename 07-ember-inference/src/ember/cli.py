@@ -7,6 +7,8 @@ import json
 import sys
 import time
 
+import numpy as np
+
 from .bench import ARTIFACTS, check_gates, load_models
 from .sampling import SamplingParams
 
@@ -73,9 +75,11 @@ def cmd_train(a) -> int:
     from .model import Config
     from .train import train
 
-    if a.quick:  # smoke test: a few steps on a tiny model, nothing saved
-        _, hist = train(Config(vocab=65, ctx=32, dim=32, heads=2, layers=1), steps=20, batch_size=4, every=10)
-        return 0 if hist[-1]["train_loss"] < 4.0 else 1
+    if a.quick:  # smoke test: a tiny model for a few seconds, nothing saved; the loss has to fall well below chance
+        _, hist = train(Config(vocab=65, ctx=32, dim=32, heads=2, layers=1), steps=150, batch_size=8, lr=1e-2, every=50)
+        chance = float(np.log(65))
+        print(f"val loss {hist[-1]['val_loss']} (chance is {chance:.2f})")
+        return 0 if hist[-1]["val_loss"] < chance - 0.8 else 1
     print("Full training: python scripts/train_models.py (about 40 minutes on 4 CPU cores)", file=sys.stderr)
     return 2
 
