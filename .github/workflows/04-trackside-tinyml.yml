@@ -1,0 +1,92 @@
+name: 04 Trackside TinyML
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "04-trackside-tinyml/**"
+      - ".github/workflows/04-trackside-tinyml.yml"
+  pull_request:
+    paths:
+      - "04-trackside-tinyml/**"
+      - ".github/workflows/04-trackside-tinyml.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 04-trackside-tinyml
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 04-trackside-tinyml/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (includes bit-exact C parity)
+        run: pytest
+
+  build-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 04-trackside-tinyml/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Train, quantize, export, check parity and events (fails below thresholds)
+        run: trackside build --verbose --out reports
+      - name: Upload build report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trackside-build
+          path: 04-trackside-tinyml/reports/
+
+  cross-compile:
+    needs: test
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        cpu: [cortex-m0plus, cortex-m4]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the Arm embedded toolchain
+        run: sudo apt-get update -q && sudo apt-get install -y -q gcc-arm-none-eabi
+      - name: Compile the engine and model for ${{ matrix.cpu }}
+        run: |
+          FLAGS="-mcpu=${{ matrix.cpu }} -mthumb -Os -std=c99 -Wall -Wextra -Wconversion -Werror -Ic -Ic/model"
+          arm-none-eabi-gcc $FLAGS -c c/trackside.c -o trackside.o
+          arm-none-eabi-gcc $FLAGS -c c/model/model_data.c -o model_data.o
+          arm-none-eabi-size trackside.o model_data.o | tee sizes.txt
+      - name: Check the flash and RAM budget and that no floating point is linked in
+        run: |
+          flash=$(awk 'NR>1 {s += $1 + $2} END {print s}' sizes.txt)
+          ram=$(awk 'NR>1 {s += $2 + $3} END {print s}' sizes.txt)
+          echo "flash ${flash} bytes, static RAM ${ram} bytes"
+          test "$flash" -le 4096
+          test "$ram" -le 1024
+          if arm-none-eabi-nm -u trackside.o | grep -E '__aeabi_(f|d)|__aeabi_[a-z]*2f'; then
+            echo "floating-point helpers found"; exit 1
+          fi
