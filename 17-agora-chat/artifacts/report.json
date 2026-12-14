@@ -1,0 +1,102 @@
+{
+  "users": 40,
+  "messages_each": 6,
+  "database": "sqlite",
+  "elapsed_s": 19.2,
+  "models_offered": [
+    "auto",
+    "gemini:gemini-3.8-flash",
+    "gemini:gemini-3.8-flash-lite",
+    "openrouter:deepseek/deepseek-chat:free",
+    "openrouter:meta-llama/llama-4-scout:free",
+    "ollama:llama3.2:3b",
+    "ollama:llava:7b"
+  ],
+  "main": {
+    "requests": 240,
+    "answered": 233,
+    "cut_off_mid_answer": 4,
+    "refused_with_message": 3,
+    "server_errors": 0,
+    "streams_without_end": 0,
+    "answered_by": {
+      "gemini:gemini-3.8-flash": 20,
+      "ollama:llama3.2:3b": 158,
+      "ollama:llava:7b": 41,
+      "openrouter:deepseek/deepseek-chat:free": 14,
+      "openrouter:meta-llama/llama-4-scout:free": 4
+    },
+    "retries": 227,
+    "rescued_by_fallback": 205,
+    "ttft_p50_ms": 621.3,
+    "ttft_p95_ms": 1028.5,
+    "with_image": 39,
+    "with_image_answered": 36,
+    "with_image_ended_cleanly": 39,
+    "stored_checked": 240,
+    "stored_mismatches": 0,
+    "answered_right_person": 233,
+    "answered_total": 233
+  },
+  "upstream": {
+    "caps": {
+      "gemini": {
+        "requests": 25,
+        "per_day_cap": 60,
+        "max_in_any_minute": 25,
+        "per_minute_cap": 25
+      },
+      "openrouter": {
+        "requests": 20,
+        "per_day_cap": 50,
+        "max_in_any_minute": 20,
+        "per_minute_cap": 20
+      },
+      "ollama": {
+        "requests": 239,
+        "per_day_cap": 100000,
+        "max_in_any_minute": 239,
+        "per_minute_cap": 600
+      }
+    },
+    "cap_violations": 0,
+    "images_sent_to_blind_models": 0,
+    "requests_mixing_two_people": 0,
+    "outcomes": {
+      "broke": 4,
+      "down": 10,
+      "failed_429": 3,
+      "failed_500": 10,
+      "failed_503": 2,
+      "hung": 2,
+      "ok": 253
+    }
+  },
+  "long_chat": {
+    "messages": 6,
+    "answered": 6,
+    "requests_over_budget": 0
+  },
+  "stop": {
+    "pressed": 8,
+    "saved_as_stopped": 8
+  },
+  "burst": {
+    "sent": 12,
+    "accepted": 6,
+    "refused_429": 6,
+    "limit": 6
+  },
+  "isolation": {
+    "probes": 144,
+    "leaks": 0,
+    "csrf_blocked": true,
+    "anonymous_blocked": true,
+    "victim_chats_intact": 19,
+    "victim_chats": 19
+  },
+  "all_busy": {
+    "sent": 5,
+    "honest_busy_message": 5
+  }
+}
