@@ -1,0 +1,93 @@
+name: 08 Tailor LoRA and DPO
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "08-tailor-lora-dpo/**"
+      - ".github/workflows/08-tailor-lora-dpo.yml"
+  pull_request:
+    paths:
+      - "08-tailor-lora-dpo/**"
+      - ".github/workflows/08-tailor-lora-dpo.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 08-tailor-lora-dpo
+
+env:
+  OMP_NUM_THREADS: "1"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 08-tailor-lora-dpo/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (LoRA and DPO gradient checks, int8, KV-cache decoding, pooled serving, shipped adapters)
+        run: pytest
+      - name: Training smoke test (a short LoRA run must cut the loss)
+        run: tailor train --quick
+
+  quality-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 08-tailor-lora-dpo/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Gates on the committed report, then re-measure the shipped adapters on this runner
+        run: tailor check --rerun
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 08-tailor-lora-dpo/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Start the server, then send requests for different adapters at the same time
+        run: |
+          tailor serve --port 8000 --window-ms 50 &
+          for i in $(seq 1 30); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf localhost:8000/v1/models | tee models.json
+          grep -q '"id":"reverse"' models.json
+          ask() { curl -sf -X POST localhost:8000/v1/completions -H 'content-type: application/json' -d "$1"; }
+          ask '{"model": "upper", "prompt": "upper: castle\n"}' > a.json &
+          ask '{"model": "reverse", "prompt": "reverse: castle\n"}' > b.json &
+          ask '{"model": "drop", "prompt": "drop: castle\n"}' > c.json &
+          wait
+          cat a.json b.json c.json
+          grep -q '"text":"CASTLE"' a.json
+          grep -q '"text":"eltsac"' b.json
+          grep -q '"text":"cstl"' c.json
+          curl -sf localhost:8000/metrics | tee metrics.txt
+          grep -q 'tailor_requests_total 3' metrics.txt

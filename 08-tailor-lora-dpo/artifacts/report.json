@@ -1,0 +1,273 @@
+{
+  "base": {
+    "exact_match": {
+      "upper": 0.0,
+      "reverse": 0.0,
+      "drop": 0.0
+    },
+    "lm_val_loss": 1.6634260070078137,
+    "lm_val_loss_int8": 1.6638000484794184,
+    "params": 812288,
+    "fp32_bytes": 3249152,
+    "int8_bytes": 908288,
+    "dpo_base": {
+      "reward": 0.07857142857142857,
+      "positive_rate": 0.15714285714285714,
+      "diversity": 0.486039886039886,
+      "fluency": 0.7082621082621082,
+      "lm_val_loss": 1.6634260070078137,
+      "samples": [
+        "You'll groun Hasting your france noither's a\nStoolies: O that fo",
+        "Being me you save you was you are nother.\n\nISONUS:\nHonly I'ver b",
+        "Came, what I wlust take ways your payour spairce;\nAbounds is fir",
+        "Is in titlere he stragben this; their worlds?\nThe death long saf"
+      ]
+    },
+    "best_of_k": {
+      "k": 6,
+      "reward": 0.6357142857142857,
+      "diversity": 0.4757785467128028,
+      "fluency": 0.707035755478662
+    }
+  },
+  "sft": {
+    "lora_upper_r8": {
+      "kind": "lora",
+      "task": "upper",
+      "rank": 8,
+      "lr": 0.005,
+      "save": true,
+      "exact_match": 1.0,
+      "lm_val_loss": 6.9015454810358765,
+      "trainable_params": 65536,
+      "trainable_pct": 8.068074377560668,
+      "optimizer_bytes": 524288,
+      "seconds": 178.7,
+      "final_loss": 0.00143868396677143,
+      "adapter_bytes": 262144
+    },
+    "lora_reverse_r8": {
+      "kind": "lora",
+      "task": "reverse",
+      "rank": 8,
+      "lr": 0.005,
+      "save": true,
+      "exact_match": 1.0,
+      "lm_val_loss": 6.5762761678421064,
+      "trainable_params": 65536,
+      "trainable_pct": 8.068074377560668,
+      "optimizer_bytes": 524288,
+      "seconds": 186.5,
+      "final_loss": 0.004217441526775169,
+      "adapter_bytes": 262144
+    },
+    "lora_drop_r8": {
+      "kind": "lora",
+      "task": "drop",
+      "rank": 8,
+      "lr": 0.005,
+      "save": true,
+      "exact_match": 1.0,
+      "lm_val_loss": 6.539074665515358,
+      "trainable_params": 65536,
+      "trainable_pct": 8.068074377560668,
+      "optimizer_bytes": 524288,
+      "seconds": 148.1,
+      "final_loss": 0.0014663746641240363,
+      "adapter_bytes": 262144
+    },
+    "full_reverse": {
+      "kind": "full",
+      "task": "reverse",
+      "lr": 0.001,
+      "exact_match": 1.0,
+      "lm_val_loss": 7.989935450690041,
+      "trainable_params": 812288,
+      "trainable_pct": 100.0,
+      "optimizer_bytes": 6507520,
+      "seconds": 196.7,
+      "final_loss": 0.0009785814056806614
+    },
+    "lora_reverse_r1": {
+      "kind": "lora",
+      "task": "reverse",
+      "rank": 1,
+      "lr": 0.005,
+      "exact_match": 0.465,
+      "lm_val_loss": 5.114164829237847,
+      "trainable_params": 8192,
+      "trainable_pct": 1.0085092971950835,
+      "optimizer_bytes": 65536,
+      "seconds": 207.4,
+      "final_loss": 0.5166460675131028,
+      "adapter_bytes": 32768
+    },
+    "lora_reverse_r2": {
+      "kind": "lora",
+      "task": "reverse",
+      "rank": 2,
+      "lr": 0.005,
+      "exact_match": 0.88,
+      "lm_val_loss": 5.551078015061085,
+      "trainable_params": 16384,
+      "trainable_pct": 2.017018594390167,
+      "optimizer_bytes": 131072,
+      "seconds": 222.2,
+      "final_loss": 0.1341705213571432,
+      "adapter_bytes": 65536
+    },
+    "lora_reverse_r32": {
+      "kind": "lora",
+      "task": "reverse",
+      "rank": 32,
+      "lr": 0.005,
+      "exact_match": 0.995,
+      "lm_val_loss": 8.228409756575875,
+      "trainable_params": 262144,
+      "trainable_pct": 32.27229751024267,
+      "optimizer_bytes": 2097152,
+      "seconds": 224.9,
+      "final_loss": 0.002568371995608801,
+      "adapter_bytes": 1048576
+    },
+    "lora_reverse_r32_rs": {
+      "kind": "lora",
+      "task": "reverse",
+      "rank": 32,
+      "lr": 0.005,
+      "rslora": true,
+      "exact_match": 0.925,
+      "lm_val_loss": 9.090015339913815,
+      "trainable_params": 262144,
+      "trainable_pct": 32.27229751024267,
+      "optimizer_bytes": 2097152,
+      "seconds": 213.6,
+      "final_loss": 0.04859371741257511,
+      "adapter_bytes": 1048576
+    },
+    "qlora_reverse_r8": {
+      "kind": "lora",
+      "task": "reverse",
+      "rank": 8,
+      "lr": 0.005,
+      "int8": true,
+      "exact_match": 0.995,
+      "lm_val_loss": 6.728993334425244,
+      "trainable_params": 65536,
+      "trainable_pct": 8.068074377560668,
+      "optimizer_bytes": 524288,
+      "seconds": 200.0,
+      "final_loss": 0.0030833805753879436,
+      "adapter_bytes": 262144
+    }
+  },
+  "dpo": {
+    "dpo_gentle": {
+      "beta": 0.5,
+      "lr": 0.0003,
+      "steps": 150,
+      "save": true,
+      "pairs": 649,
+      "prompts": 822,
+      "pair_seconds": 87.2,
+      "seconds": 167.0,
+      "final_pref_acc": 0.95,
+      "after": {
+        "reward": 0.30714285714285716,
+        "positive_rate": 0.2571428571428571,
+        "diversity": 0.49885189437428246,
+        "fluency": 0.6814006888633755,
+        "lm_val_loss": 1.687161556945664,
+        "samples": [
+          "You, my lord Fliol meurder was them true wif\nAs smeeth' bro't go",
+          "Being heaver the by shome you are morthance at remany\nHave you c",
+          "Came, what I would sain your when sevite to\nMySirul to hmine, co",
+          "Just, to-my lord, us O be this? been!\nWhat would hate?\n\nISABELLA"
+        ]
+      }
+    },
+    "dpo_medium": {
+      "beta": 0.2,
+      "lr": 0.0005,
+      "steps": 120,
+      "pairs": 649,
+      "prompts": 822,
+      "pair_seconds": 86.9,
+      "seconds": 135.5,
+      "final_pref_acc": 0.909375,
+      "after": {
+        "reward": 0.40714285714285714,
+        "positive_rate": 0.36428571428571427,
+        "diversity": 0.4941044357102751,
+        "fluency": 0.6625491297024144,
+        "lm_val_loss": 1.7432799451915628,
+        "samples": [
+          "Your lords, I good reward hold them to serva angree,\nThat say fo",
+          "BUKE ENCHUMUKE\nHEDward, noy, belle misterage weard hold sayy yie",
+          "CORIONUS:\nGently lef ally suny high would, King my at fly;\nThe s",
+          "Is have your hare to balias? try's he worldly, and\nThou is fele "
+        ]
+      }
+    },
+    "dpo_strong": {
+      "beta": 0.1,
+      "lr": 0.001,
+      "steps": 120,
+      "pairs": 649,
+      "prompts": 822,
+      "pair_seconds": 87.0,
+      "seconds": 132.5,
+      "final_pref_acc": 0.915625,
+      "after": {
+        "reward": 0.85,
+        "positive_rate": 0.6,
+        "diversity": 0.5414973882762624,
+        "fluency": 0.5490423679628554,
+        "lm_val_loss": 2.0081285179758646,
+        "samples": [
+          "Your love? had noble your grace.\nKif Who thale ssee on Gens make",
+          "CORIOLANUS:\n\nPONTAY:\nGod GurY CLAUMENURE:\nA as love you maty wan",
+          "ERKIF YORD AUQEZE:\nPage yournous:\nSay, in make my gene's.\nBut Co",
+          "Kno Kevire my he? no a good ortle in cure.\nTispee he the saidf M"
+        ]
+      }
+    }
+  },
+  "serving": {
+    "requests": 64,
+    "adapters_in_batch": 3,
+    "pooled_matches_merged": 1.0,
+    "pooled_seconds": 0.26831976900029986,
+    "merged_seconds": 0.23186774300120305,
+    "merge_ms_per_adapter": 1.2535080004454358,
+    "pooled_bytes": 4297728,
+    "merged_bytes": 16245760,
+    "adapters_loaded": 4
+  },
+  "summary": {
+    "base_exact_match": {
+      "upper": 0.0,
+      "reverse": 0.0,
+      "drop": 0.0
+    },
+    "adapter_exact_match": {
+      "upper": 1.0,
+      "reverse": 1.0,
+      "drop": 1.0
+    },
+    "lora_trainable_pct": 8.068074377560668,
+    "lora_optimizer_bytes": 524288,
+    "full_optimizer_bytes": 6507520,
+    "lora_val_loss_increase": 4.912850160834292,
+    "full_val_loss_increase": 6.326509443682227,
+    "qlora_exact_match_drop": 0.0050000000000000044,
+    "int8_bytes_ratio": 0.2795461708162622,
+    "pooled_memory_ratio": 0.26454459502048533,
+    "pooled_speedup": 0.8641470729685368,
+    "dpo_reward_before": 0.07857142857142857,
+    "dpo_reward_after": 0.30714285714285716,
+    "dpo_fluency_ratio": 0.9620741825866646,
+    "dpo_val_loss_increase": 0.02373554993785021,
+    "best_of_k_reward": 0.6357142857142857
+  }
+}
