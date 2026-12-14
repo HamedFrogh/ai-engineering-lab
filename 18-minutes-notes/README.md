@@ -1,5 +1,7 @@
 # Minutes: record a lecture or meeting, get a transcript and a summary
 
+**Live demo:** https://minutes-notes.onrender.com : create an account, then record or upload audio. Transcripts come from the Whisper `base` model inside the server, with no key; add `GEMINI_API_KEY` in Render for Gemini summaries, or set `MINUTES_TRANSCRIBER=gemini` for faster transcripts. Notes are wiped when the server restarts unless `DATABASE_URL` points at a Postgres database. It runs on Render's free plan, which sleeps when nobody uses it, so the first visit after a quiet spell can take up to a minute.
+
 Minutes is a website that takes notes for you. Press Record in the browser (or upload an audio file), and when you
 stop it gives you:
 

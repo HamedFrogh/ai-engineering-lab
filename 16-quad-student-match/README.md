@@ -1,5 +1,7 @@
 # Quad: friends, study buddies and dates, only with verified students
 
+**Live demo:** https://quad-students.onrender.com : public demo mode (`QUAD_DEMO=1`): sign up with any made-up name@demo.edu address, the email code shows on screen, any picture passes the card check and is never stored, and 12 demo students are created on each start (`QUAD_DEMO_USERS=12`). Everything is wiped when the server restarts. Real universities, real email and admin card checks need `QUAD_DEMO` removed, SMTP settings, `QUAD_ADMIN_EMAILS` and a Postgres `DATABASE_URL`. It runs on Render's free plan, which sleeps when nobody uses it, so the first visit after a quiet spell can take up to a minute.
+
 Campus apps for meeting people have one recurring problem: anyone can sign up. Fake profiles, people who left
 university years ago, and adults who should not be talking to 17-year-old first-years all end up in the same
 feed. Quad only lets someone browse, like or chat after two checks: they confirmed an email at their university's

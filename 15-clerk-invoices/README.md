@@ -1,5 +1,7 @@
 # Clerk: invoices and receipts to a checked spreadsheet
 
+**Live demo:** https://clerk-invoices.onrender.com : drop one of the PDFs in `corpus/` to try it. Nothing is stored. Scanned documents need the optional Gemini reader: set `CLERK_LLM=gemini` and `GEMINI_API_KEY` in Render. Set `CLERK_API_KEY` to close it to the public. It runs on Render's free plan, which sleeps when nobody uses it, so the first visit after a quiet spell can take up to a minute.
+
 Bookkeepers, accountants and small-business owners still type supplier invoices into Excel, 1C, Xero or
 QuickBooks by hand: vendor, BIN, number, dates, every line, VAT and total. It is slow, and the expensive
 mistakes are the quiet ones: a total that doesn't match its lines, VAT at the wrong rate, a mistyped BIN, the
