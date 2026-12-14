@@ -1,0 +1,106 @@
+name: 12 Ledger feature store
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "12-ledger-feature-store/**"
+      - ".github/workflows/12-ledger-feature-store.yml"
+  pull_request:
+    paths:
+      - "12-ledger-feature-store/**"
+      - ".github/workflows/12-ledger-feature-store.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 12-ledger-feature-store
+
+env:
+  OMP_NUM_THREADS: "1"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 12-ledger-feature-store/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (windows, availability rules, training values equal served values, API)
+        run: pytest
+
+  leakage-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 12-ledger-feature-store/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Feature definitions are valid
+        run: ledger registry
+      - name: Gates on the committed report
+        run: ledger check
+      - name: Rerun the leakage benchmark on this runner and fail below the gates
+        run: ledger experiment --check | tee experiment.md
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ledger-experiment
+          path: 12-ledger-feature-store/experiment.md
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 12-ledger-feature-store/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Train
+        run: ledger train
+      - name: Start the API, post an order and a ticket, read features and a score
+        run: |
+          ledger serve --port 8000 &
+          for i in $(seq 1 90); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf localhost:8000/v1/features/7 | tee before.json
+          curl -sf -X POST localhost:8000/v1/events -H 'content-type: application/json' \
+            -d '{"source": "orders", "customer": 7, "ts": 15552060, "fields": {"amount_cents": 2500}}'
+          curl -sf localhost:8000/v1/features/7 | tee after.json
+          python -c "import json; b, a = (json.load(open(f))['features'] for f in ('before.json', 'after.json')); assert a['orders_7d'] == b['orders_7d'] + 1, (b, a)"
+          curl -sf -X POST localhost:8000/v1/events -H 'content-type: application/json' \
+            -d '{"source": "tickets", "customer": 7, "ts": 15552120}' | tee ticket.json
+          grep -q '"visible":false' ticket.json
+          curl -sf localhost:8000/v1/score/7 | tee score.json
+          python -c "import json; p = json.load(open('score.json'))['p_order_next_7d']; assert 0 <= p <= 1"
+          curl -sf 'localhost:8000/v1/as-of/7?day=100' | grep -q orders_30d
+          curl -sf localhost:8000/metrics | tee metrics.txt
+          grep -q 'ledger_pending_events 1' metrics.txt

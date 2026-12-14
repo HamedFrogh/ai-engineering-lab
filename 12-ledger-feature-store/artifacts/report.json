@@ -1,0 +1,100 @@
+{
+  "customers": 4000,
+  "events": {
+    "orders": 81078,
+    "sessions": 530210,
+    "tickets": 6049,
+    "daily_rollup": 287124
+  },
+  "label_rows": {
+    "train": 34258,
+    "test": 29539,
+    "positive_rate": 0.4522
+  },
+  "methods": {
+    "pit": {
+      "offline_auc": 0.7959,
+      "production_auc": 0.7959,
+      "offline_brier": 0.1816,
+      "production_brier": 0.1816,
+      "rows_with_any_feature_differing_from_served": 0.0,
+      "features_differing": {},
+      "auc_gap": 0.0,
+      "brier_gap": 0.0
+    },
+    "event_time": {
+      "offline_auc": 0.8231,
+      "production_auc": 0.7914,
+      "offline_brier": 0.168,
+      "production_brier": 0.1862,
+      "rows_with_any_feature_differing_from_served": 0.4657,
+      "features_differing": {
+        "sessions_1d": 0.0166,
+        "sessions_7d": 0.0166,
+        "session_trend": 0.0166,
+        "hours_since_session": 0.0166,
+        "tickets_30d": 0.0039,
+        "days_since_ticket": 0.0039,
+        "rollup_orders_3d": 0.109,
+        "rollup_sessions_3d": 0.465
+      },
+      "auc_gap": 0.0317,
+      "brier_gap": -0.0182
+    },
+    "snapshot": {
+      "offline_auc": 0.6844,
+      "production_auc": 0.6086,
+      "offline_brier": 0.2226,
+      "production_brier": 0.2457,
+      "rows_with_any_feature_differing_from_served": 1.0,
+      "features_differing": {
+        "orders_7d": 0.5344,
+        "orders_30d": 0.7513,
+        "avg_order_30d": 0.8497,
+        "cancel_rate_30d": 0.2837,
+        "days_since_order": 0.9673,
+        "days_since_cancel": 0.5005,
+        "sessions_1d": 0.556,
+        "sessions_7d": 0.8551,
+        "session_trend": 0.9289,
+        "hours_since_session": 1.0,
+        "tickets_30d": 0.29,
+        "days_since_ticket": 0.5748,
+        "rollup_orders_3d": 0.2722,
+        "rollup_sessions_3d": 0.6859,
+        "tenure_days": 1.0
+      },
+      "auc_gap": 0.0758,
+      "brier_gap": -0.0231
+    }
+  },
+  "freshness": {
+    "orders": {
+      "median_hours": 0.0,
+      "max_hours": 0.0
+    },
+    "sessions": {
+      "median_hours": 0.5,
+      "max_hours": 1.0
+    },
+    "tickets": {
+      "median_hours": 8.94,
+      "max_hours": 26.0
+    },
+    "daily_rollup": {
+      "median_hours": 26.0,
+      "max_hours": 26.0
+    }
+  },
+  "offline_join": {
+    "rows": 67938,
+    "seconds": 0.1012,
+    "rows_per_s": 671236
+  },
+  "online": {
+    "reads": 29539,
+    "p50_us": 84.6,
+    "p99_us": 243.8,
+    "events_ingested": 864404
+  }
+}
