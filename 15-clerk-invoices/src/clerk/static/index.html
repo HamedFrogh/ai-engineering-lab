@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clerk: invoices to a checked spreadsheet</title>
+<style>
+  :root { --ok: #1b7f4b; --bad: #b42318; --line: #d0d5dd; --muted: #667085; }
+  * { box-sizing: border-box; }
+  body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; color: #101828; background: #f8f9fb; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  p.sub { color: var(--muted); margin: 0 0 20px; }
+  #drop { border: 2px dashed var(--line); border-radius: 12px; background: #fff; padding: 36px 16px; text-align: center; cursor: pointer; }
+  #drop.over { border-color: #2e6bd6; background: #f0f5ff; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
+  button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+  button.primary { background: #2e6bd6; color: #fff; border-color: #2e6bd6; }
+  button:disabled { opacity: .5; cursor: default; }
+  .pill { padding: 2px 8px; border-radius: 99px; font-size: 13px; font-weight: 600; }
+  .pill.ok { background: #dcfae6; color: var(--ok); } .pill.review { background: #fee4e2; color: var(--bad); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eaecf0; vertical-align: top; font-size: 14px; }
+  th { background: #f2f4f7; font-weight: 600; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .why { color: var(--bad); font-size: 13px; }
+  .scroll { overflow-x: auto; }
+  #msg { color: var(--muted); }
+  input[type=password] { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Clerk</h1>
+  <p class="sub">Drop supplier invoices and receipts (PDF, Russian, Kazakh or English). Every document is read and checked: the lines add up, the VAT matches its rate, the BIN is valid, no duplicates. Nothing is stored.</p>
+  <div id="drop" tabindex="0" role="button" aria-label="Choose PDF files">Drop PDFs here or click to choose<input id="pick" type="file" accept="application/pdf" multiple hidden></div>
+  <div class="bar">
+    <button class="primary" id="go" disabled>Read and check</button>
+    <span id="msg"></span>
+    <span id="keybox" hidden>API key <input id="key" type="password" autocomplete="off"></span>
+  </div>
+  <div class="bar" id="dl" hidden>
+    Download:
+    <button data-f="xlsx">Spreadsheet (.xlsx)</button>
+    <button data-f="csv">Documents CSV</button>
+    <button data-f="lines_csv">Line items CSV</button>
+    <button data-f="xero">Xero bills CSV</button>
+    <button data-f="quickbooks">QuickBooks bills CSV</button>
+  </div>
+  <div class="scroll"><table id="out" hidden>
+    <thead><tr><th>Status</th><th>File</th><th>Vendor</th><th>No.</th><th>Date</th><th>Due</th><th class="num">VAT</th><th class="num">Total</th><th>Lines</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</main>
+<script>
+let chosen = [];
+const $ = (s) => document.querySelector(s);
+const drop = $("#drop"), pick = $("#pick"), go = $("#go"), msg = $("#msg");
+function setFiles(list) {
+  chosen = [...list].filter((f) => f.type === "application/pdf" || f.name.toLowerCase().endsWith(".pdf"));
+  msg.textContent = chosen.length ? `${chosen.length} PDF${chosen.length > 1 ? "s" : ""} chosen` : "No PDFs chosen";
+  go.disabled = !chosen.length;
+}
+drop.onclick = () => pick.click();
+drop.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick.click(); } };
+pick.onchange = () => setFiles(pick.files);
+drop.ondragover = (e) => { e.preventDefault(); drop.classList.add("over"); };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = (e) => { e.preventDefault(); drop.classList.remove("over"); setFiles(e.dataTransfer.files); };
+function form() { const fd = new FormData(); chosen.forEach((f) => fd.append("files", f, f.name)); return fd; }
+function headers() { const k = $("#key").value; return k ? { "X-API-Key": k } : {}; }
+async function call(format) {
+  const r = await fetch(`/api/extract?format=${format}`, { method: "POST", body: form(), headers: headers() });
+  if (r.status === 401) { $("#keybox").hidden = false; throw new Error("This server needs an API key."); }
+  if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error(j.detail || `Error ${r.status}`); }
+  return r;
+}
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const money = (v, c) => v == null ? "" : Number(v).toLocaleString("ru-RU", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + (c ? " " + c : "");
+go.onclick = async () => {
+  go.disabled = true; msg.textContent = "Reading…";
+  try {
+    const j = await (await call("json")).json();
+    const tb = $("#out tbody"); tb.innerHTML = "";
+    for (const d of j.documents) {
+      const why = [...d.flags.map((f) => j.reasons[f] || f), ...d.missing.map((m) => `Could not read: ${m}`)];
+      tb.insertAdjacentHTML("beforeend", `<tr><td><span class="pill ${d.status}">${d.status === "ok" ? "OK" : "Review"}</span>${why.length ? `<div class="why">${why.map(esc).join("<br>")}</div>` : ""}</td>
+        <td>${esc(d.file)}</td><td>${esc(d.vendor)}<br><small>${esc(d.vendor_id)}</small></td><td>${esc(d.number)}</td><td>${esc(d.date)}</td><td>${esc(d.due_date)}</td>
+        <td class="num">${money(d.vat)}${d.vat_rate != null ? `<br><small>${esc(d.vat_rate)}%</small>` : ""}</td><td class="num">${money(d.total, d.currency)}</td><td>${d.lines.length}</td></tr>`);
+    }
+    $("#out").hidden = false; $("#dl").hidden = false;
+    msg.textContent = `${j.summary.ok} OK, ${j.summary.review} to review`;
+  } catch (e) { msg.textContent = e.message; }
+  go.disabled = false;
+};
+document.querySelectorAll("#dl button").forEach((b) => b.onclick = async () => {
+  try {
+    const r = await call(b.dataset.f);
+    const name = (r.headers.get("content-disposition") || "").match(/filename="(.+)"/)?.[1] || "clerk";
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(await r.blob()), download: name });
+    a.click(); URL.revokeObjectURL(a.href);
+  } catch (e) { msg.textContent = e.message; }
+});
+</script>
+</body>
+</html>

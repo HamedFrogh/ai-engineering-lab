@@ -1,0 +1,110 @@
+name: 15 Clerk invoices
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "15-clerk-invoices/**"
+      - ".github/workflows/15-clerk-invoices.yml"
+  pull_request:
+    paths:
+      - "15-clerk-invoices/**"
+      - ".github/workflows/15-clerk-invoices.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 15-clerk-invoices
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 15-clerk-invoices/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (reader, checks, AI fallback with a mocked API, exports, web service)
+        run: pytest
+
+  accuracy-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 15-clerk-invoices/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Gates on the committed report
+        run: clerk check
+      - name: Rerun the benchmark on the committed corpus and fail below the gates
+        run: clerk experiment --check | tee experiment.md
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: clerk-experiment
+          path: 15-clerk-invoices/experiment.md
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLERK_API_KEY: ci-key
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 15-clerk-invoices/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Start the service, upload 2 invoices and a scan, download the spreadsheet
+        run: |
+          clerk serve --port 8000 &
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf localhost:8000/ | grep -q "Clerk"
+          test "$(curl -s -o /dev/null -w '%{http_code}' -X POST localhost:8000/api/extract -F files=@corpus/001-kz_schet_ru.pdf)" = "401"
+          up="-F files=@corpus/001-kz_schet_ru.pdf -F files=@corpus/059-en_invoice.pdf -F files=@corpus/157-scan.pdf"
+          curl -sf -H "X-API-Key: ci-key" -X POST localhost:8000/api/extract $up | tee out.json
+          python -c "import json; s = json.load(open('out.json'))['summary']; assert s['documents'] == 3 and s['review'] >= 1, s"
+          curl -sf -H "X-API-Key: ci-key" -X POST "localhost:8000/api/extract?format=xlsx" $up -o out.xlsx
+          python -c "import zipfile; assert 'xl/workbook.xml' in zipfile.ZipFile('out.xlsx').namelist()"
+          curl -sf localhost:8000/metrics | grep -q 'clerk_documents_total 6'
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the image and check it reads an invoice
+        run: |
+          docker build -t clerk .
+          docker run -d -p 8000:8000 --name clerk clerk
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf -X POST localhost:8000/api/extract -F files=@corpus/059-en_invoice.pdf | tee out.json
+          grep -q '"status":"ok"' out.json

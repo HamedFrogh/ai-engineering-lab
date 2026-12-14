@@ -1,0 +1,70 @@
+{
+ "documents": 162,
+ "documents_by_layout": {
+  "kz_schet_ru": 33,
+  "kz_shot_kk": 25,
+  "en_invoice": 32,
+  "ru_invoice": 20,
+  "receipt": 20,
+  "held_out_bill": 26,
+  "scan": 6
+ },
+ "field_accuracy": {
+  "dev_layouts": 1.0,
+  "held_out_layout": 1.0
+ },
+ "field_accuracy_by_layout": {
+  "en_invoice": 1.0,
+  "held_out_bill": 1.0,
+  "kz_schet_ru": 1.0,
+  "kz_shot_kk": 1.0,
+  "receipt": 1.0,
+  "ru_invoice": 1.0
+ },
+ "field_accuracy_by_field": {
+  "dev:currency": 1.0,
+  "dev:date": 1.0,
+  "dev:due_date": 1.0,
+  "dev:lines": 1.0,
+  "dev:number": 1.0,
+  "dev:total": 1.0,
+  "dev:vat": 1.0,
+  "dev:vat_rate": 1.0,
+  "dev:vendor": 1.0,
+  "dev:vendor_id": 1.0,
+  "held_out:currency": 1.0,
+  "held_out:date": 1.0,
+  "held_out:due_date": 1.0,
+  "held_out:lines": 1.0,
+  "held_out:number": 1.0,
+  "held_out:total": 1.0,
+  "held_out:vat": 1.0,
+  "held_out:vat_rate": 1.0,
+  "held_out:vendor": 1.0,
+  "held_out:vendor_id": 1.0
+ },
+ "problems": {
+  "planted": 67,
+  "flagged": 67,
+  "recall": 1.0
+ },
+ "clean_documents": {
+  "count": 89,
+  "sent_to_review": 0,
+  "false_review_rate": 0.0
+ },
+ "scans": {
+  "count": 6,
+  "sent_to_review": 6
+ },
+ "silent_errors": 0,
+ "unseen_hand_typed": {
+  "documents": 15,
+  "field_accuracy": 0.7835,
+  "passed_as_ok": 0,
+  "passed_as_ok_with_wrong_total_or_vat": 0
+ },
+ "seconds_per_document": 0.0125,
+ "examples_of_misses": [],
+ "as_of": "2026-12-14"
+}

@@ -1,0 +1,7049 @@
+[
+ {
+  "file": "001-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Шымкент Курылыс»",
+  "vendor_id": "415436998637",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "478",
+  "date": "2026-01-06",
+  "due_date": "2026-01-13",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "3200.00",
+  "vat": "441.38",
+  "total": "3200.00",
+  "lines": [
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "1",
+    "unit_price": "3200",
+    "amount": "3200.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "002-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Шымкент Курылыс»",
+  "vendor_id": "337680805672",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "507",
+  "date": "2026-04-25",
+  "due_date": "2026-05-09",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1833805.00",
+  "vat": "0.00",
+  "total": "1833805.00",
+  "lines": [
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "5",
+    "unit_price": "281983",
+    "amount": "1409915.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "5",
+    "unit_price": "29302",
+    "amount": "146510.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "12",
+    "unit_price": "20203",
+    "amount": "242436.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "1",
+    "unit_price": "24405",
+    "amount": "24405.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "1",
+    "unit_price": "10539",
+    "amount": "10539.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "003-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "636548060636",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "267",
+  "date": "2026-07-22",
+  "due_date": "2026-07-29",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "675665.00",
+  "vat": "93195.17",
+  "total": "676665.00",
+  "lines": [
+   {
+    "description": "Мышь беспроводная",
+    "qty": "5",
+    "unit_price": "5736",
+    "amount": "28680.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "3",
+    "unit_price": "4160",
+    "amount": "12480.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "5",
+    "unit_price": "23869",
+    "amount": "119345.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "12",
+    "unit_price": "11214",
+    "amount": "134568.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "12",
+    "unit_price": "27262",
+    "amount": "327144.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "3",
+    "unit_price": "17816",
+    "amount": "53448.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "004-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "876604074926",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "774",
+  "date": "2026-03-23",
+  "due_date": "2026-04-22",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "6830.00",
+  "vat": "0.00",
+  "total": "6830.00",
+  "lines": [
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "6830",
+    "amount": "6830.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "005-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "754958153112",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "250",
+  "date": "2026-11-09",
+  "due_date": "2026-11-16",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "210927.00",
+  "vat": "29093.38",
+  "total": "210927.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "3",
+    "unit_price": "25955",
+    "amount": "77865.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "21407",
+    "amount": "64221.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "16804",
+    "amount": "16804.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "10",
+    "unit_price": "2257",
+    "amount": "22570.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "5",
+    "unit_price": "4710",
+    "amount": "23550.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "5917",
+    "amount": "5917.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "006-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "965856638856",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "564",
+  "date": "2026-04-26",
+  "due_date": "2026-05-10",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "509549.00",
+  "vat": "70282.62",
+  "total": "509549.00",
+  "lines": [
+   {
+    "description": "Мышь беспроводная",
+    "qty": "5",
+    "unit_price": "5791",
+    "amount": "28955.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "5",
+    "unit_price": "24092",
+    "amount": "120460.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "12",
+    "unit_price": "25719",
+    "amount": "308628.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "14364",
+    "amount": "14364.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "1",
+    "unit_price": "17642",
+    "amount": "17642.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "1",
+    "unit_price": "19500",
+    "amount": "19500.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "007-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "471347871413",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "73",
+  "date": "2026-09-29",
+  "due_date": "2026-10-29",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "135187.00",
+  "vat": "18646.48",
+  "total": "135187.00",
+  "lines": [
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "3",
+    "unit_price": "16827",
+    "amount": "50481.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "19800",
+    "amount": "59400.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "1",
+    "unit_price": "20604",
+    "amount": "20604.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "2",
+    "unit_price": "2351",
+    "amount": "4702.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "008-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Жумабаева Г.К.",
+  "vendor_id": "721406965994",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "71",
+  "date": "2026-03-22",
+  "due_date": "2026-03-12",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "222549.00",
+  "vat": "30696.41",
+  "total": "222549.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "5",
+    "unit_price": "27501",
+    "amount": "137505.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "85044",
+    "amount": "85044.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "009-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Алатау Снаб»",
+  "vendor_id": "903580713850",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "219",
+  "date": "2026-06-20",
+  "due_date": "2026-06-14",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "4653622.00",
+  "vat": "641878.90",
+  "total": "4653622.00",
+  "lines": [
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "12",
+    "unit_price": "20784",
+    "amount": "249408.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "3",
+    "unit_price": "2677",
+    "amount": "8031.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "12",
+    "unit_price": "278042",
+    "amount": "3336504.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "5978",
+    "amount": "5978.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "5",
+    "unit_price": "20581",
+    "amount": "102905.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "12",
+    "unit_price": "79233",
+    "amount": "950796.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "010-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "422582732894",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "124",
+  "date": "2026-06-15",
+  "due_date": "2026-07-15",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "135715.00",
+  "vat": "18719.31",
+  "total": "135715.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "2",
+    "unit_price": "22699",
+    "amount": "45398.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "3",
+    "unit_price": "28636",
+    "amount": "85908.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "4409",
+    "amount": "4409.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "011-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "456750693630",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "257",
+  "date": "2026-04-24",
+  "due_date": "2026-05-08",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1762564.00",
+  "vat": "0.00",
+  "total": "1762564.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "5",
+    "unit_price": "25031",
+    "amount": "125155.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "10",
+    "unit_price": "23287",
+    "amount": "232870.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "5",
+    "unit_price": "242351",
+    "amount": "1211755.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "1",
+    "unit_price": "11982",
+    "amount": "11982.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "2",
+    "unit_price": "87394",
+    "amount": "174788.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "6014",
+    "amount": "6014.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "012-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "998993163256",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "875",
+  "date": "2026-07-09",
+  "due_date": "2026-07-19",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "424899.00",
+  "vat": "58606.76",
+  "total": "424899.00",
+  "lines": [
+   {
+    "description": "Картридж HP 85A",
+    "qty": "1",
+    "unit_price": "21779",
+    "amount": "21779.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "5",
+    "unit_price": "20502",
+    "amount": "102510.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "5",
+    "unit_price": "2822",
+    "amount": "14110.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "5",
+    "unit_price": "4180",
+    "amount": "20900.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "10",
+    "unit_price": "26560",
+    "amount": "265600.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "013-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "856053759813",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "201",
+  "date": "2026-02-03",
+  "due_date": "2026-02-13",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "2290.00",
+  "vat": "0.00",
+  "total": "2290.00",
+  "lines": [
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "1",
+    "unit_price": "2290",
+    "amount": "2290.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "014-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Алатау Снаб»",
+  "vendor_id": "973254067598",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "787",
+  "date": "2026-01-28",
+  "due_date": "2026-02-11",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "429025.00",
+  "vat": "59175.86",
+  "total": "429025.00",
+  "lines": [
+   {
+    "description": "Мышь беспроводная",
+    "qty": "12",
+    "unit_price": "7709",
+    "amount": "92508.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "12",
+    "unit_price": "2488",
+    "amount": "29856.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "91161",
+    "amount": "91161.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "10",
+    "unit_price": "21550",
+    "amount": "215500.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "015-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "599066099104",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "116",
+  "date": "2026-11-18",
+  "due_date": "2026-11-25",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "735629.00",
+  "vat": "126832.59",
+  "total": "735629.00",
+  "lines": [
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "10",
+    "unit_price": "2555",
+    "amount": "25550.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "1",
+    "unit_price": "12598",
+    "amount": "12598.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "10",
+    "unit_price": "5372",
+    "amount": "53720.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "2",
+    "unit_price": "308496",
+    "amount": "616992.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "1",
+    "unit_price": "26769",
+    "amount": "26769.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "016-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "728893974088",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "342",
+  "date": "2026-10-24",
+  "due_date": "2026-11-07",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "551335.00",
+  "vat": "0.00",
+  "total": "551335.00",
+  "lines": [
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "1",
+    "unit_price": "346661",
+    "amount": "346661.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "5",
+    "unit_price": "11646",
+    "amount": "58230.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "12",
+    "unit_price": "2613",
+    "amount": "31356.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "90003",
+    "amount": "90003.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "5",
+    "unit_price": "5017",
+    "amount": "25085.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "017-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Жумабаева Г.К.",
+  "vendor_id": "427418659533",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "223",
+  "date": "2026-08-14",
+  "due_date": "2026-09-13",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "273357.00",
+  "vat": "37704.41",
+  "total": "274357.00",
+  "lines": [
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "3",
+    "unit_price": "91119",
+    "amount": "273357.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "018-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Жумабаева Г.К.",
+  "vendor_id": "843087077506",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "807",
+  "date": "2026-01-23",
+  "due_date": "2026-02-22",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "206362.00",
+  "vat": "28463.72",
+  "total": "206362.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "1",
+    "unit_price": "29522",
+    "amount": "29522.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "12",
+    "unit_price": "3332",
+    "amount": "39984.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "1",
+    "unit_price": "18121",
+    "amount": "18121.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "12",
+    "unit_price": "7483",
+    "amount": "89796.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "1",
+    "unit_price": "28939",
+    "amount": "28939.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "019-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "413339959025",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "675",
+  "date": "2026-08-23",
+  "due_date": "2026-09-02",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "381675.00",
+  "vat": "52644.83",
+  "total": "381675.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "12",
+    "unit_price": "26328",
+    "amount": "315936.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "3",
+    "unit_price": "15169",
+    "amount": "45507.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "3",
+    "unit_price": "6744",
+    "amount": "20232.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "020-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "525278301875",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "772",
+  "date": "2026-01-06",
+  "due_date": "2026-01-16",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "71412.00",
+  "vat": "9849.93",
+  "total": "71412.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "23804",
+    "amount": "71412.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "021-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "997463538213",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "851",
+  "date": "2026-11-08",
+  "due_date": "2026-11-22",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "65613.00",
+  "vat": "9050.07",
+  "total": "65613.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "21871",
+    "amount": "65613.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "022-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Шымкент Курылыс»",
+  "vendor_id": "222301714329",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "602",
+  "date": "2026-02-23",
+  "due_date": "2026-03-09",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "115911.00",
+  "vat": "15987.72",
+  "total": "115911.00",
+  "lines": [
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "4722",
+    "amount": "4722.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "93117",
+    "amount": "93117.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "5886",
+    "amount": "5886.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "1",
+    "unit_price": "12186",
+    "amount": "12186.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "023-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Алатау Снаб»",
+  "vendor_id": "349062250914",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "672",
+  "date": "2026-07-19",
+  "due_date": "2026-07-09",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "217220.00",
+  "vat": "29961.38",
+  "total": "217220.00",
+  "lines": [
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "1",
+    "unit_price": "18481",
+    "amount": "18481.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "2",
+    "unit_price": "78862",
+    "amount": "157724.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "1",
+    "unit_price": "12031",
+    "amount": "12031.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "4778",
+    "amount": "4778.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "1",
+    "unit_price": "24206",
+    "amount": "24206.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "024-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "615308239639",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "614",
+  "date": "2026-04-28",
+  "due_date": "2026-05-08",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "174466.00",
+  "vat": "0.00",
+  "total": "174466.00",
+  "lines": [
+   {
+    "description": "Канцелярский набор",
+    "qty": "3",
+    "unit_price": "4103",
+    "amount": "12309.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "2",
+    "unit_price": "19991",
+    "amount": "39982.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "5",
+    "unit_price": "24435",
+    "amount": "122175.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "025-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "727322115560",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "32",
+  "date": "2026-04-19",
+  "due_date": "2026-05-03",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "197597.00",
+  "vat": "0.00",
+  "total": "197597.00",
+  "lines": [
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "4269",
+    "amount": "4269.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "10",
+    "unit_price": "17700",
+    "amount": "177000.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "16328",
+    "amount": "16328.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "026-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Жумабаева Г.К.",
+  "vendor_id": "748841916683",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "401",
+  "date": "2026-04-26",
+  "due_date": "2026-05-10",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "534566.00",
+  "vat": "0.00",
+  "total": "534566.00",
+  "lines": [
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "2",
+    "unit_price": "258954",
+    "amount": "517908.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "16658",
+    "amount": "16658.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "027-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "124079117880",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "869",
+  "date": "2026-01-13",
+  "due_date": "2025-12-25",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "184474.00",
+  "vat": "25444.69",
+  "total": "184474.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "3",
+    "unit_price": "29402",
+    "amount": "88206.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "1",
+    "unit_price": "14124",
+    "amount": "14124.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "82144",
+    "amount": "82144.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "028-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "196010921980",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "67",
+  "date": "2026-08-10",
+  "due_date": "2026-09-09",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "112273.00",
+  "vat": "19357.41",
+  "total": "112273.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "21111",
+    "amount": "63333.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "3",
+    "unit_price": "14961",
+    "amount": "44883.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "4057",
+    "amount": "4057.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "029-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "456931771977",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "99",
+  "date": "2026-11-18",
+  "due_date": "2026-12-02",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "490924.00",
+  "vat": "67713.66",
+  "total": "490924.00",
+  "lines": [
+   {
+    "description": "Картридж HP 85A",
+    "qty": "2",
+    "unit_price": "25870",
+    "amount": "51740.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "3",
+    "unit_price": "23491",
+    "amount": "70473.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "3",
+    "unit_price": "7149",
+    "amount": "21447.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "94148",
+    "amount": "94148.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "12",
+    "unit_price": "21093",
+    "amount": "253116.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "030-kz_schet_ru.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Шымкент Курылыс»",
+  "vendor_id": "635341325718",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "17",
+  "date": "2026-04-15",
+  "due_date": "2026-05-15",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "115323.00",
+  "vat": "15906.62",
+  "total": "115323.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "5",
+    "unit_price": "20361",
+    "amount": "101805.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "3",
+    "unit_price": "4506",
+    "amount": "13518.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "031-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "264513077735",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "374",
+  "date": "2026-08-21",
+  "due_date": "2026-09-20",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "261793.00",
+  "vat": "36109.38",
+  "total": "261793.00",
+  "lines": [
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "1",
+    "unit_price": "2401",
+    "amount": "2401.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "12",
+    "unit_price": "21616",
+    "amount": "259392.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "032-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "838615174089",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "630",
+  "date": "2026-11-06",
+  "due_date": "2026-11-16",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "68137.00",
+  "vat": "9398.21",
+  "total": "68137.00",
+  "lines": [
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "1",
+    "unit_price": "20623",
+    "amount": "20623.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "2",
+    "unit_price": "23757",
+    "amount": "47514.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "033-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "230247290753",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "604",
+  "date": "2026-07-17",
+  "due_date": "2026-06-28",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "30359.00",
+  "vat": "4187.45",
+  "total": "30359.00",
+  "lines": [
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "1",
+    "unit_price": "11967",
+    "amount": "11967.00"
+   },
+   {
+    "description": "Кеңсе жиынтығы",
+    "qty": "1",
+    "unit_price": "4367",
+    "amount": "4367.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "5",
+    "unit_price": "2805",
+    "amount": "14025.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "034-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "651745305333",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "12",
+  "date": "2026-04-28",
+  "due_date": "2026-05-08",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1582085.00",
+  "vat": "0.00",
+  "total": "1582085.00",
+  "lines": [
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "5",
+    "unit_price": "14394",
+    "amount": "71970.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "1",
+    "unit_price": "27281",
+    "amount": "27281.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "12",
+    "unit_price": "93994",
+    "amount": "1127928.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "12",
+    "unit_price": "25578",
+    "amount": "306936.00"
+   },
+   {
+    "description": "Кеңсе жиынтығы",
+    "qty": "10",
+    "unit_price": "4797",
+    "amount": "47970.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "035-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "222221623000",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "756",
+  "date": "2026-01-24",
+  "due_date": "2026-01-31",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "351097.00",
+  "vat": "48427.17",
+  "total": "351097.00",
+  "lines": [
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "2",
+    "unit_price": "28753",
+    "amount": "57506.00"
+   },
+   {
+    "description": "Кеңсе жиынтығы",
+    "qty": "5",
+    "unit_price": "4705",
+    "amount": "23525.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "1",
+    "unit_price": "27364",
+    "amount": "27364.00"
+   },
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "12",
+    "unit_price": "13768",
+    "amount": "165216.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "1",
+    "unit_price": "72390",
+    "amount": "72390.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "2",
+    "unit_price": "2548",
+    "amount": "5096.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "036-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Kazakh Office Supply»",
+  "vendor_id": "930761224141",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "77",
+  "date": "2026-01-14",
+  "due_date": "2026-01-21",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "1643490.00",
+  "vat": "226688.28",
+  "total": "1643590.00",
+  "lines": [
+   {
+    "description": "Кеңсе жиынтығы",
+    "qty": "3",
+    "unit_price": "4889",
+    "amount": "14667.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "12",
+    "unit_price": "74093",
+    "amount": "889116.00"
+   },
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "2",
+    "unit_price": "13342",
+    "amount": "26684.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "5",
+    "unit_price": "3000",
+    "amount": "15000.00"
+   },
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "1",
+    "unit_price": "10907",
+    "amount": "10907.00"
+   },
+   {
+    "description": "Lenovo IdeaPad 3 ноутбугы",
+    "qty": "2",
+    "unit_price": "343558",
+    "amount": "687116.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "037-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "214957356688",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "880",
+  "date": "2026-11-24",
+  "due_date": "2026-12-01",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "275497.00",
+  "vat": "47499.49",
+  "total": "275497.00",
+  "lines": [
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "1",
+    "unit_price": "12751",
+    "amount": "12751.00"
+   },
+   {
+    "description": "Lenovo IdeaPad 3 ноутбугы",
+    "qty": "1",
+    "unit_price": "262746",
+    "amount": "262746.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "038-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "406056788480",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "49",
+  "date": "2026-02-16",
+  "due_date": "2026-03-18",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "4426719.00",
+  "vat": "0.00",
+  "total": "4426719.00",
+  "lines": [
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "1",
+    "unit_price": "2865",
+    "amount": "2865.00"
+   },
+   {
+    "description": "Lenovo IdeaPad 3 ноутбугы",
+    "qty": "12",
+    "unit_price": "285545",
+    "amount": "3426540.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "12",
+    "unit_price": "25560",
+    "amount": "306720.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "5",
+    "unit_price": "99592",
+    "amount": "497960.00"
+   },
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "10",
+    "unit_price": "17857",
+    "amount": "178570.00"
+   },
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "1",
+    "unit_price": "14064",
+    "amount": "14064.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "039-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "280871084420",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "483",
+  "date": "2026-06-18",
+  "due_date": "2026-06-28",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "40455.00",
+  "vat": "5580.00",
+  "total": "40455.00",
+  "lines": [
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "3",
+    "unit_price": "13485",
+    "amount": "40455.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "040-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "459801543662",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "24",
+  "date": "2026-03-15",
+  "due_date": "2026-03-22",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "49645.00",
+  "vat": "8559.49",
+  "total": "49645.00",
+  "lines": [
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "2",
+    "unit_price": "17930",
+    "amount": "35860.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "5",
+    "unit_price": "2757",
+    "amount": "13785.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "041-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Kazakh Office Supply»",
+  "vendor_id": "172676506631",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "643",
+  "date": "2026-08-15",
+  "due_date": "2026-09-14",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "1042668.00",
+  "vat": "143816.28",
+  "total": "1042668.00",
+  "lines": [
+   {
+    "description": "HP 85A картриджі",
+    "qty": "2",
+    "unit_price": "20595",
+    "amount": "41190.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "1",
+    "unit_price": "2525",
+    "amount": "2525.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "1",
+    "unit_price": "26243",
+    "amount": "26243.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "10",
+    "unit_price": "97271",
+    "amount": "972710.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "042-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "504650733656",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "612",
+  "date": "2026-07-14",
+  "due_date": "2026-07-28",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "590854.00",
+  "vat": "0.00",
+  "total": "590854.00",
+  "lines": [
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "1",
+    "unit_price": "29046",
+    "amount": "29046.00"
+   },
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "1",
+    "unit_price": "14822",
+    "amount": "14822.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "1",
+    "unit_price": "3195",
+    "amount": "3195.00"
+   },
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "2",
+    "unit_price": "10855",
+    "amount": "21710.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "10",
+    "unit_price": "25515",
+    "amount": "255150.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "3",
+    "unit_price": "88977",
+    "amount": "266931.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "043-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "860117025358",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "787",
+  "date": "2026-05-21",
+  "due_date": "2026-05-31",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "53542.00",
+  "vat": "7385.10",
+  "total": "53542.00",
+  "lines": [
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "2",
+    "unit_price": "26771",
+    "amount": "53542.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "044-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "214803406124",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "612",
+  "date": "2026-11-25",
+  "due_date": "2026-12-09",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "740111.00",
+  "vat": "102084.28",
+  "total": "740111.00",
+  "lines": [
+   {
+    "description": "HP 85A картриджі",
+    "qty": "3",
+    "unit_price": "19655",
+    "amount": "58965.00"
+   },
+   {
+    "description": "Кеңсе жиынтығы",
+    "qty": "12",
+    "unit_price": "4707",
+    "amount": "56484.00"
+   },
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "5",
+    "unit_price": "10702",
+    "amount": "53510.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "2",
+    "unit_price": "23526",
+    "amount": "47052.00"
+   },
+   {
+    "description": "Lenovo IdeaPad 3 ноутбугы",
+    "qty": "2",
+    "unit_price": "262050",
+    "amount": "524100.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "045-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "493341368468",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "445",
+  "date": "2026-09-18",
+  "due_date": "2026-10-02",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "848008.00",
+  "vat": "116966.62",
+  "total": "848008.00",
+  "lines": [
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "12",
+    "unit_price": "2250",
+    "amount": "27000.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "2",
+    "unit_price": "29699",
+    "amount": "59398.00"
+   },
+   {
+    "description": "Lenovo IdeaPad 3 ноутбугы",
+    "qty": "3",
+    "unit_price": "253870",
+    "amount": "761610.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "046-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Алатау Снаб»",
+  "vendor_id": "957447201970",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "604",
+  "date": "2026-03-24",
+  "due_date": "2026-03-31",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "341400.00",
+  "vat": "47089.66",
+  "total": "341400.00",
+  "lines": [
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "12",
+    "unit_price": "28450",
+    "amount": "341400.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "047-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "883926758864",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "640",
+  "date": "2026-02-18",
+  "due_date": "2026-03-20",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "86797.00",
+  "vat": "14965.00",
+  "total": "86797.00",
+  "lines": [
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "5",
+    "unit_price": "12059",
+    "amount": "60295.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "1",
+    "unit_price": "22393",
+    "amount": "22393.00"
+   },
+   {
+    "description": "Кеңсе жиынтығы",
+    "qty": "1",
+    "unit_price": "4109",
+    "amount": "4109.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "048-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "466338373760",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "306",
+  "date": "2026-01-12",
+  "due_date": "2026-02-11",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "129496.00",
+  "vat": "17861.52",
+  "total": "129496.00",
+  "lines": [
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "3",
+    "unit_price": "2801",
+    "amount": "8403.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "1",
+    "unit_price": "22320",
+    "amount": "22320.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "1",
+    "unit_price": "98773",
+    "amount": "98773.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "049-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ИП Жумабаева Г.К.",
+  "vendor_id": "127774101279",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "470",
+  "date": "2026-10-30",
+  "due_date": "2026-11-09",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "268616.00",
+  "vat": "37050.48",
+  "total": "268616.00",
+  "lines": [
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "12",
+    "unit_price": "21038",
+    "amount": "252456.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "5",
+    "unit_price": "3232",
+    "amount": "16160.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "050-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "376343815939",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "491",
+  "date": "2026-06-24",
+  "due_date": "2026-07-08",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "27708.00",
+  "vat": "3821.79",
+  "total": "27708.00",
+  "lines": [
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "12",
+    "unit_price": "2309",
+    "amount": "27708.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "051-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Алатау Снаб»",
+  "vendor_id": "486926455776",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "785",
+  "date": "2026-07-02",
+  "due_date": "2026-07-09",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "797184.00",
+  "vat": "109956.41",
+  "total": "797184.00",
+  "lines": [
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "5",
+    "unit_price": "20096",
+    "amount": "100480.00"
+   },
+   {
+    "description": "Lenovo IdeaPad 3 ноутбугы",
+    "qty": "1",
+    "unit_price": "320311",
+    "amount": "320311.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "5",
+    "unit_price": "73271",
+    "amount": "366355.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "3",
+    "unit_price": "3346",
+    "amount": "10038.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "052-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Kazakh Office Supply»",
+  "vendor_id": "138470975450",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "764",
+  "date": "2026-03-31",
+  "due_date": "2026-04-14",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "1743164.00",
+  "vat": "240436.41",
+  "total": "1743174.00",
+  "lines": [
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "1",
+    "unit_price": "15981",
+    "amount": "15981.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "3",
+    "unit_price": "100613",
+    "amount": "301839.00"
+   },
+   {
+    "description": "Lenovo IdeaPad 3 ноутбугы",
+    "qty": "5",
+    "unit_price": "282955",
+    "amount": "1414775.00"
+   },
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "1",
+    "unit_price": "10569",
+    "amount": "10569.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "053-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "АО «Астана Логистик»",
+  "vendor_id": "407711336524",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "421",
+  "date": "2026-03-07",
+  "due_date": "2026-03-21",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "528654.00",
+  "vat": "72917.79",
+  "total": "528654.00",
+  "lines": [
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "1",
+    "unit_price": "94001",
+    "amount": "94001.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "12",
+    "unit_price": "24277",
+    "amount": "291324.00"
+   },
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "1",
+    "unit_price": "11968",
+    "amount": "11968.00"
+   },
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "5",
+    "unit_price": "15813",
+    "amount": "79065.00"
+   },
+   {
+    "description": "Кеңсе жиынтығы",
+    "qty": "12",
+    "unit_price": "4358",
+    "amount": "52296.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "054-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "429208348483",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "184",
+  "date": "2026-11-01",
+  "due_date": "2026-11-11",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "515303.00",
+  "vat": "71076.28",
+  "total": "515303.00",
+  "lines": [
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "12",
+    "unit_price": "2919",
+    "amount": "35028.00"
+   },
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "2",
+    "unit_price": "83433",
+    "amount": "166866.00"
+   },
+   {
+    "description": "HP 85A картриджі",
+    "qty": "1",
+    "unit_price": "25479",
+    "amount": "25479.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "10",
+    "unit_price": "28793",
+    "amount": "287930.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "055-kz_shot_kk.pdf",
+  "kind": "kz_shot_kk",
+  "lang": "kk",
+  "vendor": "ТОО «Kazakh Office Supply»",
+  "vendor_id": "849477582259",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "846",
+  "date": "2026-09-20",
+  "due_date": "2026-09-30",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1382191.00",
+  "vat": "0.00",
+  "total": "1382191.00",
+  "lines": [
+   {
+    "description": "Желілік жабдықты орнату",
+    "qty": "12",
+    "unit_price": "98483",
+    "amount": "1181796.00"
+   },
+   {
+    "description": "Жеткізу қызметі",
+    "qty": "3",
+    "unit_price": "10097",
+    "amount": "30291.00"
+   },
+   {
+    "description": "Кеңес беру қызметі, сағат",
+    "qty": "1",
+    "unit_price": "24106",
+    "amount": "24106.00"
+   },
+   {
+    "description": "Проектор жалдау, тәулік",
+    "qty": "10",
+    "unit_price": "14338",
+    "amount": "143380.00"
+   },
+   {
+    "description": "A4 қағазы, бума",
+    "qty": "1",
+    "unit_price": "2618",
+    "amount": "2618.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "056-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Greenfield Catering",
+  "vendor_id": "DE292315773",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "INV-2026-2538",
+  "date": "2026-06-07",
+  "due_date": "2026-07-07",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "19790.67",
+  "vat": "0.00",
+  "total": "20790.67",
+  "lines": [
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "1",
+    "unit_price": "105.37",
+    "amount": "105.37"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "1",
+    "unit_price": "18.27",
+    "amount": "18.27"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "87.19",
+    "amount": "87.19"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "12",
+    "unit_price": "1483.04",
+    "amount": "17796.48"
+   },
+   {
+    "description": "Logo design",
+    "qty": "2",
+    "unit_price": "891.68",
+    "amount": "1783.36"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "057-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "DE829907595",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "INV-2026-2194",
+  "date": "2026-01-05",
+  "due_date": "2026-01-15",
+  "currency": "USD",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "1998.53",
+  "vat": "239.82",
+  "total": "2238.35",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "1419.94",
+    "amount": "1419.94"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "10",
+    "unit_price": "45.65",
+    "amount": "456.50"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "1",
+    "unit_price": "122.09",
+    "amount": "122.09"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "058-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": "126715210663",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "INV-2026-6410",
+  "date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "832505.00",
+  "vat": "133200.80",
+  "total": "965705.80",
+  "lines": [
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "106637",
+    "amount": "106637.00"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "5",
+    "unit_price": "8572",
+    "amount": "42860.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "12",
+    "unit_price": "16137",
+    "amount": "193644.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "10",
+    "unit_price": "32638",
+    "amount": "326380.00"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "3",
+    "unit_price": "54328",
+    "amount": "162984.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "059-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Greenfield Catering",
+  "vendor_id": "GB622674003",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "INV-2026-4841",
+  "date": "2026-10-15",
+  "due_date": "2026-10-29",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "6352.82",
+  "vat": "0.00",
+  "total": "6352.82",
+  "lines": [
+   {
+    "description": "SSD 1TB",
+    "qty": "5",
+    "unit_price": "92.52",
+    "amount": "462.60"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "10",
+    "unit_price": "523.80",
+    "amount": "5238.00"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "185.78",
+    "amount": "185.78"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "12",
+    "unit_price": "38.87",
+    "amount": "466.44"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "060-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "NL576474019",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "INV-2026-8385",
+  "date": "2026-02-06",
+  "due_date": "2026-02-16",
+  "currency": "EUR",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "4871.83",
+  "vat": "1217.96",
+  "total": "6089.79",
+  "lines": [
+   {
+    "description": "Printer paper A4 box",
+    "qty": "3",
+    "unit_price": "38.61",
+    "amount": "115.83"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "103.28",
+    "amount": "103.28"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "10",
+    "unit_price": "17.80",
+    "amount": "178.00"
+   },
+   {
+    "description": "Logo design",
+    "qty": "5",
+    "unit_price": "749.40",
+    "amount": "3747.00"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "77.71",
+    "amount": "77.71"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "3",
+    "unit_price": "216.67",
+    "amount": "650.01"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "061-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": "DE241808111",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-7643",
+  "date": "2026-05-28",
+  "due_date": "2026-06-11",
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "1983.20",
+  "vat": "396.64",
+  "total": "2379.84",
+  "lines": [
+   {
+    "description": "Office chairs",
+    "qty": "12",
+    "unit_price": "161.10",
+    "amount": "1933.20"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "062-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "793335475235",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-8224",
+  "date": "2026-05-19",
+  "due_date": "2026-06-18",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "1158996.00",
+  "vat": "0.00",
+  "total": "1158996.00",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "12",
+    "unit_price": "7717",
+    "amount": "92604.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "33962",
+    "amount": "33962.00"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "10",
+    "unit_price": "64700",
+    "amount": "647000.00"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "385430",
+    "amount": "385430.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "063-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": "808757838728",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-8481",
+  "date": "2026-04-28",
+  "due_date": "2026-05-08",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "9936.00",
+  "vat": "1589.76",
+  "total": "11525.76",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "1",
+    "unit_price": "9936",
+    "amount": "9936.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "064-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": "NL636643306",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "INV-2026-3850",
+  "date": "2026-04-01",
+  "due_date": "2026-04-08",
+  "currency": "USD",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "1200.54",
+  "vat": "144.06",
+  "total": "1344.60",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "12",
+    "unit_price": "18.49",
+    "amount": "221.88"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "3",
+    "unit_price": "92.46",
+    "amount": "277.38"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "655.81",
+    "amount": "655.81"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "45.47",
+    "amount": "45.47"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "065-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "153446825136",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-6046",
+  "date": "2026-04-04",
+  "due_date": "2026-04-18",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "5603818.00",
+  "vat": "896610.88",
+  "total": "6500428.88",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "2",
+    "unit_price": "483833",
+    "amount": "967666.00"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "70216",
+    "amount": "140432.00"
+   },
+   {
+    "description": "Logo design",
+    "qty": "10",
+    "unit_price": "449572",
+    "amount": "4495720.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "066-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "DE328771449",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-5514",
+  "date": "2026-05-31",
+  "due_date": "2026-06-10",
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "1052.34",
+  "vat": "210.47",
+  "total": "1262.81",
+  "lines": [
+   {
+    "description": "Printer paper A4 box",
+    "qty": "12",
+    "unit_price": "43.29",
+    "amount": "519.48"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "3",
+    "unit_price": "101.92",
+    "amount": "305.76"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "10",
+    "unit_price": "22.21",
+    "amount": "222.10"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "067-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": "106738813271",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-2002",
+  "date": "2026-08-24",
+  "due_date": "2026-09-23",
+  "currency": "KZT",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "1856378.00",
+  "vat": "371275.60",
+  "total": "2227653.60",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "370363",
+    "amount": "370363.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "12",
+    "unit_price": "35841",
+    "amount": "430092.00"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "3",
+    "unit_price": "105379",
+    "amount": "316137.00"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "10",
+    "unit_price": "49347",
+    "amount": "493470.00"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "1",
+    "unit_price": "246316",
+    "amount": "246316.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "068-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "GB325136663",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-2072",
+  "date": "2026-06-16",
+  "due_date": "2026-06-26",
+  "currency": "EUR",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "2221.76",
+  "vat": "266.61",
+  "total": "2488.37",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "5",
+    "unit_price": "20.20",
+    "amount": "101.00"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "10",
+    "unit_price": "74.93",
+    "amount": "749.30"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "57.63",
+    "amount": "57.63"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "1313.83",
+    "amount": "1313.83"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "069-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "GB727631579",
+  "id_kind": "VAT",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-5604",
+  "date": "2026-03-24",
+  "due_date": "2026-03-11",
+  "currency": "EUR",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "20234.37",
+  "vat": "0.00",
+  "total": "20234.37",
+  "lines": [
+   {
+    "description": "Catering for 20 people",
+    "qty": "2",
+    "unit_price": "563.83",
+    "amount": "1127.66"
+   },
+   {
+    "description": "Logo design",
+    "qty": "3",
+    "unit_price": "918.61",
+    "amount": "2755.83"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "3",
+    "unit_price": "411.34",
+    "amount": "1234.02"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "2",
+    "unit_price": "161.51",
+    "amount": "323.02"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "12",
+    "unit_price": "1232.82",
+    "amount": "14793.84"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "070-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Blue Harbor Consulting LLC",
+  "vendor_id": "221868474652",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-1082",
+  "date": "2026-04-16",
+  "due_date": "2026-04-26",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "1330190.00",
+  "vat": "212830.40",
+  "total": "1543020.40",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "1",
+    "unit_price": "9704",
+    "amount": "9704.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "3",
+    "unit_price": "17182",
+    "amount": "51546.00"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "10",
+    "unit_price": "75929",
+    "amount": "759290.00"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "10",
+    "unit_price": "50965",
+    "amount": "509650.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "071-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "GB665488920",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "INV-2026-9701",
+  "date": "2026-03-02",
+  "due_date": "2026-04-01",
+  "currency": "EUR",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "1992.07",
+  "vat": "398.41",
+  "total": "2390.48",
+  "lines": [
+   {
+    "description": "SSD 1TB",
+    "qty": "3",
+    "unit_price": "102.77",
+    "amount": "308.31"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "12",
+    "unit_price": "76.56",
+    "amount": "918.72"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "765.04",
+    "amount": "765.04"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "072-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "GB139185794",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-0583",
+  "date": "2026-11-03",
+  "due_date": "2026-11-10",
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "4959.06",
+  "vat": "991.81",
+  "total": "5960.87",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "728.43",
+    "amount": "728.43"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "3",
+    "unit_price": "1283.37",
+    "amount": "3850.11"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "3",
+    "unit_price": "56.91",
+    "amount": "170.73"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "209.79",
+    "amount": "209.79"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "073-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "NL145650161",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-5541",
+  "date": "2026-04-19",
+  "due_date": "2026-05-19",
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "4899.36",
+  "vat": "979.87",
+  "total": "5879.23",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "2",
+    "unit_price": "59.47",
+    "amount": "118.94"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "40.93",
+    "amount": "40.93"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "12",
+    "unit_price": "17.34",
+    "amount": "208.08"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "5",
+    "unit_price": "766.55",
+    "amount": "3832.75"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "698.66",
+    "amount": "698.66"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "074-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Greenfield Catering",
+  "vendor_id": "GB450700862",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "INV-2026-3017",
+  "date": "2026-04-22",
+  "due_date": "2026-04-29",
+  "currency": "USD",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "2784.21",
+  "vat": "334.11",
+  "total": "3118.32",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "1410.71",
+    "amount": "1410.71"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "2",
+    "unit_price": "65.13",
+    "amount": "130.26"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "3",
+    "unit_price": "139.11",
+    "amount": "417.33"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "5",
+    "unit_price": "40.93",
+    "amount": "204.65"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "5",
+    "unit_price": "103.64",
+    "amount": "518.20"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "103.06",
+    "amount": "103.06"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "075-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": "DE596760662",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-5810",
+  "date": "2026-04-22",
+  "due_date": "2026-04-08",
+  "currency": "EUR",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "3124.15",
+  "vat": "374.90",
+  "total": "3499.05",
+  "lines": [
+   {
+    "description": "Consulting, hour",
+    "qty": "2",
+    "unit_price": "94.48",
+    "amount": "188.96"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "5",
+    "unit_price": "174.07",
+    "amount": "870.35"
+   },
+   {
+    "description": "Logo design",
+    "qty": "3",
+    "unit_price": "673.11",
+    "amount": "2019.33"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "45.51",
+    "amount": "45.51"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "076-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "925187434183",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "INV-2026-9335",
+  "date": "2026-08-06",
+  "due_date": "2026-08-20",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "14762.00",
+  "vat": "2361.92",
+  "total": "17123.92",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "2",
+    "unit_price": "7381",
+    "amount": "14762.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "077-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": "GB642676145",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-1932",
+  "date": "2026-09-14",
+  "due_date": "2026-09-28",
+  "currency": "USD",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "684.26",
+  "vat": "109.48",
+  "total": "793.74",
+  "lines": [
+   {
+    "description": "Office chairs",
+    "qty": "2",
+    "unit_price": "200.84",
+    "amount": "401.68"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "138.79",
+    "amount": "277.58"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "078-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": "318276249827",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-6611",
+  "date": "2026-10-09",
+  "due_date": "2026-11-08",
+  "currency": "KZT",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "351909.00",
+  "vat": "70381.80",
+  "total": "422290.80",
+  "lines": [
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "5",
+    "unit_price": "57704",
+    "amount": "288520.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "19400",
+    "amount": "19400.00"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "1",
+    "unit_price": "7252",
+    "amount": "7252.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "36737",
+    "amount": "36737.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "079-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": "661480234006",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "INV-2026-6742",
+  "date": "2026-05-29",
+  "due_date": "2026-06-08",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "2966178.00",
+  "vat": "474588.48",
+  "total": "3440766.48",
+  "lines": [
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "326500",
+    "amount": "326500.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "3",
+    "unit_price": "20795",
+    "amount": "62385.00"
+   },
+   {
+    "description": "Logo design",
+    "qty": "5",
+    "unit_price": "386904",
+    "amount": "1934520.00"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "2",
+    "unit_price": "235459",
+    "amount": "470918.00"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "3",
+    "unit_price": "57285",
+    "amount": "171855.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "080-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "DE352531255",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "INV-2026-2155",
+  "date": "2026-01-26",
+  "due_date": "2026-01-18",
+  "currency": "EUR",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "12421.46",
+  "vat": "1490.58",
+  "total": "13912.04",
+  "lines": [
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "12",
+    "unit_price": "360.24",
+    "amount": "4322.88"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "119.19",
+    "amount": "238.38"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "10",
+    "unit_price": "22.11",
+    "amount": "221.10"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "10",
+    "unit_price": "674.23",
+    "amount": "6742.30"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "10",
+    "unit_price": "89.68",
+    "amount": "896.80"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "081-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": "622838633422",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "INV-2026-0504",
+  "date": "2026-05-07",
+  "due_date": "2026-05-17",
+  "currency": "KZT",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "438864.00",
+  "vat": "87772.80",
+  "total": "526636.80",
+  "lines": [
+   {
+    "description": "Consulting, hour",
+    "qty": "12",
+    "unit_price": "36572",
+    "amount": "438864.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "082-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": "GB430382941",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "INV-2026-6126",
+  "date": "2026-03-10",
+  "due_date": "2026-03-20",
+  "currency": "EUR",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "12806.70",
+  "vat": "2561.34",
+  "total": "15368.04",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "10",
+    "unit_price": "1146.12",
+    "amount": "11461.20"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "1",
+    "unit_price": "532.15",
+    "amount": "532.15"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "121.34",
+    "amount": "242.68"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "570.67",
+    "amount": "570.67"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "083-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": "NL798584146",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-2714",
+  "date": "2026-04-02",
+  "due_date": "2026-05-02",
+  "currency": "EUR",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "15685.92",
+  "vat": "1882.31",
+  "total": "17568.23",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "5",
+    "unit_price": "57.41",
+    "amount": "287.05"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "2",
+    "unit_price": "1016.49",
+    "amount": "2032.98"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "10",
+    "unit_price": "489.24",
+    "amount": "4892.40"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "2",
+    "unit_price": "83.00",
+    "amount": "166.00"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "77.05",
+    "amount": "77.05"
+   },
+   {
+    "description": "Logo design",
+    "qty": "12",
+    "unit_price": "685.87",
+    "amount": "8230.44"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "084-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "GB163359144",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "INV-2026-5621",
+  "date": "2026-10-17",
+  "due_date": "2026-11-16",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "8038.83",
+  "vat": "0.00",
+  "total": "8038.83",
+  "lines": [
+   {
+    "description": "Catering for 20 people",
+    "qty": "12",
+    "unit_price": "656.27",
+    "amount": "7875.24"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "3",
+    "unit_price": "54.53",
+    "amount": "163.59"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "085-en_invoice.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "101150228707",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-7768",
+  "date": "2026-10-15",
+  "due_date": "2026-11-14",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "1937666.00",
+  "vat": "310026.56",
+  "total": "2247692.56",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "5",
+    "unit_price": "8461",
+    "amount": "42305.00"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "602931",
+    "amount": "602931.00"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "10",
+    "unit_price": "102724",
+    "amount": "1027240.00"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "5",
+    "unit_price": "53038",
+    "amount": "265190.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "086-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ИП Кузнецов И.П.",
+  "vendor_id": "7788852286",
+  "id_kind": "INN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "770",
+  "date": "2026-07-16",
+  "due_date": "2026-07-26",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "23476.00",
+  "vat": "4695.20",
+  "total": "28171.20",
+  "lines": [
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "5712",
+    "amount": "5712.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "2",
+    "unit_price": "7867",
+    "amount": "15734.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "2025",
+    "amount": "2025.00"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "087-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «СеверСтрой»",
+  "vendor_id": "7769463720",
+  "id_kind": "INN",
+  "buyer": "ИП Фрог Х.",
+  "number": "388",
+  "date": "2026-05-09",
+  "due_date": "2026-05-19",
+  "currency": "RUB",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "39456.00",
+  "vat": "0.00",
+  "total": "39456.00",
+  "lines": [
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "1848",
+    "amount": "1848.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "2",
+    "unit_price": "7536",
+    "amount": "15072.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "3",
+    "unit_price": "3764",
+    "amount": "11292.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "2",
+    "unit_price": "5622",
+    "amount": "11244.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "088-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «СеверСтрой»",
+  "vendor_id": "7737762016",
+  "id_kind": "INN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "846",
+  "date": "2026-09-19",
+  "due_date": "2026-10-03",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "47786.00",
+  "vat": "9557.20",
+  "total": "57343.20",
+  "lines": [
+   {
+    "description": "Картридж HP 85A",
+    "qty": "1",
+    "unit_price": "9701",
+    "amount": "9701.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "5788",
+    "amount": "5788.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "2121",
+    "amount": "2121.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "3",
+    "unit_price": "1018",
+    "amount": "3054.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "1",
+    "unit_price": "8414",
+    "amount": "8414.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "12",
+    "unit_price": "1559",
+    "amount": "18708.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "089-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «СеверСтрой»",
+  "vendor_id": "7717272784",
+  "id_kind": "INN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "404",
+  "date": "2026-08-07",
+  "due_date": "2026-09-06",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "341381.00",
+  "vat": "68276.20",
+  "total": "409657.20",
+  "lines": [
+   {
+    "description": "Мышь беспроводная",
+    "qty": "5",
+    "unit_price": "2375",
+    "amount": "11875.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "3",
+    "unit_price": "31641",
+    "amount": "94923.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "12",
+    "unit_price": "9219",
+    "amount": "110628.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "10",
+    "unit_price": "909",
+    "amount": "9090.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "1",
+    "unit_price": "7750",
+    "amount": "7750.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "1",
+    "unit_price": "107115",
+    "amount": "107115.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "090-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «СеверСтрой»",
+  "vendor_id": "7768696349",
+  "id_kind": "INN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "635",
+  "date": "2026-11-01",
+  "due_date": "2026-10-12",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "33720.00",
+  "vat": "6744.00",
+  "total": "40464.00",
+  "lines": [
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "12",
+    "unit_price": "1020",
+    "amount": "12240.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "10",
+    "unit_price": "2148",
+    "amount": "21480.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "091-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «СеверСтрой»",
+  "vendor_id": "7712030666",
+  "id_kind": "INN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "400",
+  "date": "2026-10-13",
+  "due_date": "2026-11-12",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "1112566.00",
+  "vat": "222513.20",
+  "total": "1336079.20",
+  "lines": [
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "10",
+    "unit_price": "104064",
+    "amount": "1040640.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "10",
+    "unit_price": "2037",
+    "amount": "20370.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "3",
+    "unit_price": "6267",
+    "amount": "18801.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "5",
+    "unit_price": "6551",
+    "amount": "32755.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "092-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «СеверСтрой»",
+  "vendor_id": "7723849075",
+  "id_kind": "INN",
+  "buyer": "ИП Фрог Х.",
+  "number": "352",
+  "date": "2026-08-03",
+  "due_date": "2026-07-18",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "9345.00",
+  "vat": "1869.00",
+  "total": "11214.00",
+  "lines": [
+   {
+    "description": "Картридж HP 85A",
+    "qty": "1",
+    "unit_price": "9345",
+    "amount": "9345.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "093-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «Вектор»",
+  "vendor_id": "7790271413",
+  "id_kind": "INN",
+  "buyer": "ИП Фрог Х.",
+  "number": "750",
+  "date": "2026-11-05",
+  "due_date": "2026-12-05",
+  "currency": "RUB",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "80895.00",
+  "vat": "0.00",
+  "total": "80895.00",
+  "lines": [
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "24321",
+    "amount": "24321.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "3",
+    "unit_price": "2558",
+    "amount": "7674.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "1535",
+    "amount": "1535.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "5",
+    "unit_price": "8686",
+    "amount": "43430.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "5",
+    "unit_price": "787",
+    "amount": "3935.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "094-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «Медиа Плюс»",
+  "vendor_id": "7748541054",
+  "id_kind": "INN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "271",
+  "date": "2026-08-04",
+  "due_date": "2026-08-11",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "136834.00",
+  "vat": "27366.80",
+  "total": "164200.80",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "2",
+    "unit_price": "8028",
+    "amount": "16056.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "10",
+    "unit_price": "9957",
+    "amount": "99570.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "2",
+    "unit_price": "5658",
+    "amount": "11316.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "2400",
+    "amount": "2400.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "2",
+    "unit_price": "3746",
+    "amount": "7492.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "095-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ИП Кузнецов И.П.",
+  "vendor_id": "7710736806",
+  "id_kind": "INN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "115",
+  "date": "2026-05-13",
+  "due_date": "2026-05-27",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "146824.00",
+  "vat": "36706.00",
+  "total": "183530.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "5",
+    "unit_price": "7294",
+    "amount": "36470.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "1550",
+    "amount": "1550.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "3",
+    "unit_price": "1033",
+    "amount": "3099.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "5505",
+    "amount": "5505.00"
+   },
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "10",
+    "unit_price": "10020",
+    "amount": "100200.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "096-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "АО «Техносфера»",
+  "vendor_id": "7780638692",
+  "id_kind": "INN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "311",
+  "date": "2026-06-26",
+  "due_date": "2026-07-06",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "38931.00",
+  "vat": "7786.20",
+  "total": "46717.20",
+  "lines": [
+   {
+    "description": "Услуги доставки",
+    "qty": "2",
+    "unit_price": "3990",
+    "amount": "7980.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "6098",
+    "amount": "6098.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "12",
+    "unit_price": "1387",
+    "amount": "16644.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "1",
+    "unit_price": "8209",
+    "amount": "8209.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "097-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «Медиа Плюс»",
+  "vendor_id": "7794276590",
+  "id_kind": "INN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "185",
+  "date": "2026-01-26",
+  "due_date": "2026-02-05",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "23536.00",
+  "vat": "4707.20",
+  "total": "28243.20",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "2",
+    "unit_price": "7094",
+    "amount": "14188.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "1",
+    "unit_price": "4502",
+    "amount": "4502.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "4846",
+    "amount": "4846.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "098-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "АО «Техносфера»",
+  "vendor_id": "7764400118",
+  "id_kind": "INN",
+  "buyer": "ИП Фрог Х.",
+  "number": "367",
+  "date": "2026-11-12",
+  "due_date": "2026-11-22",
+  "currency": "RUB",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "1127074.00",
+  "vat": "0.00",
+  "total": "1127074.00",
+  "lines": [
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "10",
+    "unit_price": "107980",
+    "amount": "1079800.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "1",
+    "unit_price": "6428",
+    "amount": "6428.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "12",
+    "unit_price": "1403",
+    "amount": "16836.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "5",
+    "unit_price": "4802",
+    "amount": "24010.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "099-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «СеверСтрой»",
+  "vendor_id": "7731040175",
+  "id_kind": "INN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "325",
+  "date": "2026-07-23",
+  "due_date": "2026-08-22",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "41590.00",
+  "vat": "8318.00",
+  "total": "49908.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "5",
+    "unit_price": "8317",
+    "amount": "41585.00"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "100-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ИП Кузнецов И.П.",
+  "vendor_id": "7720381099",
+  "id_kind": "INN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "741",
+  "date": "2026-03-10",
+  "due_date": "2026-04-09",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "617474.00",
+  "vat": "123494.80",
+  "total": "740968.80",
+  "lines": [
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "4323",
+    "amount": "4323.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "3",
+    "unit_price": "119902",
+    "amount": "359706.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "10",
+    "unit_price": "5148",
+    "amount": "51480.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "10",
+    "unit_price": "7983",
+    "amount": "79830.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "5",
+    "unit_price": "24427",
+    "amount": "122135.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "101-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "АО «Техносфера»",
+  "vendor_id": "7742174734",
+  "id_kind": "INN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "195",
+  "date": "2026-04-12",
+  "due_date": "2026-04-26",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "294719.00",
+  "vat": "58943.80",
+  "total": "353662.80",
+  "lines": [
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "5",
+    "unit_price": "4771",
+    "amount": "23855.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "1",
+    "unit_price": "1089",
+    "amount": "1089.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "10",
+    "unit_price": "1323",
+    "amount": "13230.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "5",
+    "unit_price": "34252",
+    "amount": "171260.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "3",
+    "unit_price": "5680",
+    "amount": "17040.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "10",
+    "unit_price": "6824",
+    "amount": "68240.00"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "102-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ИП Кузнецов И.П.",
+  "vendor_id": "7765770410",
+  "id_kind": "INN",
+  "buyer": "ИП Фрог Х.",
+  "number": "786",
+  "date": "2026-10-30",
+  "due_date": "2026-11-29",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "143415.00",
+  "vat": "28683.00",
+  "total": "172108.00",
+  "lines": [
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "5",
+    "unit_price": "28683",
+    "amount": "143415.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "103-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «Медиа Плюс»",
+  "vendor_id": "7750663546",
+  "id_kind": "INN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "337",
+  "date": "2026-10-31",
+  "due_date": "2026-11-10",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "7401.00",
+  "vat": "1480.20",
+  "total": "8881.20",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "1",
+    "unit_price": "7401",
+    "amount": "7401.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "104-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ООО «Вектор»",
+  "vendor_id": "7749109963",
+  "id_kind": "INN",
+  "buyer": "ИП Фрог Х.",
+  "number": "121",
+  "date": "2026-07-17",
+  "due_date": "2026-07-27",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "235694.00",
+  "vat": "47138.80",
+  "total": "282832.80",
+  "lines": [
+   {
+    "description": "Услуги доставки",
+    "qty": "3",
+    "unit_price": "4042",
+    "amount": "12126.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "2",
+    "unit_price": "109912",
+    "amount": "219824.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "2",
+    "unit_price": "1872",
+    "amount": "3744.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "105-ru_invoice.pdf",
+  "kind": "ru_invoice",
+  "lang": "ru",
+  "vendor": "ИП Кузнецов И.П.",
+  "vendor_id": "7753265230",
+  "id_kind": "INN",
+  "buyer": "ИП Фрог Х.",
+  "number": "171",
+  "date": "2026-03-01",
+  "due_date": "2026-03-11",
+  "currency": "RUB",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "190040.00",
+  "vat": "38008.00",
+  "total": "228048.00",
+  "lines": [
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "2",
+    "unit_price": "95020",
+    "amount": "190040.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "106-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "547211",
+  "date": "2026-11-27",
+  "due_date": null,
+  "currency": "EUR",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "50.05",
+  "vat": "0.00",
+  "total": "60.05",
+  "lines": [
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "50.05",
+    "amount": "50.05"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "107-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "289068475802",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "244302",
+  "date": "2026-11-10",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "4091568.00",
+  "vat": "564354.21",
+  "total": "4091569.00",
+  "lines": [
+   {
+    "description": "Мышь беспроводная",
+    "qty": "12",
+    "unit_price": "5724",
+    "amount": "68688.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "12",
+    "unit_price": "335240",
+    "amount": "4022880.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "108-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "809184",
+  "date": "2026-10-29",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": true,
+  "subtotal": "12613.13",
+  "vat": "2102.19",
+  "total": "12613.13",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "12",
+    "unit_price": "849.64",
+    "amount": "10195.68"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "1",
+    "unit_price": "396.50",
+    "amount": "396.50"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "3",
+    "unit_price": "100.85",
+    "amount": "302.55"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "10",
+    "unit_price": "50.34",
+    "amount": "503.40"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "10",
+    "unit_price": "121.50",
+    "amount": "1215.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "109-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "771573828268",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "849414",
+  "date": "2026-04-30",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "963338.00",
+  "vat": "132874.21",
+  "total": "963338.00",
+  "lines": [
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "12930",
+    "amount": "12930.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "3",
+    "unit_price": "274874",
+    "amount": "824622.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "1",
+    "unit_price": "6779",
+    "amount": "6779.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "1",
+    "unit_price": "23692",
+    "amount": "23692.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "5",
+    "unit_price": "2976",
+    "amount": "14880.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "5",
+    "unit_price": "16087",
+    "amount": "80435.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "110-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "571629",
+  "date": "2026-07-14",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": true,
+  "subtotal": "2646.44",
+  "vat": "441.07",
+  "total": "2646.44",
+  "lines": [
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "576.42",
+    "amount": "576.42"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "689.30",
+    "amount": "689.30"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "5",
+    "unit_price": "98.04",
+    "amount": "490.20"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "12",
+    "unit_price": "74.21",
+    "amount": "890.52"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "111-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Blue Harbor Consulting LLC",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "535216",
+  "date": "2026-03-19",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1911.82",
+  "vat": "0.00",
+  "total": "1912.82",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "779.78",
+    "amount": "779.78"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "12",
+    "unit_price": "18.11",
+    "amount": "217.32"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "1",
+    "unit_price": "370.23",
+    "amount": "370.23"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "544.49",
+    "amount": "544.49"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "112-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Алатау Снаб»",
+  "vendor_id": "562373079253",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "437006",
+  "date": "2026-08-29",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "597847.00",
+  "vat": "103077.08",
+  "total": "597847.00",
+  "lines": [
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "1",
+    "unit_price": "272067",
+    "amount": "272067.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "5",
+    "unit_price": "16715",
+    "amount": "83575.00"
+   },
+   {
+    "description": "Услуги доставки",
+    "qty": "3",
+    "unit_price": "10498",
+    "amount": "31494.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "2",
+    "unit_price": "22741",
+    "amount": "45482.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "12",
+    "unit_price": "6602",
+    "amount": "79224.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "5",
+    "unit_price": "17201",
+    "amount": "86005.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "113-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ИП Фрог Х.",
+  "number": "348951",
+  "date": "2026-08-01",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": true,
+  "subtotal": "5447.76",
+  "vat": "1134.95",
+  "total": "5447.76",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "1008.96",
+    "amount": "1008.96"
+   },
+   {
+    "description": "Logo design",
+    "qty": "5",
+    "unit_price": "690.76",
+    "amount": "3453.80"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "10",
+    "unit_price": "98.50",
+    "amount": "985.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "114-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "745322",
+  "date": "2026-06-07",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": true,
+  "subtotal": "6193.03",
+  "vat": "1290.21",
+  "total": "6193.03",
+  "lines": [
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "77.82",
+    "amount": "77.82"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "87.01",
+    "amount": "87.01"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "10",
+    "unit_price": "50.14",
+    "amount": "501.40"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "10",
+    "unit_price": "552.68",
+    "amount": "5526.80"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "115-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "674605757285",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "863490",
+  "date": "2026-07-27",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "152828.00",
+  "vat": "21079.72",
+  "total": "152828.00",
+  "lines": [
+   {
+    "description": "Услуги доставки",
+    "qty": "3",
+    "unit_price": "10280",
+    "amount": "30840.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "98689",
+    "amount": "98689.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "1",
+    "unit_price": "23299",
+    "amount": "23299.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "116-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "545011586641",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "722238",
+  "date": "2026-02-25",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "631968.00",
+  "vat": "108960.00",
+  "total": "631968.00",
+  "lines": [
+   {
+    "description": "Канцелярский набор",
+    "qty": "10",
+    "unit_price": "3616",
+    "amount": "36160.00"
+   },
+   {
+    "description": "Ноутбук Lenovo IdeaPad 3",
+    "qty": "2",
+    "unit_price": "259042",
+    "amount": "518084.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "2",
+    "unit_price": "20391",
+    "amount": "40782.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "2",
+    "unit_price": "2375",
+    "amount": "4750.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "2",
+    "unit_price": "16096",
+    "amount": "32192.00"
+   }
+  ],
+  "problems": [
+   "vat_mismatch"
+  ]
+ },
+ {
+  "file": "117-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "855014",
+  "date": "2026-03-30",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": true,
+  "subtotal": "57.04",
+  "vat": "9.51",
+  "total": "67.04",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "57.04",
+    "amount": "57.04"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "118-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Алатау Снаб»",
+  "vendor_id": "533559892287",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "793738",
+  "date": "2026-05-03",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "694761.00",
+  "vat": "95829.10",
+  "total": "694761.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "1",
+    "unit_price": "24786",
+    "amount": "24786.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "10",
+    "unit_price": "16196",
+    "amount": "161960.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "5",
+    "unit_price": "101603",
+    "amount": "508015.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "119-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ИП Фрог Х.",
+  "number": "333431",
+  "date": "2026-09-04",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "4265.07",
+  "vat": "0.00",
+  "total": "5265.07",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "828.44",
+    "amount": "828.44"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "3",
+    "unit_price": "691.38",
+    "amount": "2074.14"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "10",
+    "unit_price": "106.17",
+    "amount": "1061.70"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "3",
+    "unit_price": "37.99",
+    "amount": "113.97"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "2",
+    "unit_price": "93.41",
+    "amount": "186.82"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "120-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Шымкент Курылыс»",
+  "vendor_id": "790235518541",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "309303",
+  "date": "2026-04-18",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "352857.00",
+  "vat": "48669.93",
+  "total": "352857.00",
+  "lines": [
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "14779",
+    "amount": "14779.00"
+   },
+   {
+    "description": "Монтаж сетевого оборудования",
+    "qty": "1",
+    "unit_price": "100612",
+    "amount": "100612.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "3",
+    "unit_price": "7302",
+    "amount": "21906.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "10",
+    "unit_price": "21556",
+    "amount": "215560.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "121-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "401841",
+  "date": "2026-06-27",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1044.28",
+  "vat": "0.00",
+  "total": "1044.28",
+  "lines": [
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "1",
+    "unit_price": "139.58",
+    "amount": "139.58"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "43.22",
+    "amount": "43.22"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "12",
+    "unit_price": "71.79",
+    "amount": "861.48"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "122-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "734651",
+  "date": "2026-09-05",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": true,
+  "subtotal": "5709.98",
+  "vat": "951.66",
+  "total": "5709.98",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "2",
+    "unit_price": "60.16",
+    "amount": "120.32"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "3",
+    "unit_price": "605.37",
+    "amount": "1816.11"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "3",
+    "unit_price": "1257.85",
+    "amount": "3773.55"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "123-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "310969",
+  "date": "2026-04-28",
+  "due_date": null,
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1981.80",
+  "vat": "0.00",
+  "total": "2981.80",
+  "lines": [
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "111.36",
+    "amount": "111.36"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "12",
+    "unit_price": "155.87",
+    "amount": "1870.44"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "124-receipt.pdf",
+  "kind": "receipt",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": null,
+  "id_kind": null,
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "542079",
+  "date": "2026-10-29",
+  "due_date": null,
+  "currency": "EUR",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "1414.45",
+  "vat": "0.00",
+  "total": "1414.45",
+  "lines": [
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "127.83",
+    "amount": "255.66"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "719.85",
+    "amount": "719.85"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "5",
+    "unit_price": "50.18",
+    "amount": "250.90"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "2",
+    "unit_price": "94.02",
+    "amount": "188.04"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "125-receipt.pdf",
+  "kind": "receipt",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "541737815715",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "967785",
+  "date": "2026-07-07",
+  "due_date": null,
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "411258.00",
+  "vat": "56725.24",
+  "total": "411258.00",
+  "lines": [
+   {
+    "description": "Услуги доставки",
+    "qty": "10",
+    "unit_price": "12443",
+    "amount": "124430.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "10",
+    "unit_price": "3740",
+    "amount": "37400.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "10",
+    "unit_price": "15126",
+    "amount": "151260.00"
+   },
+   {
+    "description": "Бумага A4, пачка",
+    "qty": "2",
+    "unit_price": "2733",
+    "amount": "5466.00"
+   },
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "2",
+    "unit_price": "24685",
+    "amount": "49370.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "3",
+    "unit_price": "14444",
+    "amount": "43332.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "126-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Greenfield Catering",
+  "vendor_id": "DE901955727",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "63134",
+  "date": "2026-10-19",
+  "due_date": "2026-11-18",
+  "currency": "USD",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "214.12",
+  "vat": "34.26",
+  "total": "248.38",
+  "lines": [
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "85.27",
+    "amount": "85.27"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "3",
+    "unit_price": "42.95",
+    "amount": "128.85"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "127-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "DE294716979",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "95120",
+  "date": "2026-06-08",
+  "due_date": "2026-06-18",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "106.72",
+  "vat": "0.00",
+  "total": "106.72",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "55.00",
+    "amount": "55.00"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "3",
+    "unit_price": "17.24",
+    "amount": "51.72"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "128-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "DE394241165",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "24115",
+  "date": "2026-04-16",
+  "due_date": "2026-04-30",
+  "currency": "EUR",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "8903.87",
+  "vat": "0.00",
+  "total": "8913.87",
+  "lines": [
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "1",
+    "unit_price": "535.59",
+    "amount": "535.59"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "5",
+    "unit_price": "72.98",
+    "amount": "364.90"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "12",
+    "unit_price": "593.78",
+    "amount": "7125.36"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "768.87",
+    "amount": "768.87"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "109.15",
+    "amount": "109.15"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "129-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "637311027003",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "79090",
+  "date": "2026-01-08",
+  "due_date": "2026-01-22",
+  "currency": "KZT",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "3568755.00",
+  "vat": "428250.60",
+  "total": "3998005.60",
+  "lines": [
+   {
+    "description": "Printer paper A4 box",
+    "qty": "2",
+    "unit_price": "19646",
+    "amount": "39292.00"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "5",
+    "unit_price": "656326",
+    "amount": "3281630.00"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "247833",
+    "amount": "247833.00"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "130-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": "DE781236327",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "74378",
+  "date": "2026-06-17",
+  "due_date": "2026-06-27",
+  "currency": "EUR",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "57.69",
+  "vat": "0.00",
+  "total": "67.69",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "3",
+    "unit_price": "19.23",
+    "amount": "57.69"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "131-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "GB826514492",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "82583",
+  "date": "2026-05-30",
+  "due_date": "2026-06-06",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "4402.59",
+  "vat": "0.00",
+  "total": "5402.59",
+  "lines": [
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "178.19",
+    "amount": "178.19"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "3",
+    "unit_price": "627.65",
+    "amount": "1882.95"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "5",
+    "unit_price": "468.29",
+    "amount": "2341.45"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "132-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": "768326347553",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "10427",
+  "date": "2026-02-20",
+  "due_date": "2026-02-09",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "68210.00",
+  "vat": "0.00",
+  "total": "68210.00",
+  "lines": [
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "44921",
+    "amount": "44921.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "23289",
+    "amount": "23289.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "133-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "GB287587159",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "49775",
+  "date": "2026-05-09",
+  "due_date": "2026-04-22",
+  "currency": "EUR",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "931.46",
+  "vat": "186.29",
+  "total": "1117.75",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "857.96",
+    "amount": "857.96"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "2",
+    "unit_price": "36.75",
+    "amount": "73.50"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "134-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": "447431285211",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "98929",
+  "date": "2026-08-03",
+  "due_date": "2026-08-17",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "6487720.00",
+  "vat": "0.00",
+  "total": "6487720.00",
+  "lines": [
+   {
+    "description": "Catering for 20 people",
+    "qty": "2",
+    "unit_price": "255307",
+    "amount": "510614.00"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "68514",
+    "amount": "137028.00"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "41678",
+    "amount": "41678.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "12",
+    "unit_price": "18215",
+    "amount": "218580.00"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "10",
+    "unit_price": "557982",
+    "amount": "5579820.00"
+   }
+  ],
+  "problems": [
+   "bad_tax_id"
+  ]
+ },
+ {
+  "file": "135-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "DE638305647",
+  "id_kind": "VAT",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "74920",
+  "date": "2026-04-21",
+  "due_date": "2026-05-21",
+  "currency": "EUR",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "1612.41",
+  "vat": "257.99",
+  "total": "1870.40",
+  "lines": [
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "80.86",
+    "amount": "80.86"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "673.26",
+    "amount": "673.26"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "786.13",
+    "amount": "786.13"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "72.16",
+    "amount": "72.16"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "136-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "545137531192",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "77376",
+  "date": "2026-05-18",
+  "due_date": "2026-06-01",
+  "currency": "KZT",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "1807721.00",
+  "vat": "361544.20",
+  "total": "2169265.20",
+  "lines": [
+   {
+    "description": "Office chairs",
+    "qty": "12",
+    "unit_price": "74578",
+    "amount": "894936.00"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "616419",
+    "amount": "616419.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "37235",
+    "amount": "37235.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "3",
+    "unit_price": "21367",
+    "amount": "64101.00"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "5",
+    "unit_price": "39006",
+    "amount": "195030.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "137-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "NL794355600",
+  "id_kind": "VAT",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "54323",
+  "date": "2026-10-02",
+  "due_date": "2026-11-01",
+  "currency": "EUR",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "5987.36",
+  "vat": "718.48",
+  "total": "6705.84",
+  "lines": [
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "3",
+    "unit_price": "113.14",
+    "amount": "339.42"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "5",
+    "unit_price": "512.95",
+    "amount": "2564.75"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "701.62",
+    "amount": "701.62"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "5",
+    "unit_price": "80.89",
+    "amount": "404.45"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "12",
+    "unit_price": "164.76",
+    "amount": "1977.12"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "138-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Blue Harbor Consulting LLC",
+  "vendor_id": "271347152728",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "3768",
+  "date": "2026-02-09",
+  "due_date": "2026-01-22",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "5755026.00",
+  "vat": "0.00",
+  "total": "5755026.00",
+  "lines": [
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "12",
+    "unit_price": "179798",
+    "amount": "2157576.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "12",
+    "unit_price": "30639",
+    "amount": "367668.00"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "2",
+    "unit_price": "35997",
+    "amount": "71994.00"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "12",
+    "unit_price": "263149",
+    "amount": "3157788.00"
+   }
+  ],
+  "problems": [
+   "due_before_issue"
+  ]
+ },
+ {
+  "file": "139-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "DE944082617",
+  "id_kind": "VAT",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "81784",
+  "date": "2026-07-05",
+  "due_date": "2026-07-19",
+  "currency": "USD",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "484.14",
+  "vat": "58.10",
+  "total": "542.24",
+  "lines": [
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "50.05",
+    "amount": "50.05"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "203.24",
+    "amount": "203.24"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "1",
+    "unit_price": "149.91",
+    "amount": "149.91"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "80.94",
+    "amount": "80.94"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "140-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "311320085304",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "83998",
+  "date": "2026-04-30",
+  "due_date": "2026-05-30",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "1646142.00",
+  "vat": "0.00",
+  "total": "1646142.00",
+  "lines": [
+   {
+    "description": "Office chairs",
+    "qty": "10",
+    "unit_price": "107661",
+    "amount": "1076610.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "3",
+    "unit_price": "34843",
+    "amount": "104529.00"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "18688",
+    "amount": "18688.00"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "307889",
+    "amount": "307889.00"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "43110",
+    "amount": "43110.00"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "12",
+    "unit_price": "7943",
+    "amount": "95316.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "141-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "876970322150",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "53332",
+  "date": "2026-02-26",
+  "due_date": "2026-03-28",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "7757303.00",
+  "vat": "0.00",
+  "total": "7757303.00",
+  "lines": [
+   {
+    "description": "Catering for 20 people",
+    "qty": "12",
+    "unit_price": "302270",
+    "amount": "3627240.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "30729",
+    "amount": "30729.00"
+   },
+   {
+    "description": "Logo design",
+    "qty": "10",
+    "unit_price": "320211",
+    "amount": "3202110.00"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "1",
+    "unit_price": "237004",
+    "amount": "237004.00"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "1",
+    "unit_price": "54719",
+    "amount": "54719.00"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "605501",
+    "amount": "605501.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "142-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "GB909198625",
+  "id_kind": "VAT",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "25418",
+  "date": "2026-06-12",
+  "due_date": "2026-06-19",
+  "currency": "EUR",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "16674.46",
+  "vat": "0.00",
+  "total": "17674.46",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "10",
+    "unit_price": "1286.24",
+    "amount": "12862.40"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "164.06",
+    "amount": "164.06"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "10",
+    "unit_price": "33.63",
+    "amount": "336.30"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "5",
+    "unit_price": "662.34",
+    "amount": "3311.70"
+   }
+  ],
+  "problems": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "file": "143-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": "GB699634617",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "71006",
+  "date": "2026-10-27",
+  "due_date": "2026-11-26",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "18422.45",
+  "vat": "0.00",
+  "total": "18422.45",
+  "lines": [
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "1",
+    "unit_price": "149.33",
+    "amount": "149.33"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "12",
+    "unit_price": "372.67",
+    "amount": "4472.04"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "202.08",
+    "amount": "202.08"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "10",
+    "unit_price": "1359.90",
+    "amount": "13599.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "144-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "GB937678185",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "38360",
+  "date": "2026-08-01",
+  "due_date": "2026-08-15",
+  "currency": "USD",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "3040.38",
+  "vat": "486.46",
+  "total": "3526.84",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "1494.90",
+    "amount": "1494.90"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "10",
+    "unit_price": "40.18",
+    "amount": "401.80"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "3",
+    "unit_price": "70.77",
+    "amount": "212.31"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "931.37",
+    "amount": "931.37"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "145-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Greenfield Catering",
+  "vendor_id": "GB618889978",
+  "id_kind": "VAT",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "39078",
+  "date": "2026-05-25",
+  "due_date": "2026-06-04",
+  "currency": "EUR",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "13043.83",
+  "vat": "2608.77",
+  "total": "15652.60",
+  "lines": [
+   {
+    "description": "Office chairs",
+    "qty": "1",
+    "unit_price": "169.57",
+    "amount": "169.57"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "10",
+    "unit_price": "1234.14",
+    "amount": "12341.40"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "1",
+    "unit_price": "21.34",
+    "amount": "21.34"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "76.50",
+    "amount": "76.50"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "107.86",
+    "amount": "215.72"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "5",
+    "unit_price": "43.86",
+    "amount": "219.30"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "146-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "GB986277354",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "8346",
+  "date": "2026-01-11",
+  "due_date": "2026-01-21",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "1600.62",
+  "vat": "0.00",
+  "total": "1600.62",
+  "lines": [
+   {
+    "description": "SSD 1TB",
+    "qty": "10",
+    "unit_price": "73.17",
+    "amount": "731.70"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "12",
+    "unit_price": "72.41",
+    "amount": "868.92"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "147-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "NL556256315",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "76364",
+  "date": "2026-01-11",
+  "due_date": "2026-01-25",
+  "currency": "EUR",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "16037.20",
+  "vat": "1924.46",
+  "total": "17961.66",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "68.12",
+    "amount": "68.12"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "12",
+    "unit_price": "372.36",
+    "amount": "4468.32"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "10",
+    "unit_price": "761.40",
+    "amount": "7614.00"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "10",
+    "unit_price": "17.12",
+    "amount": "171.20"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "3",
+    "unit_price": "1020.37",
+    "amount": "3061.11"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "5",
+    "unit_price": "129.89",
+    "amount": "649.45"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "148-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Summit Print Co.",
+  "vendor_id": "764937474914",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "37267",
+  "date": "2026-08-06",
+  "due_date": "2026-08-16",
+  "currency": "KZT",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "568528.00",
+  "vat": "113705.60",
+  "total": "682233.60",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "455245",
+    "amount": "455245.00"
+   },
+   {
+    "description": "Consulting, hour",
+    "qty": "3",
+    "unit_price": "37761",
+    "amount": "113283.00"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "149-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Atlas Freight GmbH",
+  "vendor_id": "GB639086153",
+  "id_kind": "VAT",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "78232",
+  "date": "2026-01-09",
+  "due_date": "2026-01-16",
+  "currency": "USD",
+  "vat_rate": 0,
+  "vat_included": false,
+  "subtotal": "9266.10",
+  "vat": "0.00",
+  "total": "9266.10",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "60.66",
+    "amount": "60.66"
+   },
+   {
+    "description": "Logo design",
+    "qty": "10",
+    "unit_price": "880.65",
+    "amount": "8806.50"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "2",
+    "unit_price": "199.47",
+    "amount": "398.94"
+   }
+  ],
+  "problems": []
+ },
+ {
+  "file": "150-held_out_bill.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Pixel & Code Studio",
+  "vendor_id": "317377268176",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "16315",
+  "date": "2026-01-25",
+  "due_date": "2026-02-08",
+  "currency": "KZT",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "3182930.00",
+  "vat": "636586.00",
+  "total": "3819516.00",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "10",
+    "unit_price": "318243",
+    "amount": "3182430.00"
+   }
+  ],
+  "problems": [
+   "lines_mismatch"
+  ]
+ },
+ {
+  "file": "151-kz_schet_ru-resent.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "997463538213",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "851",
+  "date": "2026-11-08",
+  "due_date": "2026-11-22",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "65613.00",
+  "vat": "9050.07",
+  "total": "65613.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "21871",
+    "amount": "65613.00"
+   }
+  ],
+  "problems": [
+   "duplicate"
+  ],
+  "duplicate_of": "021-kz_schet_ru.pdf"
+ },
+ {
+  "file": "152-en_invoice-resent.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "NL145650161",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-5541",
+  "date": "2026-04-19",
+  "due_date": "2026-05-19",
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "4899.36",
+  "vat": "979.87",
+  "total": "5879.23",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "2",
+    "unit_price": "59.47",
+    "amount": "118.94"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "40.93",
+    "amount": "40.93"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "12",
+    "unit_price": "17.34",
+    "amount": "208.08"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "5",
+    "unit_price": "766.55",
+    "amount": "3832.75"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "698.66",
+    "amount": "698.66"
+   }
+  ],
+  "problems": [
+   "duplicate"
+  ],
+  "duplicate_of": "073-en_invoice.pdf"
+ },
+ {
+  "file": "153-en_invoice-resent.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "GB325136663",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-2072",
+  "date": "2026-06-16",
+  "due_date": "2026-06-26",
+  "currency": "EUR",
+  "vat_rate": 12,
+  "vat_included": false,
+  "subtotal": "2221.76",
+  "vat": "266.61",
+  "total": "2488.37",
+  "lines": [
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "5",
+    "unit_price": "20.20",
+    "amount": "101.00"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "10",
+    "unit_price": "74.93",
+    "amount": "749.30"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "1",
+    "unit_price": "57.63",
+    "amount": "57.63"
+   },
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "1",
+    "unit_price": "1313.83",
+    "amount": "1313.83"
+   }
+  ],
+  "problems": [
+   "duplicate"
+  ],
+  "duplicate_of": "068-en_invoice.pdf"
+ },
+ {
+  "file": "154-kz_schet_ru-resent.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "413339959025",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "675",
+  "date": "2026-08-23",
+  "due_date": "2026-09-02",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "381675.00",
+  "vat": "52644.83",
+  "total": "381675.00",
+  "lines": [
+   {
+    "description": "Консультационные услуги, час",
+    "qty": "12",
+    "unit_price": "26328",
+    "amount": "315936.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "3",
+    "unit_price": "15169",
+    "amount": "45507.00"
+   },
+   {
+    "description": "Мышь беспроводная",
+    "qty": "3",
+    "unit_price": "6744",
+    "amount": "20232.00"
+   }
+  ],
+  "problems": [
+   "duplicate"
+  ],
+  "duplicate_of": "019-kz_schet_ru.pdf"
+ },
+ {
+  "file": "155-held_out_bill-resent.pdf",
+  "kind": "held_out_bill",
+  "lang": "en",
+  "vendor": "Northwind Traders Ltd",
+  "vendor_id": "DE638305647",
+  "id_kind": "VAT",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "74920",
+  "date": "2026-04-21",
+  "due_date": "2026-05-21",
+  "currency": "EUR",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "1612.41",
+  "vat": "257.99",
+  "total": "1870.40",
+  "lines": [
+   {
+    "description": "Consulting, hour",
+    "qty": "1",
+    "unit_price": "80.86",
+    "amount": "80.86"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "1",
+    "unit_price": "673.26",
+    "amount": "673.26"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "786.13",
+    "amount": "786.13"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "1",
+    "unit_price": "72.16",
+    "amount": "72.16"
+   }
+  ],
+  "problems": [
+   "duplicate"
+  ],
+  "duplicate_of": "135-held_out_bill.pdf"
+ },
+ {
+  "file": "156-kz_schet_ru-resent.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ИП Сериков А.Б.",
+  "vendor_id": "615308239639",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "614",
+  "date": "2026-04-28",
+  "due_date": "2026-05-08",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "174466.00",
+  "vat": "0.00",
+  "total": "174466.00",
+  "lines": [
+   {
+    "description": "Канцелярский набор",
+    "qty": "3",
+    "unit_price": "4103",
+    "amount": "12309.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "2",
+    "unit_price": "19991",
+    "amount": "39982.00"
+   },
+   {
+    "description": "Картридж HP 85A",
+    "qty": "5",
+    "unit_price": "24435",
+    "amount": "122175.00"
+   }
+  ],
+  "problems": [
+   "duplicate"
+  ],
+  "duplicate_of": "024-kz_schet_ru.pdf"
+ },
+ {
+  "file": "157-scan.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Meridian Office Supplies",
+  "vendor_id": "106738813271",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-2002",
+  "date": "2026-08-24",
+  "due_date": "2026-09-23",
+  "currency": "KZT",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "1856378.00",
+  "vat": "371275.60",
+  "total": "2227653.60",
+  "lines": [
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "370363",
+    "amount": "370363.00"
+   },
+   {
+    "description": "Business cards x500",
+    "qty": "12",
+    "unit_price": "35841",
+    "amount": "430092.00"
+   },
+   {
+    "description": "Office chairs",
+    "qty": "3",
+    "unit_price": "105379",
+    "amount": "316137.00"
+   },
+   {
+    "description": "SSD 1TB",
+    "qty": "10",
+    "unit_price": "49347",
+    "amount": "493470.00"
+   },
+   {
+    "description": "Website maintenance, monthly",
+    "qty": "1",
+    "unit_price": "246316",
+    "amount": "246316.00"
+   }
+  ],
+  "problems": [
+   "no_text"
+  ],
+  "scan_of": "067-en_invoice.pdf"
+ },
+ {
+  "file": "158-scan.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Steppe IT Solutions»",
+  "vendor_id": "196010921980",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Ромашка KZ»",
+  "number": "67",
+  "date": "2026-08-10",
+  "due_date": "2026-09-09",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "112273.00",
+  "vat": "19357.41",
+  "total": "112273.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "21111",
+    "amount": "63333.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "3",
+    "unit_price": "14961",
+    "amount": "44883.00"
+   },
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "4057",
+    "amount": "4057.00"
+   }
+  ],
+  "problems": [
+   "no_text"
+  ],
+  "scan_of": "028-kz_schet_ru.pdf"
+ },
+ {
+  "file": "159-scan.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "NL145650161",
+  "id_kind": "VAT",
+  "buyer": "ИП Фрог Х.",
+  "number": "INV-2026-5541",
+  "date": "2026-04-19",
+  "due_date": "2026-05-19",
+  "currency": "USD",
+  "vat_rate": 20,
+  "vat_included": false,
+  "subtotal": "4899.36",
+  "vat": "979.87",
+  "total": "5879.23",
+  "lines": [
+   {
+    "description": "Business cards x500",
+    "qty": "2",
+    "unit_price": "59.47",
+    "amount": "118.94"
+   },
+   {
+    "description": "Printer paper A4 box",
+    "qty": "1",
+    "unit_price": "40.93",
+    "amount": "40.93"
+   },
+   {
+    "description": "Translation EN-RU, page",
+    "qty": "12",
+    "unit_price": "17.34",
+    "amount": "208.08"
+   },
+   {
+    "description": "Catering for 20 people",
+    "qty": "5",
+    "unit_price": "766.55",
+    "amount": "3832.75"
+   },
+   {
+    "description": "Logo design",
+    "qty": "1",
+    "unit_price": "698.66",
+    "amount": "698.66"
+   }
+  ],
+  "problems": [
+   "no_text"
+  ],
+  "duplicate_of": "073-en_invoice.pdf",
+  "scan_of": "152-en_invoice-resent.pdf"
+ },
+ {
+  "file": "160-scan.pdf",
+  "kind": "en_invoice",
+  "lang": "en",
+  "vendor": "Orbit Cloud Services Inc.",
+  "vendor_id": "153446825136",
+  "id_kind": "BIN",
+  "buyer": "Acme Kazakhstan LLP",
+  "number": "INV-2026-6046",
+  "date": "2026-04-04",
+  "due_date": "2026-04-18",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": false,
+  "subtotal": "5603818.00",
+  "vat": "896610.88",
+  "total": "6500428.88",
+  "lines": [
+   {
+    "description": "Freight Almaty - Astana",
+    "qty": "2",
+    "unit_price": "483833",
+    "amount": "967666.00"
+   },
+   {
+    "description": "Cloud hosting (December)",
+    "qty": "2",
+    "unit_price": "70216",
+    "amount": "140432.00"
+   },
+   {
+    "description": "Logo design",
+    "qty": "10",
+    "unit_price": "449572",
+    "amount": "4495720.00"
+   }
+  ],
+  "problems": [
+   "no_text"
+  ],
+  "scan_of": "065-en_invoice.pdf"
+ },
+ {
+  "file": "161-scan.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "727322115560",
+  "id_kind": "BIN",
+  "buyer": "ТОО «Береке Трейд»",
+  "number": "32",
+  "date": "2026-04-19",
+  "due_date": "2026-05-03",
+  "currency": "KZT",
+  "vat_rate": 0,
+  "vat_included": true,
+  "subtotal": "197597.00",
+  "vat": "0.00",
+  "total": "197597.00",
+  "lines": [
+   {
+    "description": "Канцелярский набор",
+    "qty": "1",
+    "unit_price": "4269",
+    "amount": "4269.00"
+   },
+   {
+    "description": "Техническое обслуживание кондиционера",
+    "qty": "10",
+    "unit_price": "17700",
+    "amount": "177000.00"
+   },
+   {
+    "description": "Аренда проектора, сутки",
+    "qty": "1",
+    "unit_price": "16328",
+    "amount": "16328.00"
+   }
+  ],
+  "problems": [
+   "no_text"
+  ],
+  "scan_of": "025-kz_schet_ru.pdf"
+ },
+ {
+  "file": "162-scan.pdf",
+  "kind": "kz_schet_ru",
+  "lang": "ru",
+  "vendor": "ТОО «Дала Принт»",
+  "vendor_id": "525278301875",
+  "id_kind": "BIN",
+  "buyer": "ИП Фрог Х.",
+  "number": "772",
+  "date": "2026-01-06",
+  "due_date": "2026-01-16",
+  "currency": "KZT",
+  "vat_rate": 16,
+  "vat_included": true,
+  "subtotal": "71412.00",
+  "vat": "9849.93",
+  "total": "71412.00",
+  "lines": [
+   {
+    "description": "Печать баннера 3x2 м",
+    "qty": "3",
+    "unit_price": "23804",
+    "amount": "71412.00"
+   }
+  ],
+  "problems": [
+   "no_text"
+  ],
+  "scan_of": "020-kz_schet_ru.pdf"
+ }
+]
