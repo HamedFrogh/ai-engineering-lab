@@ -1,0 +1,86 @@
+name: 06 Marquee recsys
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "06-marquee-recsys/**"
+      - ".github/workflows/06-marquee-recsys.yml"
+  pull_request:
+    paths:
+      - "06-marquee-recsys/**"
+      - ".github/workflows/06-marquee-recsys.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 06-marquee-recsys
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 06-marquee-recsys/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests
+        run: pytest
+
+  build-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 06-marquee-recsys/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Simulate, train, evaluate offline, benchmark the index, A/B test (fails below the gates)
+        run: marquee build --verbose --out reports
+      - name: Upload the report and model
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: marquee-report
+          path: 06-marquee-recsys/reports/
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 06-marquee-recsys/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Start the service and ask it for recommendations over HTTP
+        run: |
+          marquee serve --port 8000 &
+          for i in $(seq 1 30); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf "localhost:8000/v1/users/42/recommendations?k=5" | tee user.json
+          grep -q '"items"' user.json
+          curl -sf -X POST localhost:8000/v1/recommendations -H 'content-type: application/json' \
+            -d '{"recent_items": [5, 17, 230], "k": 5}' | tee new.json
+          grep -q '"genre"' new.json
