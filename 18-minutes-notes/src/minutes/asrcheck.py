@@ -119,4 +119,7 @@ def markdown(result: dict) -> str:
         "",
         f"Mean word error rate {result['mean_wer']:.1%}; action items found {result['action_items_found']:.0%}.",
     ]
+    for r in result["scripts"]:
+        if r["action_items_found"] < r["action_items_expected"]:
+            out += ["", f"What was heard in {r['script']}, which missed an action item: {r['heard']}"]
     return "\n".join(out) + "\n"
