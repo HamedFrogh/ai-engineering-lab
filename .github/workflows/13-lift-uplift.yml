@@ -1,0 +1,102 @@
+name: 13 Lift uplift modeling
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "13-lift-uplift/**"
+      - ".github/workflows/13-lift-uplift.yml"
+  pull_request:
+    paths:
+      - "13-lift-uplift/**"
+      - ".github/workflows/13-lift-uplift.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 13-lift-uplift
+
+env:
+  OMP_NUM_THREADS: "1"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 13-lift-uplift/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests (simulator, learners, Qini, off-policy value, causal estimates, API)
+        run: pytest
+
+  profit-gate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 13-lift-uplift/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Gates on the committed report
+        run: lift check
+      - name: Rerun the benchmark on this runner and fail below the gates
+        run: lift experiment --check | tee experiment.md
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lift-experiment
+          path: 13-lift-uplift/experiment.md
+
+  service-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 13-lift-uplift/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Train
+        run: lift train
+      - name: Start the API and decide for a lapsing bargain hunter and an annoyed customer
+        run: |
+          lift serve --port 8000 &
+          for i in $(seq 1 90); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf -X POST localhost:8000/v1/decide -H 'content-type: application/json' \
+            -d '{"tenure_months": 30, "orders_12m": 1, "days_since_last": 75, "avg_basket": 70, "email_open_rate": 0.5, "discount_share": 0.7, "app_user": 0, "support_contacts_90d": 0, "region": 1}' | tee yes.json
+          grep -q '"send_coupon":true' yes.json
+          curl -sf -X POST localhost:8000/v1/decide -H 'content-type: application/json' \
+            -d '{"tenure_months": 30, "orders_12m": 4, "days_since_last": 20, "avg_basket": 70, "email_open_rate": 0.05, "discount_share": 0.1, "app_user": 1, "support_contacts_90d": 4, "region": 1}' | tee no.json
+          grep -q '"send_coupon":false' no.json
+          grep -q 'sleeping dog' no.json
+          curl -sf localhost:8000/v1/policy | grep -q coupon_for_all
+          curl -sf localhost:8000/metrics | tee metrics.txt
+          grep -q 'lift_decisions_total 2' metrics.txt
+          grep -q 'lift_coupons_total 1' metrics.txt
