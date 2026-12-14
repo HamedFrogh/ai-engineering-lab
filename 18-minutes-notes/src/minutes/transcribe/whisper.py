@@ -5,6 +5,7 @@ from __future__ import annotations
 import threading
 from pathlib import Path
 
+from .. import audio
 from .base import Segment, TranscribeError, Transcriber
 
 _models: dict[tuple[str, str], object] = {}
@@ -36,14 +37,15 @@ class Whisper(Transcriber):
 
     def transcribe(self, path: Path, duration: float, language: str | None) -> tuple[list[Segment], str | None]:
         try:
+            # decoded with ffmpeg here, not by faster-whisper's own PyAV decoder, which breaks with some PyAV versions
             parts, info = self._model().transcribe(
-                str(path),
+                audio.samples(path),
                 language=language or None,
                 beam_size=1,
                 vad_filter=True,  # skips silence, which also stops whisper inventing text in quiet parts
                 condition_on_previous_text=False,
             )
             segments = [Segment(p.start, p.end, p.text.strip()) for p in parts]
-        except (RuntimeError, OSError, ValueError) as e:
+        except (RuntimeError, OSError, ValueError, audio.AudioError) as e:
             raise TranscribeError(f"local transcription failed: {e}") from e
         return segments, getattr(info, "language", None)

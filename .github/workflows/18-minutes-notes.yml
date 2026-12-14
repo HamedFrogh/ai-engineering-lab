@@ -18,6 +18,7 @@ permissions:
 defaults:
   run:
     working-directory: 18-minutes-notes
+    shell: bash  # with -o pipefail, so a failing check piped into tee still fails the job
 
 jobs:
   test:

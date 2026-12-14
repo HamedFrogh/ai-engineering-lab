@@ -221,6 +221,6 @@ src/minutes/
   templates/, static/   the website
 eval/heldout/       hand-written transcripts with answers
 eval/asr/           scripts spoken in the real-speech check
-tests/              40 Python tests and 5 JavaScript tests
+tests/              41 Python tests and 5 JavaScript tests
 artifacts/          committed reports
 ```

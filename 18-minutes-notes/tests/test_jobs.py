@@ -113,3 +113,25 @@ def test_retry_can_redo_only_the_summary(store, ana, tone):
     store.retry(ana.id, nid, summary_only=True)
     drain(pipe)
     assert len(t.calls) == 1 and store.note(ana.id, nid)["status"] == "done"
+
+
+@needs_ffmpeg
+def test_whisper_gets_audio_decoded_by_ffmpeg(tone, monkeypatch):
+    import numpy as np
+
+    from minutes.transcribe import whisper
+
+    seen = {}
+
+    class FakeModel:
+        def transcribe(self, audio, **kwargs):
+            seen["audio"] = audio
+            part = type("Part", (), {"start": 0.0, "end": 2.0, "text": " Hello there. "})
+            return iter([part]), type("Info", (), {"language": "en"})
+
+    w = whisper.Whisper("tiny")
+    monkeypatch.setattr(w, "_model", lambda: FakeModel())
+    segs, lang = w.transcribe(tone(3), 3, None)
+    assert isinstance(seen["audio"], np.ndarray) and seen["audio"].dtype == np.float32
+    assert abs(len(seen["audio"]) / 16000 - 3) < 0.1
+    assert [s.text for s in segs] == ["Hello there."] and lang == "en"

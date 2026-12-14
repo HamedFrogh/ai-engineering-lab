@@ -103,6 +103,22 @@ def split(src: Path, out_dir: Path, piece_seconds: int) -> list[tuple[float, Pat
     return out
 
 
+def samples(path: Path, rate: int = 16000):
+    """The audio as 16 kHz mono float32 samples, decoded by ffmpeg (what speech models expect)."""
+    import numpy as np
+
+    r = _run(
+        [
+            *("ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-i", str(path)),
+            *("-f", "f32le", "-ac", "1", "-ar", str(rate), "-"),
+        ],
+        timeout=1800,
+    )
+    if r.returncode != 0:
+        raise AudioError("This audio couldn't be decoded.")
+    return np.frombuffer(r.stdout, dtype=np.float32)
+
+
 def tone(dst: Path, seconds: float, freq: int = 440, title: str | None = None, fmt: str = "ogg") -> Path:
     """A test file: a quiet tone of a given length, optionally tagged (used by tests and the load test)."""
     codec = {"ogg": ["-c:a", "libopus"], "webm": ["-c:a", "libopus"], "wav": [], "mp3": ["-c:a", "libmp3lame"]}

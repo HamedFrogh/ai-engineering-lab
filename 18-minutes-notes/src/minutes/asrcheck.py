@@ -75,6 +75,7 @@ def run(folder: Path, transcriber: Transcriber | None = None, piece_minutes: int
                 {
                     "script": script.stem,
                     "status": note["status"],
+                    "error": note.get("error"),
                     "seconds": round(note["duration"] or 0, 1),
                     "wer": round(wer(words(" ".join(data["lines"])), words(heard)), 3),
                     "action_items_expected": len(data["actions"]),
@@ -92,7 +93,11 @@ def run(folder: Path, transcriber: Transcriber | None = None, piece_minutes: int
 
 
 def failures(result: dict) -> list[str]:
-    bad = [f"{r['script']} did not finish ({r['status']})" for r in result["scripts"] if r["status"] != "done"]
+    bad = [
+        f"{r['script']} did not finish ({r['status']}: {r.get('error') or 'no error message'})"
+        for r in result["scripts"]
+        if r["status"] != "done"
+    ]
     if result["mean_wer"] > GATES["max_wer"]:
         bad.append(f"word error rate {result['mean_wer']} is above {GATES['max_wer']}")
     if result["action_items_found"] < GATES["min_action_items_found"]:
