@@ -18,6 +18,12 @@ def main(argv: list[str] | None = None) -> int:
     serve = sub.add_parser("serve", help="run the website")
     serve.add_argument("--host", default="0.0.0.0")
     serve.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8000")))
+    serve.add_argument(
+        "--demo-users",
+        type=int,
+        default=int(os.environ.get("QUAD_DEMO_USERS", "0")),
+        help="first create this many demo students (QUAD_DEV=1 or QUAD_DEMO=1)",
+    )
     audit = sub.add_parser("audit", help="run the safety audit")
     audit.add_argument("--users", type=int, default=1500)
     audit.add_argument("--rounds", type=int, default=3000)
@@ -36,6 +42,12 @@ def main(argv: list[str] | None = None) -> int:
 
         from .web import create_app
 
+        if args.demo_users > 0:
+            # The free Render demo has no lasting disk, so it re-creates its demo students on every start.
+            from .config import from_env
+            from .core import Quad
+
+            _demo(Quad(from_env()), args.demo_users)
         uvicorn.run(create_app(), host=args.host, port=args.port, proxy_headers=True, forwarded_allow_ips="*")
         return 0
     if args.cmd == "audit":
