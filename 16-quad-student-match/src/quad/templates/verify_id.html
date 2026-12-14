@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Student check · {{ site }}{% endblock %}
+{% block body %}
+<section class="card narrow">
+  <h1>Student check</h1>
+  {% if st.verified %}
+    <p class="ok">You're verified until {{ st.verified_until.strftime("%d %B %Y") }}.</p>
+    <p><a class="btn" href="{{ '/home' if st.has_profile else '/profile' }}">{{ 'Start meeting people' if st.has_profile else 'Set up your profile' }}</a></p>
+  {% elif not st.needs_id_card %}
+    <p>Your university only needs your email. You're all set once your email is confirmed.</p>
+  {% else %}
+    <p>One last step: upload a clear photo of your student card. A person on our team checks it, usually within a day.</p>
+    <ul>
+      <li>Your name, university and the card's expiry date must be readable.</li>
+      <li>You can cover your student number and anything else you don't want us to see.</li>
+      <li>We delete the photo as soon as it's checked, or after 14 days if nobody got to it. We keep only "verified until".</li>
+    </ul>
+    {% if st.id_status == "pending" %}<p class="info">Your card is waiting to be checked. You can set up your profile meanwhile.</p>{% endif %}
+    {% if st.id_status == "rejected" %}<p class="error">We couldn't accept your last photo{% if st.id_reason %}: {{ st.id_reason }}{% endif %}. Try another one.</p>{% endif %}
+    {% if st.id_status == "expired" %}<p class="error">Your last photo wasn't checked in time and was deleted. Please upload it again.</p>{% endif %}
+    {% if st.id_status == "approved" and not st.verified %}<p class="info">Your verification ran out. Upload your current card to continue.</p>{% endif %}
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <form method="post" action="/verify-id" enctype="multipart/form-data">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>Photo of your student card <input type="file" name="card" accept="image/jpeg,image/png,image/webp" required></label>
+      <button class="btn" type="submit">Upload</button>
+    </form>
+    {% if not st.has_profile %}<p><a href="/profile">Set up your profile while you wait</a></p>{% endif %}
+  {% endif %}
+</section>
+{% endblock %}

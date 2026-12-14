@@ -1,0 +1,146 @@
+name: 16 Quad student matching
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "16-quad-student-match/**"
+      - ".github/workflows/16-quad-student-match.yml"
+  pull_request:
+    paths:
+      - "16-quad-student-match/**"
+      - ".github/workflows/16-quad-student-match.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: 16-quad-student-match
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 16-quad-student-match/pyproject.toml
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Validate the universities file
+        run: quad validate
+      - name: Tests (rules, accounts, card checks, matching, chat, moderation, web pages, audit)
+        run: pytest
+
+  safety-audit:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 16-quad-student-match/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Gates on the committed report
+        run: quad check
+      - name: Rerun the audit on this runner and fail on any rule break
+        run: quad audit --check | tee audit.md
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quad-audit
+          path: 16-quad-student-match/audit.md
+
+  postgres:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: quad
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 16-quad-student-match/pyproject.toml
+      - name: Install
+        run: pip install -e ".[postgres]"
+      - name: Audit on Postgres (real concurrent likes, advisory-locked rate limits)
+        run: quad audit --users 800 --rounds 1200 --check --database postgresql+psycopg://postgres:postgres@localhost:5432/quad
+
+  site-smoke:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      QUAD_DEV: "1"
+      QUAD_ADMIN_EMAILS: admin@demo.edu
+      DATABASE_URL: sqlite:////tmp/quad-smoke.db
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 16-quad-student-match/pyproject.toml
+      - name: Install
+        run: pip install -e .
+      - name: Start the site, sign up with a code from the dev mail log, check the pages
+        run: |
+          quad serve --port 8000 > server.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf localhost:8000/ | grep -q "verified students"
+          curl -sI localhost:8000/ | grep -qi "content-security-policy"
+          token() { grep -o 'name="csrf-token" content="[^"]*"' | head -1 | cut -d'"' -f4; }
+          T=$(curl -sf -c jar -b jar localhost:8000/signup | token)
+          curl -sf -c jar -b jar localhost:8000/signup --data-urlencode "csrf=$T" \
+            --data-urlencode "email=aru@demo.edu" --data-urlencode "password=correct horse battery" \
+            --data-urlencode "birth_date=2004-03-01" --data-urlencode "accept=1" | grep -q "Check your email"
+          sleep 1
+          CODE=$(grep -o "code is [0-9]\{6\}" server.log | tail -1 | grep -o "[0-9]\{6\}")
+          test -n "$CODE"
+          curl -s -c jar -b jar -o /dev/null -w "%{http_code} %{redirect_url}\n" localhost:8000/verify-email \
+            --data-urlencode "csrf=$T" --data-urlencode "email=aru@demo.edu" --data-urlencode "code=$CODE" | tee verify.txt
+          grep -q "303 .*/verify-id" verify.txt
+          curl -sf -c jar -b jar localhost:8000/verify-id | grep -q "Student check"
+          test "$(curl -s -o /dev/null -w '%{http_code}' -b jar localhost:8000/discover)" = "303"
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8000/metrics)" = "401"
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the image and check it answers
+        run: |
+          docker build -t quad .
+          docker run -d -p 8000:8000 -e QUAD_SECRET_KEY=ci-secret -e QUAD_MAIL=smtp --name quad quad
+          for i in $(seq 1 60); do curl -sf localhost:8000/healthz && break; sleep 1; done
+          curl -sf localhost:8000/privacy | grep -q "Privacy policy"

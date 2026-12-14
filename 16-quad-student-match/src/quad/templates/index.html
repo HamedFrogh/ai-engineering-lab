@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block body %}
+<section class="hero">
+  <h1>Meet students from your university. Only real, verified students.</h1>
+  <p class="lead">Find friends, study buddies for your courses, or a date. Everyone here confirmed their
+  university email and had their student card checked by a person.</p>
+  <p><a class="btn" href="/signup">Join with your university email</a></p>
+</section>
+<section class="grid3">
+  <div class="card"><h2>Friends</h2><p>People with the same interests, on your campus.</p></div>
+  <div class="card"><h2>Study buddies</h2><p>Matched by the courses you're taking this term.</p></div>
+  <div class="card"><h2>Dating</h2><p>18+ only, separate from the rest, and only if you turn it on.</p></div>
+</section>
+<section class="card">
+  <h2>How it stays safe</h2>
+  <ul>
+    <li>You can only join with an email from a university on the list below.</li>
+    <li>A person checks a photo of your student card. We delete the photo right after, and keep only "verified until".</li>
+    <li>No one can message you unless you both liked each other.</li>
+    <li>Report or block anyone from any chat. We never show your exact location.</li>
+  </ul>
+  <h3>Universities</h3>
+  <ul class="tags">{% for u in universities %}<li>{{ u.name }}</li>{% endfor %}</ul>
+</section>
+{% endblock %}

@@ -1,0 +1,30 @@
+{
+  "_note": "Email domains must be confirmed with each university before launch. A domain proves someone can read a mailbox there, not that they are a current student, which is why the ID card check exists.",
+  "universities": [
+    {
+      "id": "nu",
+      "name": "Nazarbayev University",
+      "city": "Astana",
+      "email_domains": ["nu.edu.kz"],
+      "require_id_card": true,
+      "verified_until": "08-31"
+    },
+    {
+      "id": "aitu",
+      "name": "Astana IT University",
+      "city": "Astana",
+      "email_domains": ["astanait.edu.kz"],
+      "require_id_card": true,
+      "verified_until": "08-31"
+    },
+    {
+      "id": "demo",
+      "name": "Demo University",
+      "city": "Demo City",
+      "email_domains": ["demo.edu"],
+      "require_id_card": true,
+      "verified_until": "08-31",
+      "demo_only": true
+    }
+  ]
+}

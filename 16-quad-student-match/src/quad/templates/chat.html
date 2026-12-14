@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Chat with {{ chat.other.display_name }} · {{ site }}{% endblock %}
+{% block body %}
+<section class="card chat" data-match="{{ chat.match_id }}" data-csrf="{{ csrf }}">
+  <header class="chathead">
+    <div><strong>{{ chat.other.display_name }}</strong> <span class="pill">{{ modes[chat.mode] }}</span><br><span class="muted">{{ chat.other.university }}</span></div>
+    <details class="menu">
+      <summary>Safety</summary>
+      <form method="post" action="/report">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <input type="hidden" name="target" value="{{ chat.other.user_id }}">
+        <input type="hidden" name="match_id" value="{{ chat.match_id }}">
+        <label>Report for
+          <select name="reason">{% for r in reasons %}<option value="{{ r }}">{{ r }}</option>{% endfor %}</select>
+        </label>
+        <label>What happened (optional) <textarea name="details" maxlength="1000" rows="2"></textarea></label>
+        <label class="check"><input type="checkbox" name="also_block" value="1" checked> Also block them</label>
+        <button class="btn danger small" type="submit">Report</button>
+        <p class="muted small">Reporting shares the last 50 messages of this chat with our team.</p>
+      </form>
+      <form method="post" action="/block"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="target" value="{{ chat.other.user_id }}"><button class="btn ghost small" type="submit">Block</button></form>
+      <form method="post" action="/unmatch/{{ chat.match_id }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn ghost small" type="submit">Unmatch</button></form>
+    </details>
+  </header>
+  {% if new %}<p class="ok">It's a match! You both liked each other.</p>{% endif %}
+  <ol class="messages" id="messages">
+    {% for m in chat.messages %}<li class="{{ 'mine' if m.mine else 'theirs' }}" data-id="{{ m.id }}"><span>{{ m.body }}</span><time>{{ m.created_at.strftime('%H:%M') }}</time></li>{% endfor %}
+  </ol>
+  <form method="post" action="/chat/{{ chat.match_id }}" id="send" class="send">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <textarea name="body" maxlength="1000" rows="1" required placeholder="Write a message"></textarea>
+    <button class="btn" type="submit">Send</button>
+  </form>
+  <p id="end" class="muted small">Never share passwords or money. Meet in public places.</p>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/chat.js"></script>{% endblock %}

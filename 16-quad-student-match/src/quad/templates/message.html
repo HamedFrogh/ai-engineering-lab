@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block body %}
+<section class="card narrow">
+  <h1>{{ title }}</h1>
+  <p>{{ text }}</p>
+  {% if link %}<p><a class="btn" href="{{ link[0] }}">{{ link[1] }}</a></p>
+  {% else %}<p><a href="{{ "/home" if user_id else "/" }}" class="muted">Go back</a></p>{% endif %}
+</section>
+{% endblock %}

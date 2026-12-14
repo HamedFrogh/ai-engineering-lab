@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Sign up · {{ site }}{% endblock %}
+{% block body %}
+<section class="card narrow">
+  <h1>Create your account</h1>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <form method="post" action="/signup">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label>University email
+      <input type="email" name="email" required autocomplete="email" value="{{ form.get('email') or '' }}" placeholder="name@nu.edu.kz">
+    </label>
+    <label>Password (10+ characters)
+      <input type="password" name="password" required minlength="10" autocomplete="new-password">
+    </label>
+    <label>Date of birth
+      <input type="date" name="birth_date" required value="{{ form.get('birth_date') or '' }}">
+      <small>Used only to keep dating 18+. Never shown to anyone.</small>
+    </label>
+    <label class="check"><input type="checkbox" name="accept" value="1"> I've read the <a href="/terms">terms</a> and <a href="/privacy">privacy policy</a>.</label>
+    <button class="btn" type="submit">Send me a code</button>
+  </form>
+  <p class="muted">Already have an account? <a href="/login">Log in</a></p>
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Check your email · {{ site }}{% endblock %}
+{% block body %}
+<section class="card narrow">
+  <h1>Check your email</h1>
+  <p>If <strong>{{ email }}</strong> is new here, we sent it a 6-digit code. It works for 30 minutes.</p>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  {% if info %}<p class="info">{{ info }}</p>{% endif %}
+  <form method="post" action="/verify-email">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="hidden" name="email" value="{{ email }}">
+    <label>Code <input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required></label>
+    <button class="btn" type="submit">Confirm</button>
+  </form>
+  <form method="post" action="/verify-email" class="inline">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="hidden" name="email" value="{{ email }}">
+    <input type="hidden" name="resend" value="1">
+    <button class="link" type="submit">Send a new code</button>
+  </form>
+</section>
+{% endblock %}

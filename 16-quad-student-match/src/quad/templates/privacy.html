@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Privacy · {{ site }}{% endblock %}
+{% block body %}
+<section class="card prose">
+  <h1>Privacy policy</h1>
+  <p class="muted">Template for a pilot. Have it reviewed by a lawyer for your country before launch (in Kazakhstan, the Law on Personal Data and its Protection applies).</p>
+  <h2>What we keep</h2>
+  <ul>
+    <li><strong>Account:</strong> your university email, a hash of your password, your university, and your date of birth (used only to keep dating 18+, never shown).</li>
+    <li><strong>Student check:</strong> the photo of your student card is stored encrypted until a person checks it, then deleted. If nobody checks it within 14 days, it's deleted anyway. We keep only whether you passed and until when.</li>
+    <li><strong>Profile:</strong> what you write in it. Dating details are only shown to people in dating mode.</li>
+    <li><strong>Activity:</strong> who you liked or skipped, your matches, and your messages.</li>
+  </ul>
+  <h2>What we don't collect</h2>
+  <p>No location, no contacts, no profile photos, no tracking or ad cookies. The only cookies keep you logged in and protect forms.</p>
+  <h2>Who can see what</h2>
+  <ul>
+    <li>Other verified students see your profile only in the modes you turned on.</li>
+    <li>Messages are only between the two people in a match.</li>
+    <li>If you report someone, the last 50 messages of that chat are shared with our moderators. Moderators can't read other chats. Every time a moderator views a card photo or a reported chat, it's logged.</li>
+  </ul>
+  <h2>How long</h2>
+  <ul>
+    <li>Delete your account any time in Settings: everything is removed right away.</li>
+    <li>Chats you unmatch from are deleted after 30 days. Accounts that never confirm their email are deleted after 7 days.</li>
+  </ul>
+  <h2>Contact</h2>
+  <p>{{ contact }}</p>
+</section>
+{% endblock %}
