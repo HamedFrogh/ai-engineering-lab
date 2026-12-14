@@ -1,0 +1,73 @@
+# Switchyard with real models: Google Gemini first, a local OpenAI-compatible server (Ollama, vLLM,
+# LM Studio) as the fallback. Copy to gateway.toml, set the environment variables, then:
+#   SWITCHYARD_CONFIG=gateway.toml switchyard serve
+#
+# Prices are USD per million tokens and are PLACEHOLDERS: set them to your provider's current price
+# list (0 for a free tier or a local model). Switchyard bills and budgets with whatever you put here.
+
+[gateway]
+default_max_tokens = 1024
+
+[retry]
+max_attempts_per_model = 2
+backoff_base_s = 0.5
+backoff_max_s = 4.0
+request_timeout_s = 60.0
+
+[breaker]
+failure_threshold = 3
+cooldown_s = 30.0
+
+[cache]
+enabled = true
+ttl_s = 3600
+max_entries = 10000
+
+[providers.gemini]
+type = "gemini"
+api_key_env = "GEMINI_API_KEY"
+
+[providers.local]
+type = "openai"
+base_url = "http://localhost:11434/v1"   # Ollama's OpenAI-compatible endpoint
+# api_key_env = "OPENAI_API_KEY"         # for hosted OpenAI-compatible APIs
+
+[models.gemini-flash]
+provider = "gemini"
+upstream = "gemini-3.8-flash"
+input_per_mtok = 0.10      # placeholder
+output_per_mtok = 0.40     # placeholder
+timeout_s = 30
+
+[models.gemini-pro]
+provider = "gemini"
+upstream = "gemini-4-hydrogen"
+input_per_mtok = 1.25      # placeholder
+output_per_mtok = 10.00    # placeholder
+timeout_s = 60
+
+[models.local-llama]
+provider = "local"
+upstream = "llama3.2"
+input_per_mtok = 0.0
+output_per_mtok = 0.0
+timeout_s = 60
+
+[routes.fast]
+models = ["gemini-flash", "local-llama"]
+
+[routes.smart]
+models = ["gemini-pro", "gemini-flash"]
+
+[routes.auto]
+simple = "fast"
+complex = "smart"
+threshold = 2
+
+[tenants.me]
+key_env = "SWITCHYARD_API_KEY"          # the key your apps send as "Authorization: Bearer ..."
+routes = ["auto", "fast", "smart"]
+requests_per_minute = 30
+tokens_per_minute = 200000
+monthly_budget_usd = 5.0
+redact_pii = true
