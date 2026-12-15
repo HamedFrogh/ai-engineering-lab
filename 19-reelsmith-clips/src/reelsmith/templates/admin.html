@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Admin · {{ site }}{% endblock %}
+{% block body %}
+<main class="wide">
+<h1>Admin</h1>
+{% if message %}<p class="ok">{{ message }}</p>{% endif %}
+<div class="stats">
+  <div><b>{{ stats.users }}</b><span>accounts</span></div>
+  <div><b>{{ stats.paying_users }}</b><span>paying</span></div>
+  <div><b>{{ stats.videos }}</b><span>videos ({{ stats.videos_waiting }} waiting)</span></div>
+  <div><b>{{ stats.clips_rendered }}</b><span>clips made ({{ stats.renders_waiting }} waiting)</span></div>
+  <div><b>{{ stats.orders_to_check }}</b><span>orders to check</span></div>
+  <div><b>{% for cur, total in stats.revenue.items() %}{{ money(total, cur) }} {% else %}0{% endfor %}</b><span>approved sales</span></div>
+  <div><b>{{ disk_free_gb }} GB</b><span>disk free</span></div>
+</div>
+<h2>Orders</h2>
+<p class="small muted">Approve only after you see the money in Kaspi or your wallet with the order code. Approving twice adds the minutes once.</p>
+<table class="table">
+  <tr><th>Code</th><th>Who</th><th>Pack</th><th>Amount</th><th>Paid as</th><th>Status</th><th></th></tr>
+  {% for o in orders %}
+  <tr>
+    <td><code>{{ o.reference }}</code><br><span class="small muted">{{ o.created_at.strftime("%d %b %H:%M") }}</span></td>
+    <td>{{ o.email }}</td><td>{{ o.minutes }} min</td><td>{{ money(o.amount, o.currency) }} · {{ o.method }}</td>
+    <td>{{ o.payer_note or "" }}</td><td>{{ o.status }}</td>
+    <td>{% if o.status in ("pending", "claimed") %}
+      <form method="post" action="/admin/orders/{{ o.id }}" class="row">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <input name="note" placeholder="Note (optional)" maxlength="300">
+        <button name="action" value="approve">Approve</button>
+        <button name="action" value="reject" class="ghost">Reject</button>
+      </form>{% endif %}</td>
+  </tr>
+  {% else %}
+  <tr><td class="muted">No orders yet.</td></tr>
+  {% endfor %}
+</table>
+<h2>People</h2>
+<form method="get" action="/admin" class="row"><input name="q" value="{{ q }}" placeholder="Search by email"><button class="ghost">Search</button></form>
+<table class="table">
+  <tr><th>Email</th><th>Minutes</th><th>Paid</th><th>Joined</th><th>Add or remove minutes</th><th></th></tr>
+  {% for u in users %}
+  <tr>
+    <td>{{ u.email }}{% if u.is_admin %} <span class="pill">admin</span>{% endif %}{% if u.disabled %} <span class="pill red">off</span>{% endif %}</td>
+    <td>{{ u.minutes }}</td><td>{{ "yes" if u.paid else "" }}</td><td class="small">{{ u.created_at }}</td>
+    <td><form method="post" action="/admin/users/{{ u.id }}" class="row">
+      <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="action" value="grant">
+      <input name="minutes" type="number" placeholder="+30 or -10" required class="short">
+      <input name="note" placeholder="Why" maxlength="200">
+      <button class="ghost small">Apply</button></form></td>
+    <td><form method="post" action="/admin/users/{{ u.id }}"><input type="hidden" name="csrf" value="{{ csrf }}">
+      {% if u.disabled %}<button name="action" value="enable" class="ghost small">Switch on</button>
+      {% elif u.id != user.id %}<button name="action" value="disable" class="ghost small">Switch off</button>{% endif %}</form></td>
+  </tr>
+  {% endfor %}
+</table>
+</main>
+{% endblock %}

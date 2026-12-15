@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}My videos · {{ site }}{% endblock %}
+{% block body %}
+<main class="wide" id="app-page" data-max-mb="{{ settings.max_upload_mb }}" data-max-minutes="{{ settings.max_video_minutes }}">
+<div class="cols">
+  <section class="card upload">
+    <h2>New video</h2>
+    <form id="upload" class="stack">
+      <label class="drop" id="drop">
+        <input type="file" name="file" id="file" accept="video/*,audio/*,.mkv" required>
+        <span id="drop-text"><b>Choose a video</b> or drop it here<br><span class="small muted">MP4, MOV, MKV, WebM or a podcast MP3 · up to {{ settings.max_upload_mb }} MB and {{ settings.max_video_minutes }} minutes</span></span>
+      </label>
+      <label>Title <input name="title" id="title" maxlength="200" placeholder="Taken from the file name"></label>
+      <div class="row">
+        <label>Language <select name="language">{% for code, name in languages %}<option value="{{ code }}">{{ name }}</option>{% endfor %}</select></label>
+        <label>Use only the first <input name="use_minutes" type="number" min="1" max="{{ settings.max_video_minutes }}" placeholder="all"> minutes</label>
+      </div>
+      <details><summary class="small">Have captions already? (optional)</summary>
+        <label class="small">SRT or VTT file <input type="file" name="captions" accept=".srt,.vtt"></label>
+        <p class="small muted">{{ site }} will use your captions instead of listening, so names and terms are spelled your way.</p>
+      </details>
+      <label class="check"><input type="checkbox" name="rights" value="1" required> I own this video or have permission to make clips from it.</label>
+      <button id="upload-btn">Find my clips</button>
+      <div class="bar hidden" id="upload-bar"><div></div></div>
+      <p class="error" id="upload-error" role="alert"></p>
+      <p class="small muted">You have <b id="minutes">{{ balance }}</b> minutes. <a href="/pricing">Buy more</a></p>
+    </form>
+    {% if has_sample %}
+    <hr>
+    <p class="small">No video to hand? <button class="link" id="sample">Try the sample video</button> (free, uses no minutes).</p>
+    {% endif %}
+  </section>
+  <section class="list">
+    <h2>My videos</h2>
+    <div id="projects"><p class="muted">Loading…</p></div>
+  </section>
+</div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="/static/app.js"></script>{% endblock %}

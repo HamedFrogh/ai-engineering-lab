@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Terms · {{ site }}{% endblock %}
+{% block content %}
+<h1>Terms</h1>
+<ul>
+  <li>Upload only videos you own or have permission to clip. You're responsible for how you post your clips.</li>
+  <li>Don't upload anything illegal, or anything that shows people who didn't agree to be filmed.</li>
+  <li>Minutes are counted on the length of the video you upload, rounded up to the next minute. If a video can't be processed, its minutes go back to your account automatically.</li>
+  <li>Bought minutes don't expire. If your payment can't be matched or the service can't do what was promised, write to us and you'll get your money back for the minutes you haven't used.</li>
+  <li>Clips made with free minutes carry a small “Made with {{ site }}” mark.</li>
+  <li>Files are deleted after {{ settings.keep_days }} days, so download the clips you want to keep.</li>
+  <li>The service is provided as it is. We may switch off accounts that misuse it.</li>
+</ul>
+{% if settings.contact %}<p>Contact: {{ settings.contact }}</p>{% endif %}
+{% endblock %}

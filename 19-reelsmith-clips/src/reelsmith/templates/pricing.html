@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Pricing · {{ site }}{% endblock %}
+{% block body %}
+<main>
+<h1 class="center">Buy minutes</h1>
+<p class="center muted">You have <b>{{ balance }}</b> minutes. Minutes are counted on the video you upload and never expire.</p>
+{% if error %}<p class="error center">{{ error }}</p>{% endif %}
+{% include "_packs.html" %}
+<section class="narrow">
+<h2>How paying works</h2>
+<ol>
+  <li>Pick a pack and how you'll pay. You get an order code like <code>RS-7KQ2MD</code>.</li>
+  <li>Send the amount and write the code in the transfer comment.</li>
+  <li>Press “I've paid”. Your minutes are added as soon as the payment is checked, usually within a few hours.</li>
+</ol>
+<p class="muted small">If a payment can't be matched, you'll be contacted at your account email, and you get your money back if it can't be sorted out.</p>
+</section>
+</main>
+{% endblock %}

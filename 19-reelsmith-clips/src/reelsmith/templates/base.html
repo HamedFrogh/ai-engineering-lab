@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf }}">
+<title>{% block title %}{{ site }}: long videos into captioned Shorts, Reels and TikToks{% endblock %}</title>
+<meta name="description" content="Upload a podcast, webinar or lesson. {{ site }} finds the best moments, frames the speaker for vertical video and adds word-by-word captions.">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+</head>
+<body class="{% block body_class %}page{% endblock %}">
+<header class="top">
+  <a class="brand" href="/"><img src="/static/icon.svg" alt="" width="22" height="22"> {{ site }}</a>
+  <nav>
+    {% if user %}
+      <a href="/app">My videos</a>
+      <a href="/pricing">Buy minutes</a>
+      <a href="/account" class="pill" title="Minutes left">{{ balance }} min</a>
+      {% if user.is_admin %}<a href="/admin">Admin</a>{% endif %}
+      <form method="post" action="/logout" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="link">Sign out</button></form>
+    {% else %}
+      <a href="/pricing">Pricing</a>
+      <a href="/login">Sign in</a>
+      <a href="/signup" class="button small">Try it free</a>
+    {% endif %}
+  </nav>
+</header>
+{% if demo %}<div class="demo-bar">Public demo: videos up to {{ settings.max_video_minutes }} minutes and {{ settings.max_upload_mb }} MB, clips at {{ settings.render_width }}×{{ settings.render_height }}, files deleted after {{ settings.keep_days }} days.</div>{% endif %}
+{% block body %}
+<main class="narrow">
+  {% block content %}{% endblock %}
+</main>
+{% endblock %}
+<footer class="foot">
+  <span>{{ site }}</span>
+  <a href="/pricing">Pricing</a>
+  <a href="/terms">Terms</a>
+  <a href="/privacy">Privacy</a>
+  {% if settings.contact %}<span>{{ settings.contact }}</span>{% endif %}
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>
