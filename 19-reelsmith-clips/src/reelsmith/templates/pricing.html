@@ -3,7 +3,7 @@
 {% block body %}
 <main>
 <h1 class="center">Buy minutes</h1>
-<p class="center muted">You have <b>{{ balance }}</b> minutes. Minutes are counted on the video you upload and never expire.</p>
+<p class="center muted">{% if user %}You have <b>{{ balance }}</b> minutes. {% endif %}Minutes are counted on the video you upload and never expire.</p>
 {% if error %}<p class="error center">{{ error }}</p>{% endif %}
 {% include "_packs.html" %}
 <section class="narrow">

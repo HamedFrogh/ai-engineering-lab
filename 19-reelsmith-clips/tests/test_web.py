@@ -20,6 +20,7 @@ def test_public_pages_and_headers(client):
         assert r.headers["x-frame-options"] == "DENY"
         assert " style=" not in r.text  # the CSP blocks inline styles
     assert "4,900" in client.get("/pricing").text or "4 900" in client.get("/pricing").text
+    assert "You have" not in client.get("/pricing").text  # no balance shown to visitors
     assert client.get("/healthz").json()["ok"] is True
     assert client.get("/nope").status_code == 404
     assert client.get("/api/nope").json()["error"]
@@ -176,6 +177,7 @@ def test_sample_project(sample_dir, tmp_path):
 
 def test_buying_minutes_by_manual_payment(client, user, store):
     csrf = user.headers["x-csrf-token"]
+    assert "You have <b>15</b> minutes" in user.get("/pricing").text
     r = user.post("/orders", data={"csrf": csrf, "pack": "starter", "method": "kaspi"}, follow_redirects=False)
     assert r.status_code == 303
     order_url = r.headers["location"]
