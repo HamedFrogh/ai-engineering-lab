@@ -3,45 +3,45 @@
   "languages": {
     "en": {
       "precision": {
-        "picker": 0.949,
+        "picker": 1.0,
         "no_word_lists": 0.832,
         "random": 0.126,
         "even": 0.147
       },
       "recall": {
-        "picker": 0.99,
+        "picker": 1.0,
         "no_word_lists": 0.974,
         "random": 0.26,
         "even": 0.309
       },
-      "top1_precision": 0.985,
-      "clip_seconds_median": 26.2,
+      "top1_precision": 1.0,
+      "clip_seconds_median": 24.2,
       "clip_seconds_range": [
-        15.1,
-        58.6
+        15.2,
+        31.9
       ],
-      "starts_cleanly": 0.991
+      "starts_cleanly": 1.0
     },
     "ru": {
       "precision": {
-        "picker": 0.934,
+        "picker": 0.982,
         "no_word_lists": 0.792,
         "random": 0.131,
         "even": 0.127
       },
       "recall": {
-        "picker": 0.993,
+        "picker": 0.999,
         "no_word_lists": 0.979,
         "random": 0.312,
         "even": 0.341
       },
-      "top1_precision": 0.945,
-      "clip_seconds_median": 22.9,
+      "top1_precision": 0.98,
+      "clip_seconds_median": 22.3,
       "clip_seconds_range": [
-        15.0,
-        55.9
+        15.1,
+        51.1
       ],
-      "starts_cleanly": 0.989
+      "starts_cleanly": 0.995
     }
   },
   "clips_for_a_30_minute_video": 12

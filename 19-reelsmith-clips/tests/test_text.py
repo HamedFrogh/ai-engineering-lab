@@ -160,3 +160,27 @@ def test_reranker_errors_are_reported_not_raised_blindly():
         _gemini({"nothing": 1}).rerank(cands, 3)
     with pytest.raises(AIError):
         _gemini({}, status=429).rerank(cands, 3)
+
+
+def test_a_clip_does_not_run_on_into_a_second_topic():
+    """Two strong moments back to back: the picker cuts them apart instead of making one clip of both."""
+    lines = [
+        "Most people price their coaching completely wrong.",
+        "My first business sold training plans, and I priced them below cost for almost a year.",
+        "Charge for the result you deliver, not the hours you spend, and say the price out loud.",
+        "That's why the price tells people how seriously to take you.",
+        "Have you ever wondered why your videos get no views?",
+        "Our team cut meetings from five a week to one, and shipped the app two months early.",
+        "Record yourself once, watch it at double speed, and fix only the biggest problem.",
+        "The key is to make the habit so small you can't say no to it.",
+    ]
+    words, t = [], 0.0
+    for line in lines:
+        for tok in line.split():
+            words.append(Word(round(t, 2), round(t + 0.2, 2), tok))
+            t += 0.3
+        t += 0.4
+    split = words[sum(len(x.split()) for x in lines[:4])].start
+    clips = highlights.pick(words, 2, language="en")
+    assert len(clips) == 2
+    assert all(c.end <= split + 0.01 or c.start >= split - 0.01 for c in clips), [(c.start, c.end) for c in clips]

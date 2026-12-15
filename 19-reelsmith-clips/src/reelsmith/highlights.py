@@ -778,7 +778,13 @@ class Scorer:
         filler, total = self.filler(text), sum(WEIGHTS[k] * v for k, v in parts.items())
         span = max(0.01, end - start)
         sag = sum(s.end - s.start for s, weak in zip(sents, self.weak[i : j + 1], strict=True) if weak) / span
-        total -= 1.5 * filler + 0.8 * max(0.0, dead - 0.08) + 0.5 * sag
+        # a clip should carry one idea: a takeaway followed by a fresh hook means a second topic has started
+        restarts = sum(
+            1
+            for a, b in itertools.pairwise(sents)
+            if _has_phrase(a.text.lower(), self.lex["payoff"]) and self.hook(b)[0] >= 0.5
+        )
+        total -= 1.5 * filler + 0.8 * max(0.0, dead - 0.08) + 0.5 * sag + 0.12 * restarts
         reasons = list(why)
         if parts["payoff"] >= 0.7:
             reasons.append("Ends on a clear takeaway")
@@ -794,7 +800,9 @@ class Scorer:
             reasons.append("Specific, on-topic content")
         if sag > 0.2:
             reasons.append("Has a slow stretch")
-        parts["filler"], parts["dead_air"], parts["sag"] = filler, dead, sag
+        if restarts:
+            reasons.append("Covers two topics")
+        parts["filler"], parts["dead_air"], parts["sag"], parts["restarts"] = filler, dead, sag, restarts
         return Candidate(start, end, first_word, last_word, text, total, parts, reasons)
 
     def candidates(self, cfg: Settings) -> list[Candidate]:

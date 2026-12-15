@@ -7,7 +7,7 @@ start and end, pick a caption style, render, download. Paid by the minute of vid
 with Kaspi and international payments confirmed by hand, so it can start earning in Kazakhstan
 without Stripe.
 
-**Live demo:** LIVE_LINK_HERE (demo mode: videos up to 6 minutes, small fast renders, a
+**Live demo:** https://reelsmith-clips.onrender.com (demo mode: videos up to 6 minutes, small fast renders, a
 built-in sample video. The free server is slow; see [Deploy](#deploy-on-render)).
 
 It is built to be sold two ways at once: as a **done-for-you clipping service** (you run the
@@ -19,7 +19,8 @@ The [business case](#business-case) has the evidence, prices and the first ten c
 - **Clip picking without AI costs.** Every sentence window of 15-60 s is scored on hook
   (questions, numbers, "the mistake", "секрет"), whether it stands on its own, payoff, pace,
   story and energy, minus filler, dead air and sagging endings, then the best non-overlapping
-  ones are kept. Word lists for English and Russian; other languages (Dari/Persian, Kazakh,
+  ones are kept. A clip that finishes one point and starts the next is marked down, so two
+  stories back to back become two clips. Word lists for English and Russian; other languages (Dari/Persian, Kazakh,
   Turkish, German, French, Spanish) use the language-free signals only.
 - **Optional AI second opinion.** With a free Gemini key, the top candidates are re-ranked and
   each gets a title, hook and hashtags. Its score is blended with the local one, never trusted
@@ -56,8 +57,8 @@ on purpose to fool it.
 
 | Language | Picked clips on a highlight | Highlights found | Best clip on a highlight | Random windows |
 |---|---|---|---|---|
-| English | 95% | 99% | 98% | 13% |
-| Russian | 93% | 99% | 94% | 13% |
+| English | 100% | 100% | 100% | 13% |
+| Russian | 98% | 100% | 98% | 13% |
 
 Without the word lists (what Dari or Kazakh videos get) it still lands 79-83% of clips on a
 highlight. CI fails if any language drops below 80% precision, 75% recall or 2.5x random.
@@ -83,7 +84,7 @@ account with room for 7 and checks that exactly 7 get in.
 heard by faster-whisper and must come out under 25% word errors with the clip picker still
 finding the highlights. The demo video on the site is made the same way.
 
-**76 tests** cover charging and refunds, retries, payment orders, privacy between accounts,
+**77 tests** cover charging and refunds, retries, payment orders, privacy between accounts,
 framing, captions, rendering and every page and API route. CI also starts the real site,
 signs up, uploads a video with captions, renders a clip and checks it is a 1080x1920 MP4, and
 builds and runs the Docker image.
@@ -240,5 +241,5 @@ src/reelsmith/
   speech.py      faster-whisper       ai.py        optional Gemini re-ranking
   transcript.py  words, SRT/VTT       evaluation.py, loadtest.py, sample.py  benchmarks
   templates/, static/                 site
-tests/           76 tests             artifacts/   benchmark reports
+tests/           77 tests             artifacts/   benchmark reports
 ```
